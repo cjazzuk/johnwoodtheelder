@@ -11,7 +11,7 @@ grid_ref: "ST 74665 65468"
 w3w: "feared.teams.send"
 image: /assets/img/rivers-street-c748b5f7.jpeg
 image_alt: "Rivers Street, Bath"
-image_credit: "Photo: [Geograph](https://www.geograph.org.uk/photo/3818156)"
+image_credit: "Rivers Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3818156), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "John Wood the Younger developed Rivers Street in 1766."
 ---
 

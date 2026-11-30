@@ -18,7 +18,7 @@ Part of John Wood the Elder’s plan for Queen Square was to include a Chapel fo
 It was demolished in 1875 to enable Chapel Row to be widened and improve the access to Green Park Station.
 
 <figure>
-  <img src="/assets/img/st-mary-s-chapel-queen-square-thorpes-map-22160412.png" alt="Thorpe's map of Bath 1742" loading="lazy">
+  <img src="/assets/img/st-mary-s-chapel-queen-square-thorpes-map-22160412.jpg" alt="Thorpe's map of Bath 1742" loading="lazy">
   <figcaption markdown="span">Thorpe’s 1742 map of Bath shows St Mary’s Chapel just south east of Queen Square</figcaption>
 </figure>
 

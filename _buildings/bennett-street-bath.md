@@ -11,7 +11,7 @@ grid_ref: "ST 74814 65327"
 w3w: "third.opera.pass"
 image: /assets/img/bennett-street-83913415.jpeg
 image_alt: "Bennett Street, Bath"
-image_credit: "Bennett Street, Bath. (Photo: [Geograph](https://www.geograph.org.uk/photo/3817614))"
+image_credit: "Bennett Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3817614), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Bennett Street leads to The Circus and was designed by John Wood the Younger and built between 1770-76."
 ---
 

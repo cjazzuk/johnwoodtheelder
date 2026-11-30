@@ -11,7 +11,7 @@ grid_ref: "ST 74635 65312"
 w3w: "wiped.once.saving"
 image: /assets/img/brock-street-f9fde6e0.jpeg
 image_alt: "Brock Street, Bath"
-image_credit: "Photo: [Geograph](https://www.geograph.org.uk/photo/3811507)"
+image_credit: "Brock Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3811507), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Brock Street connects The Circus to the Royal Crescent and was built between 1763 and 1770 by John Wood the Younger."
 ---
 

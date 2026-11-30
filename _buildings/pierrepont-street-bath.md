@@ -20,6 +20,6 @@ Pierrepont Street was built by John Wood the Elder between 1732 and 1748. It was
 It is shown on Thorpes Map of Bath 1743.
 
 <figure>
-  <img src="/assets/img/pierrepont-street-bath-a1c9aa28.png" alt="Thorpes Map of Bath 1743" loading="lazy">
+  <img src="/assets/img/pierrepont-street-bath-a1c9aa28.jpg" alt="Thorpes Map of Bath 1743" loading="lazy">
   <figcaption markdown="span">Thorpe’s Map of Bath 1743 showing Pierrepont Street</figcaption>
 </figure>

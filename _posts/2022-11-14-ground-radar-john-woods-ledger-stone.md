@@ -14,7 +14,7 @@ They carried out ground radar analysis above the ledger stones of John Wood the 
 Read more at [bathnewseum.](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)[com](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)
 
 <figure>
-  <img src="/assets/img/bathnewseum-6c3db80f.png" alt="" loading="lazy">
+  <img src="/assets/img/bathnewseum-6c3db80f.jpg" alt="" loading="lazy">
 </figure>
 
 **Update:** the University of Bristol has now published the results. The survey, led by Alex Birkett with Stuart Prior, found numerous other burial vaults or coffins across the side aisle and to the east of John Wood the Elder's ledger stone. See the [project page](https://research-information.bris.ac.uk/en/projects/geophysical-survey-of-st-marys-church-swainswick-bath/).

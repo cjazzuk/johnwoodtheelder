@@ -11,7 +11,7 @@ grid_ref: "ST 74795 65145"
 w3w: "wiped.grants.nerve"
 image: /assets/img/gay-street-9a5c2fb4.jpeg
 image_alt: "Gay Street, Bath"
-image_credit: "Number 8, Gay Street, Bath (Photo: [Geograph](https://www.geograph.org.uk/photo/2214021))"
+image_credit: "Number 8, Gay Street, Bath. Photo: [Richard Croft](https://www.geograph.org.uk/photo/2214021), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Gay Street links Queen Square to the Circus. It was designed by John Wood the Elder in 1735 and completed by his son."
 ---
 

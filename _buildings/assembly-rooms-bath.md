@@ -7,6 +7,9 @@ year: 1769
 kind: building
 lat: 51.38660
 lng: -2.36170
+image: /assets/img/assembly-rooms-ballroom.jpg
+image_alt: "The ballroom of the Assembly Rooms, Bath"
+image_credit: "The ballroom of the Assembly Rooms. Photo: [Stephen McKay](https://www.geograph.org.uk/photo/979274), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Assembly Rooms were designed by John Wood the Younger and built between 1769 and 1771."
 ---
 

@@ -21,6 +21,6 @@ Ralph Allen Cottages were built in 1740 by John Wood the Elder by Ralph Allen to
 There is also a row of cottages at Combe Down that were also built for the quarry workers. [De Montalt Place, Combe Down (Church Road)](/buildings/de-montalt-place-combe-down/)
 
 <figure>
-  <img src="/assets/img/ralph-allen-cottages-thorpes-map-b914419b.png" alt="Thorpe's Map of Bath 1742 showing Ralph Allen Cottages" loading="lazy">
+  <img src="/assets/img/ralph-allen-cottages-thorpes-map-b914419b.jpg" alt="Thorpe's Map of Bath 1742 showing Ralph Allen Cottages" loading="lazy">
   <figcaption markdown="span">Thorpe's Map of Bath 1742 showing Ralph Allen Cottages</figcaption>
 </figure>

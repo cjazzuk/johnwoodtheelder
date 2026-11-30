@@ -11,7 +11,7 @@ grid_ref: "ST 74959 64666"
 w3w: "sport.first.cats"
 image: /assets/img/hot-bath-d3d75535.jpeg
 image_alt: "The Hot Bath"
-image_credit: "The Hot Bath. Photo: [Robin Sones](https://www.geograph.org.uk/profile/13202)"
+image_credit: "The Hot Bath. Photo: [Robin Sones](https://www.geograph.org.uk/profile/13202), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Hot Bath was rebuilt between 1775 and 1778 to the design of John Wood the Younger."
 ---
 

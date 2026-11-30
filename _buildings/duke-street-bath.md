@@ -11,7 +11,7 @@ grid_ref: "ST 75324 64660"
 w3w: "agreed.hops.punk"
 image: /assets/img/duke-street-549a5564.jpeg
 image_alt: "Duke Street, Bath"
-image_credit: "Duke Street, Bath ([Photo: Geograph](https://www.geograph.org.uk/photo/1463613))"
+image_credit: "Duke Street, Bath. Photo: [Mark Anderson](https://www.geograph.org.uk/photo/1463613), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Duke Street, Bath was built in 1748 by John Wood the Elder."
 ---
 
@@ -22,7 +22,7 @@ John Wood the Elder designed the Bath stone front and different builders complet
 The street overlooks the River Avon and is closed to traffic. Several of the houses are Grade I listed.
 
 <figure>
-  <img src="/assets/img/duke-street-thorpes-map-89a5fb8e.png" alt="" loading="lazy">
+  <img src="/assets/img/duke-street-thorpes-map-89a5fb8e.jpg" alt="" loading="lazy">
   <figcaption markdown="span">Thorpe’s Map of Bath showing Duke Street.</figcaption>
 </figure>
 

@@ -11,7 +11,7 @@ grid_ref: "ST 74846 65395"
 w3w: "purely.payer.swift"
 image: /assets/img/russell-street-84539912.jpeg
 image_alt: "Russell Street, Bath"
-image_credit: "Russell Street, Bath (Photo: [Geograph](https://www.geograph.org.uk/photo/3817680))"
+image_credit: "Russell Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3817680), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Russell Street, Bath designed by John Wood the Younger 1770-76."
 ---
 

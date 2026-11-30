@@ -11,7 +11,7 @@ grid_ref: "SW 51625 38668"
 w3w: "costly.payer.crops"
 image: /assets/img/knill-s-monument-8e320b98.jpeg
 image_alt: "Knill's Monument"
-image_credit: "Knill's Monument, St Ives (Photo: [Geograph](https://www.geograph.org.uk/photo/4488217))"
+image_credit: "Knill's Monument, St Ives. Photo: [Rude Health](https://www.geograph.org.uk/photo/4488217), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Knill’s Monument located on Worvas Hill, St.Ives, Cornwall. It was the last work John Wood the Younger and was build in 1782."
 ---
 

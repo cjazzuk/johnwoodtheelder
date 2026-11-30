@@ -7,6 +7,9 @@ year: 1734
 kind: building
 lat: 51.49603
 lng: -3.21828
+image: /assets/img/llandaff-cathedral-bill-boaden.jpg
+image_alt: "Llandaff Cathedral"
+image_credit: "Llandaff Cathedral today. John Wood the Elder's temple inside it was removed in the 19th century. Photo: [Bill Boaden](https://www.geograph.org.uk/photo/3435824), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Between 1734 and 1752 John Wood the Elder built a new church, the ‘Italian Temple’, inside the partly ruined Llandaff Cathedral."
 ---
 

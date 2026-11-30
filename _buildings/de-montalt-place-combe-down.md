@@ -18,6 +18,6 @@ summary: "De Montalt Place (now known as Church Road) was designed by John Wood 
 De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729. It consists of 11 cottages that Ralph Allen had built with the centre one for his clerk of works Richard Jones features a pediment and sun dial.
 
 <figure>
-  <img src="/assets/img/de-montalt-place-church-road-combe-down-thorpes-map-1e7cd74f.png" alt="De Montalt Place (now Church Road), Combe Down Bath from Thorpes map 1742" loading="lazy">
+  <img src="/assets/img/de-montalt-place-church-road-combe-down-thorpes-map-1e7cd74f.jpg" alt="De Montalt Place (now Church Road), Combe Down Bath from Thorpes map 1742" loading="lazy">
   <figcaption markdown="span">De Montalt Place (now Church Road), Combe Down Bath from Thorpes map 1742</figcaption>
 </figure>

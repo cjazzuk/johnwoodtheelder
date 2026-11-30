@@ -11,7 +11,7 @@ grid_ref: "ST 74836 65174"
 w3w: "than.soup.gloves"
 image: /assets/img/miless-buildings-b93190a5.jpeg
 image_alt: "Miles’s Buildings, Bath"
-image_credit: "Miles’s Buildings, Bath (Photo: [geograph](https://www.geograph.org.uk/photo/6566721))"
+image_credit: "Miles’s Buildings, Bath. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/6566721), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Miles’s Buildings was designed and built between 1760-1770 by John Wood the Younger."
 ---
 

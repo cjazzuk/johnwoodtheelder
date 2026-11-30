@@ -11,7 +11,7 @@ grid_ref: "ST 74883 65274"
 w3w: "liner.icon.diner"
 image: /assets/img/alfred-street-341f40f4.jpeg
 image_alt: "Alfred Street, Bath"
-image_credit: "Alfred Street, Bath (Photo: [Geograph](https://www.geograph.org.uk/photo/3817606))"
+image_credit: "Alfred Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3817606), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Alfred Street, Bath designed by John Wood the Younger and built between 1768-76."
 ---
 

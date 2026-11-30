@@ -26,6 +26,6 @@ In the distance the Church of St Mary in Upper Swainswick which is the resting p
 Thorpe’s Map of Bath 1743, showing the previous church at Woolley, the Gunpowder Factory at Woolley and also St Mary’s Church in Upper Swainswick.
 
 <figure>
-  <img src="/assets/img/woolley-map-f64f0837.png" alt="" loading="lazy">
+  <img src="/assets/img/woolley-map-f64f0837.jpg" alt="" loading="lazy">
   <figcaption markdown="span">Thorpe’s Map of Bath 1743</figcaption>
 </figure>

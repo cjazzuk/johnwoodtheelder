@@ -11,7 +11,7 @@ grid_ref: "ST 74648 65409"
 w3w: "remind.person.gold"
 image: /assets/img/catharine-place-86f3bf62.jpeg
 image_alt: "Catharine Place, Bath"
-image_credit: "Catharine Place, Bath (Photo: [Geograph](https://www.geograph.org.uk/photo/3818148))"
+image_credit: "Catharine Place, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3818148), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Catharine Place, Bath designed by John Wood the Younger between 1777-1784."
 ---
 

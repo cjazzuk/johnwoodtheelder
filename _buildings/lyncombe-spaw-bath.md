@@ -26,7 +26,7 @@ Thorpe’s 1742 map of Bath below shows the location of Lyncombe Spaw, south of 
 Article in The Bath Magazine where Kirsten Elliott takes us on a walk to the Pleasure Gardens of Bath including Lyncombe Spaw. [The lost pleasures of Lyncombe](https://thebathmagazine.co.uk/the-lost-pleasures-of-lyncombe/)
 
 <figure>
-  <img src="/assets/img/lyncombe-spaw-thorpes-map-47a2edb0.png" alt="Thorpe\u2019s 1742 map of Bath" loading="lazy">
+  <img src="/assets/img/lyncombe-spaw-thorpes-map-47a2edb0.jpg" alt="Thorpe\u2019s 1742 map of Bath" loading="lazy">
   <figcaption markdown="span">Thorpe’s 1742 map of Bath</figcaption>
 </figure>
 

@@ -11,7 +11,7 @@ grid_ref: "ST 74971 65171"
 w3w: "kinks.ankle.paper"
 image: /assets/img/york-buildings-3ca0a4ff.jpeg
 image_alt: "York Buikldings, Bath"
-image_credit: "York Buildings, Bath ([Photo: Geograph](https://www.geograph.org.uk/photo/3831474))"
+image_credit: "York Buildings, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3831474), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "York Buildings were designed by John Wood the Younger and built between 1755-59."
 ---
 

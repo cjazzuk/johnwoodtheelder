@@ -7,6 +7,9 @@ year: 1728
 kind: building
 lat: 51.38395
 lng: -2.36430
+image: /assets/img/queen-square-lewis-clarke.jpg
+image_alt: "Queen Square, Bath, looking towards the obelisk"
+image_credit: "Queen Square, Bath. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/7993592), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Queen Square was John Wood the Elder's first big development in Bath, built between 1728 and 1736. He lived at No. 9 until his death in 1754."
 ---
 

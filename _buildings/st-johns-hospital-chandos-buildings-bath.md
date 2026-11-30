@@ -7,6 +7,9 @@ year: 1727
 kind: building
 lat: 51.38065
 lng: -2.36170
+image: /assets/img/st-johns-hospital-courtyard.jpg
+image_alt: "The courtyard of St John's Hospital, Bath"
+image_credit: "The courtyard of St John's Hospital. Photo: [Maigheach-gheal](https://www.geograph.org.uk/photo/988164), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "St John's Hospital and Chandos Buildings, for the Duke of Chandos, was John Wood the Elder's first job in Bath."
 ---
 

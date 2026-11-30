@@ -7,6 +7,9 @@ year: 1735
 kind: building
 lat: 51.36780
 lng: -2.34770
+image: /assets/img/prior-park-1750-engraving.jpg
+image_alt: "Prior Park and Ralph Allen's stone railway in 1750"
+image_credit: "Prior Park and Ralph Allen's stone railway as they were in 1750, from an 18th century engraving ([public domain, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prior_Park_and_railway_in_1750.jpg))"
 summary: "Prior Park was designed by John Wood the Elder for Ralph Allen, his most important patron, and completed by Richard Jones."
 ---
 

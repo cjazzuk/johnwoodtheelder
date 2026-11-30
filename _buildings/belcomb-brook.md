@@ -9,7 +9,7 @@ lat: 51.344444
 lng: -2.263611
 grid_ref: "ST 81738 60637"
 w3w: "distilled.protester.violin"
-image: /assets/img/belcomb-brook-2ffc2a00.png
+image: /assets/img/belcomb-brook-2ffc2a00.jpg
 image_alt: "Belcomb Brook designed by John Wood the Elder"
 image_credit: "Belcomb Brook (now known as Belcombe Court) designed by John Wood the Elder"
 summary: "In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new house. Belcomb Brook (Known today as Belcombe Court) …"
