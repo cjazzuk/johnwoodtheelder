@@ -1,0 +1,40 @@
+---
+title: "The Circus, Bath"
+architect: both
+architect_text: "John Wood the Elder"
+date_text: "1754-69"
+year: 1754
+kind: building
+lat: 51.386111
+lng: -2.364167
+grid_ref: "ST 74761 65279"
+w3w: "found.hill.think"
+image: /assets/img/circus-2-8a0f5b46.jpg
+image_alt: "The Circus, Bath"
+image_credit: ""
+summary: "The Circus, originally called King's Circus, was designed by John Wood the Elder. Less than three months after the first stone was laid in 1754 …"
+---
+
+<figure>
+  <img src="/assets/img/the-circus-00bf18aa.jpg" alt="The Circus, Bath" loading="lazy">
+  <figcaption markdown="span">The Circus, Bath (Photo: [Philip N Young](https://www.flickr.com/photos/philny/11373916454/))</figcaption>
+</figure>
+
+The Circus, originally called King's Circus, was designed by John Wood the Elder. Less than three months after the first stone was laid in 1754 he died. His son John Wood the Younger completed the building to his father's design.
+
+The Circus is a ring of large town houses in three equal curved sections around a central lawn, with three streets coming in between them. Whichever street you arrive by, you face a classical façade. It was the high point of John Wood the Elder's plan to rebuild Bath as a classical city, along with [Queen Square](/buildings/queen-square-bath/) and the Royal Forum, which was never completed.
+
+John Wood the Elder believed Bath had been an important centre for the ancient Druids. He surveyed Stonehenge, and The Circus is about 318 feet across, close to the diameter of Stonehenge's outer bank.
+
+Like the Colosseum in Rome, each floor uses a different order of columns: Doric on the ground floor, Ionic on the first floor and Corinthian on the top floor. The Doric frieze has 525 carved emblems, including serpents, nautical symbols, symbols of the arts and sciences, and Masonic symbols. Stone acorns line the top of the parapet.
+
+The leases were granted section by section between 1755 and 1767. The painter Thomas Gainsborough lived at No. 17 from 1758 to 1774 and used it as his studio. Several houses were destroyed by a bomb in April 1942 and have since been rebuilt in the original style.
+
+The centre was originally paved over a reservoir that supplied water to the houses. The residents turned it into a garden in 1800, and the great plane trees are thought to date from about 1820.
+
+Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14. [Read our news post about it](/news/conveyance-for-14-the-circus-bath/).
+
+### Sources
+- [Wikipedia: The Circus, Bath](https://en.wikipedia.org/wiki/The_Circus,_Bath)
+- [Jean Manco, The Hub of the Circus (Bath and North East Somerset Council, 2004)](https://en.wikipedia.org/wiki/The_Circus,_Bath#Bibliography)
+- [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)

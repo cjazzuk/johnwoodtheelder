@@ -1,0 +1,9 @@
+{% assign b = include.item %}
+<a class="card" href="{{ b.url | relative_url }}" data-architect="{{ b.architect }}">
+  <span class="card__img">{% if b.image %}<img src="{{ b.image | relative_url }}" alt="" loading="lazy">{% endif %}</span>
+  <span class="card__body">
+    <span class="card__meta">{% if b.year %}{{ b.year }}{% endif %}{% if b.architect %} · {{ site.data.architects[b.architect].short }}{% endif %}{% if b.date and b.collection == "posts" %}{{ b.date | date: "%-d %B %Y" }}{% endif %}</span>
+    <span class="card__title">{{ b.title }}</span>
+    {% if include.summary and b.summary %}<span class="card__summary">{{ b.summary | truncate: 140 }}</span>{% endif %}
+  </span>
+</a>

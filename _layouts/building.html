@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{% assign arch = site.data.architects[page.architect] %}
+<article class="building">
+  <header class="wrap building__head">
+    <p class="kicker"><a href="{{ '/buildings/' | relative_url }}">Buildings</a> · <a href="{{ '/buildings/' | relative_url }}#{{ page.architect }}">{{ arch.name }}</a></p>
+    <h1>{{ page.title }}</h1>
+  </header>
+
+  <div class="wrap building__grid">
+    <div class="building__main">
+      {% if page.image %}
+      <figure class="hero-figure">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+        {% if page.image_credit and page.image_credit != "" %}<figcaption>{{ page.image_credit | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+      <div class="prose">
+        {{ content }}
+      </div>
+      <p class="ask">Know more about {{ page.title }}, or have a photo we could use? <a href="{{ '/contact/' | relative_url }}?about={{ page.title | url_encode }}">Please tell us</a>.</p>
+    </div>
+
+    <aside class="facts" aria-label="Key facts">
+      <dl>
+        <dt>Architect</dt><dd>{{ page.architect_text | default: arch.name }}</dd>
+        {% if page.date_text and page.date_text != "" %}<dt>Date</dt><dd>{{ page.date_text }}</dd>
+        {% elsif page.year %}<dt>Date</dt><dd>c. {{ page.year }}</dd>{% endif %}
+        {% if page.grid_ref %}<dt>Grid reference</dt><dd>{{ page.grid_ref }}</dd>{% endif %}
+        {% if page.lat %}<dt>Lat, long</dt><dd>{{ page.lat | round: 5 }}, {{ page.lng | round: 5 }}</dd>{% endif %}
+        {% if page.w3w %}<dt>what3words</dt><dd><a href="https://w3w.co/{{ page.w3w }}">///{{ page.w3w }}</a></dd>{% endif %}
+      </dl>
+      {% if page.lat %}
+      <div id="minimap" class="minimap" data-lat="{{ page.lat }}" data-lng="{{ page.lng }}" data-title="{{ page.title | escape }}"></div>
+      <p class="facts__links">
+        <a href="https://www.openstreetmap.org/?mlat={{ page.lat }}&amp;mlon={{ page.lng }}#map=17/{{ page.lat }}/{{ page.lng }}">Open in OpenStreetMap</a> ·
+        <a href="https://www.google.com/maps/search/?api=1&amp;query={{ page.lat }},{{ page.lng }}">Google Maps</a>
+      </p>
+      {% endif %}
+    </aside>
+  </div>
+
+  {% assign sorted = site.buildings | sort: "year", "last" %}
+  {% for b in sorted %}{% if b.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+  {% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+  <nav class="wrap pager">
+    {% if i > 0 %}{% assign p = sorted[prev_i] %}<a href="{{ p.url | relative_url }}">← {{ p.title }}{% if p.year %} ({{ p.year }}){% endif %}</a>{% else %}<span></span>{% endif %}
+    {% if sorted[next_i] %}{% assign n = sorted[next_i] %}<a href="{{ n.url | relative_url }}">{{ n.title }}{% if n.year %} ({{ n.year }}){% endif %} →</a>{% endif %}
+  </nav>
+</article>
+<script>
+(function () {
+  var el = document.getElementById('minimap');
+  if (!el || !window.L) return;
+  var ll = [parseFloat(el.dataset.lat), parseFloat(el.dataset.lng)];
+  var map = L.map(el, { scrollWheelZoom: false, attributionControl: true }).setView(ll, 16);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(map);
+  L.circleMarker(ll, { radius: 8, color: '#5b3a1e', weight: 2, fillColor: '#b8893f', fillOpacity: .9 }).addTo(map).bindTooltip(el.dataset.title);
+})();
+</script>

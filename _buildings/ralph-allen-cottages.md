@@ -1,0 +1,26 @@
+---
+title: "Ralph Allen Cottages"
+redirect_from: [/buildings/raph-allen-cottages/]
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1740"
+year: 1740
+kind: building
+lat: 51.376111
+lng: -2.353056
+grid_ref: "ST 75516 64177"
+w3w: "gain.prep.hook"
+image: /assets/img/ralph-allen-cottages-ea713895.jpeg
+image_alt: "Ralph Allen Cottages"
+image_credit: ""
+summary: "Ralph Allen Cottages were built in 1740 by John Wood the Elder by Ralph Allen to provide homes for his workers…"
+---
+
+Ralph Allen Cottages were built in 1740 by John Wood the Elder by Ralph Allen to provide homes for his workers at the bottom of a tramway that he built to transport the stone from his quarry at Combe Down to the River Avon.
+
+There is also a row of cottages at Combe Down that were also built for the quarry workers. [De Montalt Place, Combe Down (Church Road)](/buildings/de-montalt-place-combe-down/)
+
+<figure>
+  <img src="/assets/img/ralph-allen-cottages-thorpes-map-b914419b.png" alt="Thorpe's Map of Bath 1742 showing Ralph Allen Cottages" loading="lazy">
+  <figcaption markdown="span">Thorpe's Map of Bath 1742 showing Ralph Allen Cottages</figcaption>
+</figure>

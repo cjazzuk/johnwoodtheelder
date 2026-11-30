@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  {% if page.leaflet %}
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand__name">John Wood the Elder</span>
+        <span class="brand__dates">1704 – 1754</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        {% for item in site.data.nav %}
+          {% assign active = false %}
+          {% if page.url contains item.url %}{% assign active = true %}{% endif %}
+          <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__lede">A not-for-profit celebration of the life and work of John Wood the Elder and his son John Wood the Younger, the architects of Georgian Bath.</p>
+      <p>Have a photo, a document or a correction? <a href="{{ '/contact/' | relative_url }}">Get in touch</a>.</p>
+      <p class="footer__small">
+        <a href="{{ '/links/' | relative_url }}">Further reading</a> ·
+        <a href="{{ '/privacy/' | relative_url }}">Privacy</a> ·
+        <a href="{{ '/news/feed.xml' | relative_url }}">News feed</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

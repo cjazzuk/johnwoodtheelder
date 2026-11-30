@@ -1,0 +1,31 @@
+---
+title: "Tregenna Castle, St Ives"
+architect: younger
+architect_text: "John Wood the Younger"
+date_text: "1774"
+year: 1774
+kind: building
+lat: 50.204444
+lng: -5.478333
+grid_ref: "SW 51893 39631"
+w3w: "perfectly.juggler.cape"
+image: /assets/img/tregenna-castle-edb8046b.jpeg
+image_alt: "Tregenna Castle, St Ives"
+image_credit: ""
+summary: "Tregenna Castle was built in 1774 by Samuel Stephens. It is widely believed that the architect was John Wood the Younger."
+---
+
+Tregenna Castle was built in 1774 for the Stephens family of St Ives. It is widely believed that the architect was John Wood the Younger.
+
+It is a castle-style house ‘very substantially built of granite’ on the hill it is named after, with views over St Ives Bay. It was extended in the 19th century.
+
+The estate was sold in 1871 and in 1878 the Great Western Railway opened it as a hotel. It was the railway's first hotel meant as a holiday destination, rather than one next to a big station. It is Grade II listed.
+
+It hosted the G7 summit in 2021.
+
+[www.tregenna-castle.co.uk](https://www.tregenna-castle.co.uk/)
+
+Article in [Tatler](https://www.tatler.com/article/where-joe-biden-is-staying-g7-tregenna-castle-st-ives-cornwall) magazine
+
+### Sources
+- [Wikipedia: Tregenna Castle](https://en.wikipedia.org/wiki/Tregenna_Castle)

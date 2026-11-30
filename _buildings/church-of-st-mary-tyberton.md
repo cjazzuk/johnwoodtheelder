@@ -1,0 +1,31 @@
+---
+title: "Church of St Mary, Tyberton"
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1728"
+year: 1728
+kind: building
+lat: 52.053889
+lng: -2.905278
+grid_ref: "SO 38024 39894"
+w3w: "lessening.mobile.crackles"
+image: /assets/img/tyberton-church-altar-d2913207.jpg
+image_alt: "Tyberton Church Altar"
+image_credit: "Tyberton Church Reredos"
+summary: "In 1728 John Wood the Elder designed the carved oak altarpiece at Tyberton for William Brydges, cousin of the Duke of Chandos."
+---
+
+In 1728 John Wood the Elder designed the carved oak reredos.
+
+The church at Tyberton in Herefordshire was rebuilt by William Brydges, a cousin of the Duke of Chandos. When William Brydges was planning a new house at Tyberton, the Duke recommended the young John Wood the Elder, who was already working for him in Bath. On 12 April 1728 the Duke wrote: ‘I am glad to hear you intend to consult Mr. Wood in relation to your building at Tyberton, for I take him to be an able and honest man.’
+
+John Wood the Elder began work at Tyberton in the spring of 1728. As well as the house, Tyberton Court, he designed a new east end for the church with an extraordinary altarpiece. It is oak panelling lining the east end of the chancel, divided by hanging festoons carved with the symbols of the Passion: the Cross, the ladder and pincers, the Crown of Thorns, scourges, swords and staves. William Brydges seems to have chosen the symbols, and John Wood the Elder designed it.
+
+The altarpiece gave him a lot of trouble. He tried to have a plaster model made in London but found the price too high, and tried a carver in Bristol without success. In the end he had the joinery and carving done in Bath. In February 1729 it was loaded onto barges and sent by river, along with timber for the house: ‘An Altar Peice of Norway Oak Containing 11 Panels’, two hampers and a hogshead of carving, and two boxes of balusters. He wrote to William Brydges that ‘if it had not been purely to oblige you I wou'd not have meddled with it upon any Acct.’
+
+The local workmen were not sure about him at first. One said that ‘Surveyors were all Rogues and good for nothing but to make mischief between Gent. and their workmen’. The carver is not named anywhere in the letters.
+
+Tyberton Court was demolished in 1952, but the church is much as John Wood the Elder left it. It was restored in 1879, when the round-headed windows were changed to lancets.
+
+### Sources
+- Bruce A. Bailey, ‘William Brydges and the Rebuilding of Tyberton Church’, Transactions of the Woolhope Naturalists’ Field Club. Based on John Wood the Elder’s letters to William Brydges in the Brydges papers at Hereford.

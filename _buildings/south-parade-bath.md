@@ -1,0 +1,25 @@
+---
+title: "South Parade, Bath"
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1743"
+year: 1743
+kind: building
+lat: 51.38
+lng: -2.356667
+grid_ref: "ST 75282 64606"
+w3w: "teeth.gladiators.rotate"
+image: /assets/img/south-parade-69b4089c.jpeg
+image_alt: "South Parade, Bath"
+image_credit: "South Parade, Bath"
+summary: "South Parade was built around 1743 by John Wood the Elder as part of his unfinished Royal Forum."
+---
+
+South Parade, Bath was built around 1743 by John Wood the Elder. Like [North Parade](/buildings/north-parade-bath/), it was part of his plan for a Royal Forum, which was never completed. John Wood the Elder designed the façade and different builders completed the houses behind it.
+
+He planned sunken gardens in front of the houses, but the area is now a car park.
+
+The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775, and No. 14 with the novelist Fanny Burney in 1780. All the houses are Grade I listed.
+
+### Sources
+- [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)

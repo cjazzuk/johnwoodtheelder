@@ -1,0 +1,8 @@
+# Life events shown on the timeline alongside the buildings.
+# Keep these to well-established facts; buildings come from _buildings automatically.
+- { year: 1704, text: "A John Wood, son of George Wood, is baptised at St James's, Bath, on 26 August. This is thought to be John Wood the Elder." }
+- { year: 1727, text: "John Wood the Elder comes to Bath to work for the Duke of Chandos." }
+- { year: 1728, text: "John Wood the Younger is born." }
+- { year: 1753, text: "John Wood the Elder signs his will." }
+- { year: 1754, text: "John Wood the Elder dies on 23 May, less than three months after the first stone of The Circus is laid. His son completes it." }
+- { year: 1781, text: "John Wood the Younger dies at Eagle House, Batheaston, and is buried at Swainswick." }

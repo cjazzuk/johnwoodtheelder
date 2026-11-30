@@ -1,0 +1,3 @@
+elder:   { name: John Wood the Elder,   short: The Elder,   years: "1704–1754" }
+younger: { name: John Wood the Younger, short: The Younger, years: "1728–1781" }
+both:    { name: Father and son,        short: Elder & Younger, years: "" }

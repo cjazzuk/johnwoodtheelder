@@ -1,0 +1,37 @@
+# johnwoodtheelder.co.uk
+
+David's not-for-profit site about John Wood the Elder (1704–1754) and John Wood the Younger (1728–1782). Claude maintains it; David asks for changes in plain English.
+
+## Stack
+- Jekyll 4, no theme: everything is in `_layouts/`, `_includes/` and `assets/css/site.css`.
+- Hosted on GitHub Pages and built by `.github/workflows/pages.yml` on every push to `main`.
+- Local preview: `bundle exec jekyll serve --port 4103` (uses Homebrew Ruby: `$(brew --prefix ruby)/bin/bundle`).
+- No cookies, analytics or tracking. Keep it that way: the privacy page says so.
+
+## Content
+- `_buildings/<slug>.md` holds one building. Front matter:
+  `title`, `architect` (elder | younger | both), `architect_text`, `date_text` (as shown), `year` (number, drives sorting and the timeline),
+  `kind` (building | publication), `lat`, `lng`, `grid_ref`, `w3w`, `image`, `image_alt`, `image_credit` (markdown, include the photographer and licence), `summary` (one sentence for cards).
+  The map, timeline and Elder/Younger filter are all generated from these files, so adding a file is enough.
+- `_posts/YYYY-MM-DD-<slug>.md` holds news (served at /news/<slug>/).
+- `_books/<slug>.md` holds books. Set `by_wood: true` for works written by the Woods themselves.
+- `_data/timeline.yml` holds life events on the timeline. Use well-established facts only.
+- Images go in `assets/img/`. Resize photos to about 1600px wide max before adding them.
+- Old Squarespace URLs are kept working with `redirect_from`.
+
+## Rules
+- Historical accuracy matters more than anything else on this site. Never add a date, attribution or claim without a source; if unsure, say "attributed to" or ask David.
+- Every photo needs a credit. Geograph photos are CC BY-SA 2.0: credit "Photo: Name, via Geograph (CC BY-SA 2.0)" with a link.
+- Source material: the Jan 2023 Squarespace snapshot is in `~/Websites/johnwoodtheelder-squarespace-2023`, and the original image downloads are in `~/Websites/jw-photo-rescue`.
+
+## Voice
+Everything on the site should read as David wrote it. His style, taken from his original pages:
+- Plain, factual and short. Open a building page with its name and the key fact: "Duke Street, Bath was built in 1748 by John Wood the Elder."
+- Always write "John Wood the Elder" or "John Wood the Younger" in full, never just "Wood". "The Circus" has a capital T.
+- Short paragraphs of simple sentences. No literary flourishes, no dashes used as punctuation, no marketing tone.
+- Warm now and then, but sparingly: "wonderful", "delightful", "an excellent article", "well worth a read".
+- Point people onwards: "For more information…", "Read more at…", "Check out…", "Featured in … magazine".
+- Ask readers for help where there are gaps: "Does anyone have more information about …? [Please let us know](/contact/)."
+- Book titles in single quotes, as he does: John Wood the Elder’s ‘A Description of Bath’.
+- "We"/"us" for the site ("please let us know"). Use "I" only for things David has actually said himself; never invent his opinions or memories.
+- British spelling. Words for numbers under ten in prose, figures for house numbers and dates.

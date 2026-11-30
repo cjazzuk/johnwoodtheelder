@@ -1,0 +1,30 @@
+---
+layout: default
+title: Timeline
+permalink: /timeline/
+description: The lives and buildings of John Wood the Elder and John Wood the Younger, year by year.
+---
+<div class="wrap wrap--text page__head">
+  <h1>Timeline</h1>
+  <p class="lede">The buildings of John Wood the Elder and John Wood the Younger, in the order they were begun.</p>
+</div>
+
+{% assign events = site.data.timeline %}
+{% assign sorted = site.buildings | sort: "year", "last" %}
+<ol class="wrap wrap--text timeline">
+  {% assign last_decade = "" %}
+  {% for y in (1700..1795) %}
+    {% assign ys = y | append: "" %}
+    {% assign evs = events | where: "year", y %}
+    {% assign bs = sorted | where: "year", y %}
+    {% if evs.size > 0 or bs.size > 0 %}
+      <li class="timeline__year">
+        <span class="timeline__label">{{ y }}</span>
+        <ul>
+          {% for e in evs %}<li class="timeline__life">{{ e.text }}</li>{% endfor %}
+          {% for b in bs %}<li class="timeline__item timeline__item--{{ b.architect }}"><a href="{{ b.url | relative_url }}">{{ b.title }}</a> <span>{{ site.data.architects[b.architect].short }}</span></li>{% endfor %}
+        </ul>
+      </li>
+    {% endif %}
+  {% endfor %}
+</ol>

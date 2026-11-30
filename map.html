@@ -1,0 +1,48 @@
+---
+layout: default
+title: Map
+permalink: /map/
+leaflet: true
+description: A map of the buildings of John Wood the Elder and John Wood the Younger.
+---
+<div class="wrap page__head page__head--wide">
+  <h1>Map</h1>
+  <p class="lede">Where John Wood the Elder and John Wood the Younger built. Most of their buildings are in and around Bath, but they reach as far as Liverpool, Cardiff, Oxfordshire and Cornwall.</p>
+  <p class="legend"><span class="dot dot--elder"></span> John Wood the Elder <span class="dot dot--younger"></span> John Wood the Younger</p>
+</div>
+<div class="wrap">
+  <div id="bigmap" class="bigmap"></div>
+</div>
+<script>
+var BUILDINGS = [
+{% for b in site.buildings %}{% if b.lat %}  { t: {{ b.title | jsonify }}, u: {{ b.url | relative_url | jsonify }}, a: {{ b.architect | jsonify }}, y: {{ b.year | default: "" | jsonify }}, lat: {{ b.lat }}, lng: {{ b.lng }} }{% unless forloop.last %},{% endunless %}
+{% endif %}{% endfor %}];
+(function () {
+  var map = L.map('bigmap');
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  var colours = { elder: '#7a4a1f', younger: '#2f5d62', both: '#7a4a1f' };
+  var pts = [];
+  BUILDINGS.forEach(function (b) {
+    var ll = [b.lat, b.lng]; pts.push(ll);
+    L.circleMarker(ll, { radius: 7, color: '#fff', weight: 2, fillColor: colours[b.a] || '#555', fillOpacity: 1 })
+      .addTo(map)
+      .bindPopup('<a href="' + b.u + '"><strong>' + b.t + '</strong></a>' + (b.y ? '<br>' + b.y : ''));
+  });
+  // Open on Bath, where most of the buildings are; zooming out shows the rest
+  map.setView([51.3845, -2.364], 15);
+  var all = L.latLngBounds(pts);
+  var btn = L.control({ position: 'topright' });
+  btn.onAdd = function () {
+    var d = L.DomUtil.create('div', 'leaflet-bar mapbtns');
+    d.innerHTML = '<a href="#" data-z="bath">Bath</a><a href="#" data-z="all">All</a>';
+    L.DomEvent.on(d, 'click', function (e) {
+      L.DomEvent.preventDefault(e);
+      var z = e.target.dataset.z;
+      if (z === 'all') map.fitBounds(all, { padding: [30, 30] });
+      if (z === 'bath') map.setView([51.3845, -2.364], 15);
+    });
+    return d;
+  };
+  btn.addTo(map);
+})();
+</script>

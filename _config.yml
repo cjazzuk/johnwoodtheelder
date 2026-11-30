@@ -1,0 +1,35 @@
+title: John Wood the Elder
+tagline: Georgian Bath architect, 1704–1754
+description: A gazetteer of the buildings, writings and legacy of John Wood the Elder (1704–1754) and his son John Wood the Younger (1728–1781), the architects who shaped Georgian Bath.
+url: https://www.johnwoodtheelder.co.uk
+baseurl: ""
+lang: en-GB
+contact_email: admin@johnwoodtheelder.co.uk
+timezone: Europe/London
+
+permalink: /news/:title/
+collections:
+  buildings:
+    output: true
+    permalink: /buildings/:name/
+  books:
+    output: true
+    permalink: /books/:name/
+
+defaults:
+  - scope: { path: "", type: buildings }
+    values: { layout: building, leaflet: true }
+  - scope: { path: "", type: books }
+    values: { layout: article, section: Books }
+  - scope: { path: "", type: posts }
+    values: { layout: article, section: News }
+  - scope: { path: "" }
+    values: { layout: page }
+
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag, jekyll-redirect-from]
+feed:
+  path: /news/feed.xml
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, CLAUDE.md, .bundle, tools]

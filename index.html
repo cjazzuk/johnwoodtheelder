@@ -1,0 +1,70 @@
+---
+layout: default
+---
+{% assign circus = site.buildings | where: "slug", "the-circus-bath" | first %}
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <p class="kicker">The architects of Georgian Bath</p>
+      <h1>John Wood the Elder <span>1704 – 1754</span></h1>
+      <p class="lede">John Wood the Elder built Queen Square, the Parades and The Circus, and gave Bath the identity it has today. Less than three months after the first stone of The Circus was laid he died, and his son John Wood the Younger completed it before going on to build the Royal Crescent.</p>
+      <p class="hero__actions">
+        <a class="button" href="{{ '/buildings/' | relative_url }}">Explore all {{ site.buildings.size }} works</a>
+        <a class="button button--quiet" href="{{ '/map/' | relative_url }}">See them on a map</a>
+      </p>
+    </div>
+    {% if circus.image %}
+    <figure class="hero__img">
+      <img src="{{ circus.image | relative_url }}" alt="{{ circus.image_alt | escape }}">
+      <figcaption><a href="{{ circus.url | relative_url }}">The Circus, Bath</a></figcaption>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="split">
+    <a class="panel" href="{{ '/john-wood-the-elder/' | relative_url }}">
+      <p class="kicker">1704 – 1754</p>
+      <h2>John Wood the Elder</h2>
+      <p>Architect, surveyor and antiquarian. In Bath he designed Queen Square, the Parades and The Circus, and Prior Park for Ralph Allen. Further afield he designed the Exchange in Bristol and Liverpool Town Hall. He also wrote ‘An Essay towards a Description of Bath’.</p>
+      <span class="panel__more">Read his life →</span>
+    </a>
+    <a class="panel" href="{{ '/john-wood-the-younger/' | relative_url }}">
+      <p class="kicker">1728 – 1781</p>
+      <h2>John Wood the Younger</h2>
+      <p>He completed The Circus to his father's design, then built the Royal Crescent, the Assembly Rooms and the streets around them. He also designed country houses from Oxfordshire to Cornwall.</p>
+      <span class="panel__more">Read his life →</span>
+    </a>
+  </div>
+</section>
+
+<section class="wrap section intro-note">
+  <p>This site records every building we know of by John Wood the Elder and John Wood the Younger, with photos, dates, maps and sources. It is not-for-profit and always a work in progress. Do you have more information, or a photo we could use? <a href="{{ '/contact/' | relative_url }}">Please let us know</a>.</p>
+</section>
+
+<section class="wrap section">
+  <header class="section__head">
+    <h2>Latest news</h2>
+    <a href="{{ '/news/' | relative_url }}">All news →</a>
+  </header>
+  <div class="cards cards--news">
+    {% for post in site.posts limit: 3 %}
+      {% include card.html item=post summary=true %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <header class="section__head">
+    <h2>Selected buildings</h2>
+    <a href="{{ '/buildings/' | relative_url }}">All buildings →</a>
+  </header>
+  <div class="cards">
+    {% assign picks = "the-royal-crescent-bath,the-circus-bath,the-exchange-bristol,lilliput-castle-bath,belcomb-brook,liverpool-town-hall" | split: "," %}
+    {% for slug in picks %}
+      {% assign b = site.buildings | where: "slug", slug | first %}
+      {% if b %}{% include card.html item=b %}{% endif %}
+    {% endfor %}
+  </div>
+</section>

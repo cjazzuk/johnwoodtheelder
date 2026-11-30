@@ -1,0 +1,12 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<div class="wrap page__head page__head--wide">
+  <h1>News</h1>
+  <p class="lede">News about John Wood the Elder and John Wood the Younger: discoveries, restorations, books and events.</p>
+</div>
+<div class="wrap"><div class="cards cards--news">
+{% for post in site.posts %}{% include card.html item=post summary=true %}{% endfor %}
+</div></div>

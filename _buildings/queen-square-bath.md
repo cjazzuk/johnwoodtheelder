@@ -1,0 +1,36 @@
+---
+title: "Queen Square, Bath"
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1728 – 1736"
+year: 1728
+kind: building
+lat: 51.38395
+lng: -2.36430
+summary: "Queen Square was John Wood the Elder's first big development in Bath, built between 1728 and 1736. He lived in the square until his death in 1754."
+---
+
+Queen Square was John Wood the Elder's first big development in Bath. He leased the land from 1728 and the square was built between 1728 and 1736. It was named in honour of Queen Caroline, the wife of George II.
+
+John Wood the Elder designed the north side to look like one grand palace rather than a row of separate houses. He used the same idea later at [The Circus](/buildings/the-circus-bath/), and his son used it at the [Royal Crescent](/buildings/the-royal-crescent-bath/). Nikolaus Pevsner described Queen Square as ‘one of the finest Palladian compositions in England before 1730’.
+
+The obelisk in the centre of the square was put up by Beau Nash in 1738.
+
+John Wood the Elder lived in Queen Square, but sources differ on which house. Historic England and the Francis Hotel say he lived at No. 9 on the south side, now part of the hotel, until his death in 1754. Mowbray Green, writing in 1904, says he was living at No. 15 on the west side as early as 1730, in a house built for his own use with the finest staircase of the period in the district. Green also says a bronze tablet on No. 24, the middle house on the north side, marked it as one of his homes and the house where he died on 23 May 1754. In his will, signed in December 1753, he describes himself as ‘John Wood of Queen Square in the Parish of Walcott’. [Read about his will](/news/john-wood-the-elders-will/). [Read about the Francis Hotel's 2025 refurbishment](/news/john-woods-home-in-queen-square/).
+
+The eastern houses on the south side were bombed in 1942 and rebuilt in 1955.
+
+The west side was not built as John Wood the Elder first planned, because he could not find enough people to build there. Instead it was built as three separate blocks, with a lodge in the middle set behind a court. The centre was rebuilt in its present style by John Pinch about 1830. When it was finished the square had 25 houses.
+
+Green points out that the idea of making a row of houses look like one grand building was not new. Inigo Jones had done it at Covent Garden. He felt John Wood the Elder's real genius lay in planning a whole city: not just the buildings, but the way the squares and streets fit together.
+
+[St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/) and [Wood Street](/buildings/wood-street-bath/) were both part of the Queen Square development. A section of the square's original balustrade can be seen at the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/?p=157).
+
+2028 will be 300 years since work started on Queen Square.
+
+### Sources
+- [Historic England list entry 1394551 (Francis Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1394551)
+- [Wikipedia: Queen Square, Bath](https://en.wikipedia.org/wiki/Queen_Square,_Bath)
+- [Francis Hotel: the story of our building](https://www.francishotel.com/journals/journal/the-story-behind-our-beautiful-building/)
+- [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
+- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 37, 57–60. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

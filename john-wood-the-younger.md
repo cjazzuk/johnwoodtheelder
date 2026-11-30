@@ -1,0 +1,56 @@
+---
+title: John Wood the Younger
+permalink: /john-wood-the-younger/
+kicker: Biography · 1728 – 1781
+intro: The son who completed The Circus and went on to build the Royal Crescent.
+description: The life of John Wood the Younger (1728–1781), architect of the Royal Crescent and the Assembly Rooms in Bath.
+---
+
+John Wood the Younger completed his father's Circus and went on to build the Royal Crescent, the Assembly Rooms and many of the streets of upper Bath. He also designed country houses, churches and a hospital from Oxfordshire to Cornwall.
+
+Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of John Wood the Younger's buildings](/buildings/#younger).
+
+## Early life
+
+John Wood the Younger was born in February 1728, soon after his father settled in Bath, and was baptised in Bath Abbey. He was trained by his father and worked with him on his projects.
+
+From 1750 to 1754 he lived mostly in Liverpool, supervising the building of his father's Exchange, now [Liverpool Town Hall](/buildings/liverpool-town-hall/).
+
+In 1752 or early 1753 he married Elizabeth Brock, daughter of Richard and Mary Brock of Bostock Hall in Cheshire. Her brother Thomas Brock, Town Clerk of Chester, gave his name to [Brock Street](/buildings/brock-street-bath/) and was the first resident of No. 1 Royal Crescent.
+
+## Completing his father's work
+
+When John Wood the Elder died in May 1754, The Circus had only just been started. John Wood the Younger completed it to his father's design over the next fifteen years, along with [Gay Street](/buildings/gay-street-bath/). His own first buildings were [York Buildings](/buildings/york-buildings-bath/) and Prince's Buildings, begun in 1755.
+
+## The Royal Crescent and upper Bath
+
+He then went further than his father. [Brock Street](/buildings/brock-street-bath/) leads from The Circus to his masterpiece, [the Royal Crescent](/buildings/the-royal-crescent-bath/), built between 1767 and 1774: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
+
+Around it he laid out [Rivers Street](/buildings/rivers-street/), [Catharine Place](/buildings/catharine-place-bath/), [Russell Street](/buildings/russell-street-bath/), [Bennett Street](/buildings/bennett-street-bath/), [Alfred Street](/buildings/alfred-street-bath/) and [Miles's Buildings](/buildings/miless-buildings-bath/). His [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) became the centre of fashionable Bath. His only civic building in the city was [the Hot Bath](/buildings/the-hot-bath/), rebuilt in the 1770s.
+
+His style was plainer than his father's. Where The Circus has three orders of columns and a richly carved frieze, the Royal Crescent has a single order and very little decoration.
+
+## Beyond Bath
+
+His other works include [Buckland House](/buildings/buckland-house-oxfordshire/) in Oxfordshire (1757), [All Saints Church, Woolley](/buildings/all-saints-church-woolley/) (1761), [Kelston Park](/buildings/kelston-park/) (1765–70), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1771), [Hardenhuish Church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779), and in Cornwall [Acton Castle](/buildings/acton-castle-cornwall/), [Tregenna Castle](/buildings/tregenna-castle-st-ives/) and [Knill's Monument](/buildings/knills-monument/).
+
+In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Labourer’, the first British pattern book for labourers' cottages. [Read it on our Books page](/books/a-series-of-plans-for-cottages-or-habitations/).
+
+## Family and death
+
+He and Elizabeth had two sons and at least eight daughters. Several of the girls died young and are buried at Swainswick, among them Anna, aged five, in 1768. His daughter Mary married James Tomkinson of Dorfold in Cheshire in November 1781, and another daughter married Thomas Clutton of Kinnersley in Herefordshire in 1786. His daughter Jane, the last of the family to be buried at Swainswick, died unmarried in 1840 aged 84.
+
+He lived at [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758 and later at [Eagle House, Batheaston](/buildings/eagle-house-batheaston/), where he died on 16 June 1781. He was buried with his father at Swainswick on 24 June 1781. Many books give the year as 1782, but the Swainswick burial register shows it was 1781.
+
+He died deeply in debt, partly because of his father's building speculations. The story of his family afterwards is a sad one. In 1807 his widow Elizabeth, then 80 and living at Richmond in Surrey, asked the Bath Corporation for help, ‘having now little or nothing to exist upon’. They granted her £20 a year. She died in 1809.
+
+## What did he look like?
+
+For more than two hundred years there was no known picture of John Wood the Younger. In 2023 the History of Bath Research Group found miniature portraits of him and his father in Florence, owned by the family's descendants. They are the first accredited images of either man. [Read the story](/news/portraits-of-the-woods-discovered/).
+
+### Sources
+- David Crellin and John Oswin, [Understanding the Burials of the Wood Family and Others at Swainswick Church](https://historyofbath.org/images/documents/Understanding%20the%20Burials%20of%20the%20Wood%20Family%20and%20Others%20at%20Swainswick%20Church.pdf), History of Bath Research Group
+- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 152, 181–186. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Stanley A. Harris, ‘Sarah Clayton’s Letter and John Wood of Bath’, Transactions of the Historic Society of Lancashire and Cheshire, vol. 100 (1948)
+- [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
+- [Wikipedia: John Wood, the Younger](https://en.wikipedia.org/wiki/John_Wood,_the_Younger)

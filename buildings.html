@@ -1,0 +1,45 @@
+---
+layout: default
+title: Buildings
+permalink: /buildings/
+redirect_from: [/john-wood-the-elder-buildings/, /john-wood-the-younger-buildings/]
+description: Every known building by John Wood the Elder and John Wood the Younger, in Bath and beyond.
+---
+<div class="wrap page__head page__head--wide">
+  <h1>Buildings</h1>
+  <p class="lede">Every building we know of by John Wood the Elder and John Wood the Younger, in Bath and as far away as Liverpool and Cornwall. Some are still standing and some survive only in drawings.</p>
+  <div class="filter" role="group" aria-label="Filter by architect">
+    <button type="button" data-filter="all" aria-pressed="true">All <span>{{ site.buildings.size }}</span></button>
+    <button type="button" data-filter="elder" aria-pressed="false">The Elder <span>{{ site.buildings | where: "architect", "elder" | size }}</span></button>
+    <button type="button" data-filter="younger" aria-pressed="false">The Younger <span>{{ site.buildings | where: "architect", "younger" | size }}</span></button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="cards" id="building-list">
+    {% assign sorted = site.buildings | sort: "year", "last" %}
+    {% for b in sorted %}{% include card.html item=b %}{% endfor %}
+  </div>
+</div>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('[data-filter]');
+  var cards = document.querySelectorAll('#building-list .card');
+  function apply(f) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filter === f); });
+    cards.forEach(function (c) {
+      var a = c.dataset.architect;
+      c.hidden = !(f === 'all' || a === f || a === 'both');
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      apply(b.dataset.filter);
+      history.replaceState(null, '', b.dataset.filter === 'all' ? location.pathname : '#' + b.dataset.filter);
+    });
+  });
+  var h = location.hash.slice(1);
+  if (h === 'elder' || h === 'younger') apply(h);
+})();
+</script>

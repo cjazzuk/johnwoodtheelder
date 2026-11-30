@@ -1,0 +1,30 @@
+---
+title: "Duke Street, Bath"
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1748"
+year: 1748
+kind: building
+lat: 51.380556
+lng: -2.355833
+grid_ref: "ST 75324 64660"
+w3w: "agreed.hops.punk"
+image: /assets/img/duke-street-549a5564.jpeg
+image_alt: "Duke Street, Bath"
+image_credit: "Duke Street, Bath ([Photo: Geograph](https://www.geograph.org.uk/photo/1463613))"
+summary: "Duke Street, Bath was built in 1748 by John Wood the Elder."
+---
+
+Duke Street, Bath was built in 1748 by John Wood the Elder. Like [North Parade](/buildings/north-parade-bath/), [South Parade](/buildings/south-parade-bath/) and [Pierrepont Street](/buildings/pierrepont-street-bath/), it was part of his plan for a Royal Forum, which was never completed.
+
+John Wood the Elder designed the Bath stone front and different builders completed the houses behind it.
+
+The street overlooks the River Avon and is closed to traffic. Several of the houses are Grade I listed.
+
+<figure>
+  <img src="/assets/img/duke-street-thorpes-map-89a5fb8e.png" alt="" loading="lazy">
+  <figcaption markdown="span">Thorpe’s Map of Bath showing Duke Street.</figcaption>
+</figure>
+
+### Sources
+- [Wikipedia: Duke Street, Bath](https://en.wikipedia.org/wiki/Duke_Street,_Bath)

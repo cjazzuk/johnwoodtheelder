@@ -1,0 +1,28 @@
+---
+title: "St John's Hospital and Chandos Buildings, Bath"
+architect: elder
+architect_text: "John Wood the Elder"
+date_text: "1727 – 1730"
+year: 1727
+kind: building
+lat: 51.38065
+lng: -2.36170
+summary: "St John's Hospital and Chandos Buildings, for the Duke of Chandos, was John Wood the Elder's first job in Bath."
+---
+
+St John's Hospital and Chandos Buildings was John Wood the Elder's first job in Bath. In 1727 the Duke of Chandos employed him to rebuild part of St John's Hospital, the old almshouse next to the Cross Bath, as lodgings. John Wood the Elder reworked an earlier scheme, and the building, known as Chandos Buildings, was finished around 1730.
+
+Mowbray Green tells us the hospital was founded, according to tradition, in 1174 by Bishop Reginald Fitz Jocelin, for six poor brethren and six poor sisters. The old building was pulled down in 1727. A new hospital had been planned, probably by William Killigrew, and mostly set out before John Wood the Elder arrived, but he carried it on along the same lines and the rooms above were his first work in the city. Green calls it ‘most interesting as that of an architect only twenty-three years of age’.
+
+Chandos Buildings, to the north-west, form a three-sided court. John Wood the Elder wanted to make it a full square, but the garden in front could not be bought. Horace Walpole lived next door at Chapel Court House in 1765.
+
+John Wood the Elder also tells us that for this job he brought masons from Yorkshire and carpenters, joiners and plasterers from London, and that until then the lever, the pulley and the windlass had not been used by the builders of Bath.
+
+St John's Hospital is still an almshouse charity today and is one of the oldest in England.
+
+Next door is [the Hot Bath](/buildings/the-hot-bath/), which his son John Wood the Younger rebuilt in 1775 to 1778.
+
+### Sources
+- [Historic England list entry 1395488](https://historicengland.org.uk/listing/the-list/list-entry/1395488)
+- [St John's Foundation: our history](https://stjohnsbath.org.uk/about/history/)
+- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 35–39. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
