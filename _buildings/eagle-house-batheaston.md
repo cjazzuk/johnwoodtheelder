@@ -12,7 +12,7 @@ w3w: "aware.habit.pops"
 image: /assets/img/eagle-house-batheaston-be0391c9.jpeg
 image_alt: "Eagle House, Batheaston"
 image_credit: "Eagle House, Batheaston"
-summary: "There are consistent rumors that John Wood the Elder inhabited and carried out work at Eagle House, Batheaston, and that he even lived here. In the latest edition of “Architect of Obsession (pg.143)” Tim Mowl point to the facts that this rumor probably came about from “The History and Antiquities of the County of Somerset (pg.103)” Reverend John Collinson, published in 1791 states:"
+summary: "Eagle House, Batheaston was the home of John Wood the Younger from the early 1770s until his death in 1781. The story that his father lived here is probably a myth."
 ---
 
 #### John Wood the Younger lived here until he died in 1781
@@ -27,5 +27,10 @@ Their is no specific mention of John Wood the Elder and as this was written shor
 
 Mowbray Green, writing in 1904, took a different view. He called Eagle House the first home of John Wood the Elder as well as of his son. He thought it was a 17th century house rebuilt in 1724, before John Wood the Elder settled in Bath, and then improved by him when he came to live there, probably about 1729. Green says the roof without a parapet and the rubble walls show that John Wood the Elder did not rebuild it completely. The eagle on the front gives the house its name.
 
+Mowl and Earnshaw call the idea that John Wood the Elder lived at Eagle House a myth. The house was an older one, altered in 1724 while he was still in London, and given a new front in 1729 by an unknown local mason. All his life John Wood the Elder described himself as living in Walcot parish in Bath.
+
+John Wood the Younger, however, certainly lived here. His son Richard was baptised at Batheaston on 6 September 1773, and he died at Eagle House in June 1781. His executors advertised the house for sale later that year.
+
 ### Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 72. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143–144, 272

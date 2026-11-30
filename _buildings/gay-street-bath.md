@@ -17,9 +17,10 @@ summary: "Gay Street links Queen Square to the Circus. It was designed by John W
 
 Gay Street, Bath links [Queen Square](/buildings/queen-square-bath/) to [The Circus](/buildings/the-circus-bath/). It was designed by John Wood the Elder in 1735 and completed by his son John Wood the Younger. The land was leased to John Wood the Elder by Robert Gay, MP for Bath, and the street is named after him. The east side was built before the west side.
 
-No. 41, on the corner with Queen Square, was the home of John Wood the Younger. Jane Austen lived at No. 25.
+No. 41, on the corner with Queen Square, was built by John Wood the Elder for Richard Marchant, a wealthy Quaker, and was later the home of John Wood the Younger. Jane Austen lived at No. 25.
 
 The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, better known as Mrs Piozzi, lived here in 1781. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
 
 ### Sources
 - [Wikipedia: Gay Street, Bath](https://en.wikipedia.org/wiki/Gay_Street,_Bath)
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 272

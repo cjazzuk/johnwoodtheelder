@@ -17,7 +17,7 @@ The will names his family as they were at the end of 1753:
 
 - his wife Jenney, who was left the use of his houses and land for her life and made sole executrix
 - his son John Wood the Younger, who was left £150 a year while his mother lived, and the estate after her death
-- his daughter Jane Maria Wood, who was left £100 a year while unmarried, or £5,000 if she married with a proper settlement
+- his daughter Jane Maria Wood, who was left £100 a year while unmarried, or £5,000 if she married with a proper settlement. She soon married Henry Coulthurst
 - his son Thayer Allen Wood, then an apprentice, who was left £20 a year, then £800 ‘to begin his Trade with’ and a further £700 five years later
 - his daughter Elizabeth Street, already married, who after her mother’s death was to have the interest on £1,000, kept well away from her husband, ‘who is to have nothing to do therewith’
 

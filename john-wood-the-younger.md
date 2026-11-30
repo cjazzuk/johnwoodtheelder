@@ -14,7 +14,7 @@ Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of
 
 John Wood the Younger was born in February 1728, soon after his father settled in Bath, and was baptised in Bath Abbey. He was trained by his father and worked with him on his projects.
 
-From 1750 to 1754 he lived mostly in Liverpool, supervising the building of his father's Exchange, now [Liverpool Town Hall](/buildings/liverpool-town-hall/).
+From 1750 to 1754 he lived mostly in Liverpool, supervising the building of his father's Exchange, now [Liverpool Town Hall](/buildings/liverpool-town-hall/). While he was there he joined a sociable club called the Ugly Face Club.
 
 In 1752 or early 1753 he married Elizabeth Brock, daughter of Richard and Mary Brock of Bostock Hall in Cheshire. Her brother Thomas Brock, Town Clerk of Chester, gave his name to [Brock Street](/buildings/brock-street-bath/) and was the first resident of No. 1 Royal Crescent.
 
@@ -40,7 +40,7 @@ In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Lab
 
 He and Elizabeth had two sons and at least eight daughters. Several of the girls died young and are buried at Swainswick, among them Anna, aged five, in 1768. His daughter Mary married James Tomkinson of Dorfold in Cheshire in November 1781, and another daughter married Thomas Clutton of Kinnersley in Herefordshire in 1786. His daughter Jane, the last of the family to be buried at Swainswick, died unmarried in 1840 aged 84.
 
-He lived at [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758 and later at [Eagle House, Batheaston](/buildings/eagle-house-batheaston/), where he died on 16 June 1781. He was buried with his father at Swainswick on 24 June 1781. Many books give the year as 1782, but the Swainswick burial register shows it was 1781.
+He lived at [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758, and by 1773 at [Eagle House, Batheaston](/buildings/eagle-house-batheaston/), where his son Richard was baptised that September. He died at Eagle House on 16 June 1781. He was buried with his father at Swainswick on 24 June 1781. Many books give the year as 1782, but the Swainswick burial register shows it was 1781.
 
 He died deeply in debt, partly because of his father's building speculations. The story of his family afterwards is a sad one. In 1807 his widow Elizabeth, then 80 and living at Richmond in Surrey, asked the Bath Corporation for help, ‘having now little or nothing to exist upon’. They granted her £20 a year. She died in 1809.
 
@@ -53,4 +53,5 @@ For more than two hundred years there was no known picture of John Wood the Youn
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 152, 181–186. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - Stanley A. Harris, ‘Sarah Clayton’s Letter and John Wood of Bath’, Transactions of the Historic Society of Lancashire and Cheshire, vol. 100 (1948)
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143, 244, 272
 - [Wikipedia: John Wood, the Younger](https://en.wikipedia.org/wiki/John_Wood,_the_Younger)

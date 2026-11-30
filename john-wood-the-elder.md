@@ -16,9 +16,9 @@ Very little is certain about John Wood the Elder's early life, and he said almos
 
 A John Wood, son of George Wood, was baptised at St James's Church in Bath on 26 August 1704. For many years he was said to be the son of a Bath builder, but the History of Bath Research Group has pointed out that the original register describes George Wood as an exciseman. When John Wood the Elder died, the Bath Journal said he was ‘in the fiftieth Year of his Age’, which fits a birth in 1704. Some historians still think he may have come from Yorkshire or London.
 
-What we do know is that as a young man he worked for Robert Benson, Lord Bingley, at Bramham Park in Yorkshire. A payment to a John Wood appears in Lord Bingley's bank account in November 1719, and in 1728 the Duke of Chandos described him as ‘bred up … under such a Master as My Lord Bingley’. In the early 1720s he was also involved in building on the Harley and Cavendish estate in London.
+A sermon preached in Bath in 1766 claimed him as an old pupil of the Blue Coat charity school, though his name has not been found in the school's records. The first definite record of him as an adult is in London: late in 1721, when he was only seventeen, he leased a plot of land north of Oxford Street on Lord Harley's Cavendish estate, intending to build a house on it.
 
-He was already thinking about Bath. In his own words, in 1725 he ‘procured a plan of the town, which was sent me into Yorkshire’, and in his spare hours drew up designs for new building on the north-west and north-east sides of the city.
+He also worked for Robert Benson, Lord Bingley, at Bramham Park in Yorkshire. A payment to a John Wood appears in Lord Bingley's bank account in November 1719, and in 1728 the Duke of Chandos described him as ‘bred up … under such a Master as My Lord Bingley’. He was already thinking about Bath. In his own words, in 1725 he ‘procured a plan of the town, which was sent me into Yorkshire’, and in his spare hours drew up designs for new building on the north-west and north-east sides of the city.
 
 In January 1726 a John Wood married Jenny Withers in London. The History of Bath Research Group believes this was the architect, and that the old story that his wife was a Jane Chivers of Bath is probably wrong.
 
@@ -26,7 +26,7 @@ In January 1726 a John Wood married Jenny Withers in London. The History of Bath
 
 John Wood the Elder came to Bath in 1727 to work for the Duke of Chandos at [St John's Hospital](/buildings/st-johns-hospital-chandos-buildings-bath/), when he was only twenty-three. He brought masons from Yorkshire and carpenters, joiners and plasterers from London, and claimed that until then the lever, the pulley and the windlass were not used by the builders of Bath.
 
-The city council made light of his grand schemes, so he went outside the old city walls. He leased land from Robert Gay and from 1728 built [Queen Square](/buildings/queen-square-bath/), named in honour of Queen Caroline. He designed the fronts, divided the ground into plots and let them to builders, who built the houses behind his design. It was the start of speculative building in Bath.
+The city council made light of his grand schemes, so he went outside the old city walls. He leased land from Robert Gay and from 1728 built [Queen Square](/buildings/queen-square-bath/), named in honour of Queen Caroline. He made his own home at No. 9, the centre of the south side. He designed the fronts, divided the ground into plots and let them to builders, who built the houses behind his design. It was the start of speculative building in Bath.
 
 ## A classical city
 
@@ -48,7 +48,7 @@ His books include ‘An Essay towards a Description of Bath’, ‘The Origin of
 
 ## Family and death
 
-His will, signed in December 1753, names his wife Jenney, his sons John and Thayer Allen Wood, and his daughters Jane Maria Wood and Elizabeth Street. At least two other children had already died: his son William Lewen Wood, buried at Swainswick in December 1750 aged 17, and his daughter Mary, buried at Batheaston earlier the same year. By then he was also a Justice of the Peace for Somerset.
+His will, signed in December 1753, names his wife Jenney, his sons John and Thayer Allen Wood, and his daughters Jane Maria Wood and Elizabeth Street. Jane Maria later married Henry Coulthurst, and Elizabeth had married William Street. Mowl and Earnshaw suggest Thayer Allen's names recall two men his father had hoped would back his early schemes, Humphry Thayer and Ralph Allen. At least two other children had already died: his son William Lewen Wood, buried at Swainswick in December 1750 aged 17, and his daughter Mary, buried at Batheaston earlier the same year. By then he was also a Justice of the Peace for Somerset.
 
 John Wood the Elder died at about three o'clock in the morning on 23 May 1754 ‘after a long and tedious illness’. He was buried at St Mary's Church, Swainswick, on 26 May, as he had asked, ‘in the same Grave with my deceased Children’. His wife Jenney was buried with him in 1766. [Read about his will](/news/john-wood-the-elders-will/) and [the restoration of his grave](/news/john-wood-the-elders-graves-restored/).
 
@@ -67,4 +67,5 @@ Nikolaus Pevsner called him ‘one of the outstanding architects of the day’. 
 - [Bath Record Office: Swainswick burials](https://www.batharchives.co.uk/cemeteries/swainswick/john-wood)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 35–37, 59. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 14–16, 77, 251
 - [Wikipedia: John Wood, the Elder](https://en.wikipedia.org/wiki/John_Wood,_the_Elder)

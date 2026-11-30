@@ -7,7 +7,7 @@ year: 1728
 kind: building
 lat: 51.38395
 lng: -2.36430
-summary: "Queen Square was John Wood the Elder's first big development in Bath, built between 1728 and 1736. He lived in the square until his death in 1754."
+summary: "Queen Square was John Wood the Elder's first big development in Bath, built between 1728 and 1736. He lived at No. 9 until his death in 1754."
 ---
 
 Queen Square was John Wood the Elder's first big development in Bath. He leased the land from 1728 and the square was built between 1728 and 1736. It was named in honour of Queen Caroline, the wife of George II.
@@ -16,7 +16,7 @@ John Wood the Elder designed the north side to look like one grand palace rather
 
 The obelisk in the centre of the square was put up by Beau Nash in 1738.
 
-John Wood the Elder lived in Queen Square, but sources differ on which house. Historic England and the Francis Hotel say he lived at No. 9 on the south side, now part of the hotel, until his death in 1754. Mowbray Green, writing in 1904, says he was living at No. 15 on the west side as early as 1730, in a house built for his own use with the finest staircase of the period in the district. Green also says a bronze tablet on No. 24, the middle house on the north side, marked it as one of his homes and the house where he died on 23 May 1754. In his will, signed in December 1753, he describes himself as ‘John Wood of Queen Square in the Parish of Walcott’. [Read about his will](/news/john-wood-the-elders-will/). [Read about the Francis Hotel's 2025 refurbishment](/news/john-woods-home-in-queen-square/).
+John Wood the Elder lived at No. 9, the centre house of the south side, now part of the Francis Hotel. From there he looked straight across to the obelisk and his grand north side. Historic England, the hotel, and Tim Mowl and Brian Earnshaw all agree on this, and in legal documents he always described himself as living in Walcot parish. Mowbray Green, writing in 1904, thought his home was No. 15 on the west side, and that a plaque on No. 24 marked the house where he died. But Mowl and Earnshaw point out that No. 15 was Sir Robert Throckmorton's house in 1754. In his will, signed in December 1753, he describes himself as ‘John Wood of Queen Square in the Parish of Walcott’. [Read about his will](/news/john-wood-the-elders-will/). [Read about the Francis Hotel's 2025 refurbishment](/news/john-woods-home-in-queen-square/).
 
 The eastern houses on the south side were bombed in 1942 and rebuilt in 1955.
 
@@ -34,3 +34,4 @@ Green points out that the idea of making a row of houses look like one grand bui
 - [Francis Hotel: the story of our building](https://www.francishotel.com/journals/journal/the-story-behind-our-beautiful-building/)
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 37, 57–60. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 77, 143, 278
