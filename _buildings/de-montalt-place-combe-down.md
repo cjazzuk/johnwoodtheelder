@@ -15,14 +15,32 @@ image_credit: "De Montalt Place (now Church Road), Combe Down, on Thomas Thorpe'
 summary: "De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729…"
 ---
 
-De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729. It is a terrace of 11 cottages that Ralph Allen built to house the men who worked in his stone quarries. The centre cottage, with a pediment and a sun dial, was the home of Richard Jones, Ralph Allen's clerk of works. It is now known as Dial House.
+De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729. It is a terrace of 11 cottages that Ralph Allen built to house the men who worked in his stone quarries. They were the first houses on Combe Down. The centre cottage, with a pediment and a sun dial, was the home of Richard Jones, Ralph Allen's clerk of works. It is now known as Dial House.
 
-Ralph Allen bought land on Combe Down in the 1720s and quarried the Bath stone there, both above ground and in mines underneath what is now the village. The stone was taken downhill on rails to his stone yard at Widcombe and ferried across the river to build Georgian Bath.
+In 1780 Edmund Rack of the Bath and West of England Society wrote that ‘the entire village of Combe Down consists of 11 houses built by Ralph Allen in 1729, for his quarrymen’.
 
-After Ralph Allen's death in 1764, his heir, Earl De Montalt, gave up the stone business and turned Combe Down into a health resort. He did up the quarrymen's cottages for people recovering from illness, and the terrace now carries his name.
+## Ralph Allen's quarries
 
-For more about the history of the village, visit the [Combe Down Heritage Society](https://combedownheritage.org.uk/combe-down/history).
+Ralph Allen bought land on Combe Down in the 1720s and quarried the Bath stone there, both above ground and in mines underneath what is now the village. The stone was taken downhill on rails to his stone yard at Widcombe and ferried across the river to build Georgian Bath. His own house, [Prior Park](/buildings/prior-park-bath/), also designed by John Wood the Elder, was built just to the north to show off the quality of the stone.
+
+## After Ralph Allen
+
+When Ralph Allen died in 1764 the cottages passed to his widow Elizabeth, who died in 1766, and then to his niece Gertrude, wife of William Warburton, Bishop of Gloucester. At that time the terrace was known as ‘The Old Rank’.
+
+On 28 May 1788 it was conveyed to Cornwallis Maude, Lord de Montalt, whose late wife Mary was another of Ralph Allen's nieces, and it took his name. The deed lists the tenants of the day. One house was a pub kept by William Butler, and the others were let to Mordecai Rolwell, William Birchall, Charles Davis, Edward Morton, Thomas Guest, Mrs Dinah Skrine, William Orchard, Robert and Thomas Ward, Mr Grant and William Warren, at rents of between £2 and just over £15 a year.
+
+Lord de Montalt gave up the stone business and turned Combe Down into a health resort, doing up the cottages for people recovering from illness. His family sold off their Bath property in the early 1800s, and by 1820 single houses in De Montalt Place were being sold at auction.
+
+## Who lived there
+
+By the 19th century the quarrymen had moved on. The 1841 census shows lodging house keepers, people of independent means, a baker, a laundress, the quarry master Isaac Sumsion at No. 10 and a schoolmistress, Ann Hewlett, who ran a school for young ladies at No. 11.
+
+No. 5 was the home of a Mr Steart, probably George Steart of De Montalt Mill, the paper makers whose coloured papers were used by J. M. W. Turner. His widow Maria lived there until 1861. John Miner, a baker and later a gardener, lived at No. 8 before taking his family to Australia in the 1850s, and in 1858 Emma Scott-Waring moved her school for young ladies from Bristol to No. 1.
+
+By 1891 the residents included a pharmaceutical chemist, a cabinet maker and several widows and single ladies. The cottages built for quarrymen had become respectable middle-class homes.
+
+For much more about the people who lived here, see [De Montalt Place 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/) on the Prior to Now website, and the [Combe Down Heritage Society](https://combedownheritage.org.uk/combe-down/history).
 
 ### Sources
+- Combe Down Heritage Society (Prior to Now), [De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/), quoting the 1788 conveyance, the 1841 and 1891 censuses and the Bath Chronicle
 - [Combe Down Heritage Society: History](https://combedownheritage.org.uk/combe-down/history)
-
