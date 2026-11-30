@@ -9,9 +9,9 @@ lat: 51.401389
 lng: -2.300833
 grid_ref: "ST 79161 66962"
 w3w: "give.civil.globe"
-image: /assets/img/titan-barrow-2bf62026.jpg
-image_alt: "Titan Barrow"
-image_credit: "Titan Barrow designed by John Wood the Elder"
+image: /assets/img/titan-barrow-drawing-3d99e161.png
+image_alt: "John Wood the Elder's elevation of Titanbarrow Logia"
+image_credit: "Titanbarrow Logia as designed by John Wood the Elder, from his ‘A Description of Bath’"
 summary: "Titanbarrow Logia (Titan Barrow) was built for Southwell Pigott in 1748 by John Wood the Elder."
 ---
 
@@ -30,10 +30,6 @@ Mowbray Green was able to see John Wood the Elder's original plans and the build
 With a little extra work the whole house cost £752 10s. Green reckoned in 1904 that the same house would cost at least £2,500 to build. He also noted that the windows had since been altered and the balustrades removed.
 
 Titan Barrow was featured in [House and Garden](https://www.houseandgarden.co.uk/gallery/georgian-house-bath-renovation) magazine February 2020
-
-<figure>
-  <img src="/assets/img/titan-barrow-drawing-3d99e161.png" alt="Titan Barrow designed by John Wood the Elder" loading="lazy">
-</figure>
 
 In July 2026 the house was reported to be for sale. [Read the news](/news/titan-barrow-for-sale/).
 

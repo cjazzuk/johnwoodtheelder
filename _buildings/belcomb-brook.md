@@ -9,9 +9,9 @@ lat: 51.344444
 lng: -2.263611
 grid_ref: "ST 81738 60637"
 w3w: "distilled.protester.violin"
-image: /assets/img/belcomb-brook-2ffc2a00.jpg
-image_alt: "Belcomb Brook designed by John Wood the Elder"
-image_credit: "Belcomb Brook (now known as Belcombe Court) designed by John Wood the Elder"
+image: /assets/img/belcomb-brook-drawing-2eb90503.png
+image_alt: "John Wood the Elder's elevation of Belcomb Brook Villa"
+image_credit: "Belcomb Brook Villa as designed by John Wood the Elder, from his ‘A Description of Bath’"
 summary: "In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new house. Belcomb Brook (Known today as Belcombe Court) …"
 ---
 
@@ -28,7 +28,3 @@ In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new hou
 Belcombe Court was featured in [House and Garden](https://www.houseandgarden.co.uk/gallery/belcombe-court-gardens-in-wiltshire) magazine December 2020.
 For more information about the House and Gardens at [Belcombe Court www.belcombe.com](https://www.belcombe.com/)
 
-<figure>
-  <img src="/assets/img/belcomb-brook-drawing-2eb90503.png" alt="Belcomb Brook" loading="lazy">
-  <figcaption markdown="span">From John Wood the Elder’s ‘A Description of Bath’</figcaption>
-</figure>
