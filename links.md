@@ -24,7 +24,15 @@ The History of Bath Research Group has published an excellent series of twelve [
 
 ## Museum of Bath Architecture
 
-The [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/) owns John Wood the Elder's set of drawing instruments, made by the leading 18th-century instrument maker Thomas Heath. The museum acquired them in March 2016.
+The [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/) owns John Wood the Elder's set of drawing instruments, made by the leading 18th-century instrument maker Thomas Heath. The museum acquired them in March 2016. The museum is closed at present for repairs, but research visits can be arranged.
+
+## The Georgian Group
+
+The [Georgian Group](https://georgiangroup.org.uk/) has put its Journal and symposium papers online free of charge. Three are about the Woods:
+
+- Tim Mowl, [‘Prehistory and Palladian: John Wood’s King’s Circus, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2021/12/GGS_1988_Symposium_04_Mowl_0001.pdf) (1988)
+- David Wilson, [‘A rare portrait of the famous architect and town planner of Bath, John Wood the elder (1704–54)’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGJ_2015_04_Wilson.pdf) (2015)
+- Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf) (1986)
 
 ## Bath in Time
 

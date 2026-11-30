@@ -30,4 +30,4 @@ It is Grade I listed and Historic England describes it as ‘one of the finest s
 ### Sources
 - [Wikipedia: Liverpool Town Hall](https://en.wikipedia.org/wiki/Liverpool_Town_Hall)
 - Stanley A. Harris, ‘Sarah Clayton’s Letter and John Wood of Bath’, Transactions of the Historic Society of Lancashire and Cheshire, vol. 100 (1948)
-- David Wilson, ‘A rare portrait of the famous architect and town planner of Bath, John Wood the elder (1704–54)’, The Georgian Group Journal, vol. XXIII (2015), pp. 47–64
+- David Wilson, [‘A rare portrait of the famous architect and town planner of Bath, John Wood the elder (1704–54)’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGJ_2015_04_Wilson.pdf), The Georgian Group Journal, vol. XXIII (2015), pp. 47–64

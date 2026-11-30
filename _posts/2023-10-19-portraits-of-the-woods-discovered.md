@@ -21,7 +21,7 @@ David Crellin told the story of the discovery in a longer talk at BRLSI in Queen
 
 This is a wonderful discovery. You can see the portraits in the BBC and Bath Newseum reports below. We have not shown them here because they belong to the family.
 
-This is not the first claimed likeness. In 2015 David Wilson wrote in ‘The Georgian Group Journal’ about a mid-18th century carved wooden bust which he believed shows John Wood the Elder. The History of Bath Research Group’s article [The Portrait of John Wood That Never Was](https://historyofbath.org/images/documents/John%20Wood%2011%20-%20The%20Portrait%20of%20John%20Wood%20that%20Never%20Was.pdf) is also well worth a read.
+This is not the first claimed likeness. In 2015 David Wilson wrote in [‘The Georgian Group Journal’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGJ_2015_04_Wilson.pdf) about a mid-18th century carved wooden bust which he believed shows John Wood the Elder. The History of Bath Research Group’s article [The Portrait of John Wood That Never Was](https://historyofbath.org/images/documents/John%20Wood%2011%20-%20The%20Portrait%20of%20John%20Wood%20that%20Never%20Was.pdf) is also well worth a read.
 
 Read more:
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) (20 October 2023)

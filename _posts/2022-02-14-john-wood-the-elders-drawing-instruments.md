@@ -15,4 +15,4 @@ The set is housed in a silver and fish skin case which has his familiar coat of 
   <img src="/assets/img/john-wood-the-elder-drawing-instruments-bbce0ed6.jpeg" alt="John Wood the Elder’s drawing instruments" loading="lazy">
 </figure>
 
-The set is on display at the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/).
+The set belongs to the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/). The museum is closed at present.
