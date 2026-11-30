@@ -21,11 +21,11 @@ The church at Tyberton in Herefordshire was rebuilt by William Brydges, a cousin
 
 John Wood the Elder began work at Tyberton in the spring of 1728. As well as the house, Tyberton Court, he designed a new east end for the church with an extraordinary altarpiece. It is oak panelling lining the east end of the chancel, divided by hanging festoons carved with the symbols of the Passion: the Cross, the ladder and pincers, the Crown of Thorns, scourges, swords and staves. William Brydges seems to have chosen the symbols, and John Wood the Elder designed it.
 
-The altarpiece gave him a lot of trouble. He tried to have a plaster model made in London but found the price too high, and tried a carver in Bristol without success. In the end he had the joinery and carving done in Bath. In February 1729 it was loaded onto barges and sent by river, along with timber for the house: ‘An Altar Peice of Norway Oak Containing 11 Panels’, two hampers and a hogshead of carving, and two boxes of balusters. He wrote to William Brydges that ‘if it had not been purely to oblige you I wou'd not have meddled with it upon any Acct.’
+The altarpiece gave him a lot of trouble. He tried to have a plaster model made in London but found the price too high, and tried a carver in Bristol without success. In the end he had the joinery and carving done in Bath. Early one February it was finally loaded onto barges and sent by river, along with timber for the house: ‘An Altar Peice of Norway Oak Containing 11 Panels’, two hampers and a hogshead of carving, and two boxes of balusters. He wrote to William Brydges that ‘if it had not been purely to oblige you I wou'd not have meddled with it upon any Acct.’
 
 The local workmen were not sure about him at first. One said that ‘Surveyors were all Rogues and good for nothing but to make mischief between Gent. and their workmen’. The carver is not named anywhere in the letters.
 
 Tyberton Court was demolished in 1952, but the church is much as John Wood the Elder left it. It was restored in 1879, when the round-headed windows were changed to lancets.
 
 ### Sources
-- Bruce A. Bailey, ‘William Brydges and the Rebuilding of Tyberton Church’, Transactions of the Woolhope Naturalists’ Field Club. Based on John Wood the Elder’s letters to William Brydges in the Brydges papers at Hereford.
+- Bruce A. Bailey, ‘William Brydges and the Rebuilding of Tyberton Church’, [Transactions of the Woolhope Naturalists’ Field Club, vol. XXXVII (1961–63), pp. 210–221](https://www.woolhopeclub.org.uk/system/files/documents/transaction/woolhope-club-transactions-volume-xxxvii-1961-1962-1963.pdf). Free to read on the Woolhope Club website. Based on John Wood the Elder’s letters to William Brydges in the Brydges papers at Hereford.
