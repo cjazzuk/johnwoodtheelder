@@ -9,9 +9,9 @@ lat: 51.393333
 lng: -2.429167
 grid_ref: "ST 70242 66129"
 w3w: "period.engineers.vies"
-image: /assets/img/kelston-park-6c0839a9.jpg
-image_alt: "Kelston Park"
-image_credit: "Kelston Park"
+image: /assets/img/kelston-park-rwendland.jpg
+image_alt: "Kelston Park from across the valley"
+image_credit: "Kelston Park from across the valley. Photo: [Rwendland](https://commons.wikimedia.org/wiki/File:Kelston_Park,_from_across_valley.jpg), via Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))"
 summary: "Kelston Park was built by John Wood the Younger between 1765 and 1770 for Sir Caesar Hawkins, surgeon to George II and George III."
 ---
 

@@ -9,9 +9,9 @@ lat: 51.386111
 lng: -2.364167
 grid_ref: "ST 74761 65279"
 w3w: "found.hill.think"
-image: /assets/img/circus-2-8a0f5b46.jpg
+image: /assets/img/the-circus-robert-lamb.jpg
 image_alt: "The Circus, Bath"
-image_credit: ""
+image_credit: "The Circus, Bath. Photo: [Robert Lamb](https://www.geograph.org.uk/photo/2905772), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Circus, originally called King's Circus, was designed by John Wood the Elder. Less than three months after the first stone was laid in 1754 …"
 ---
 

@@ -10,9 +10,9 @@ lat: 51.376111
 lng: -2.353056
 grid_ref: "ST 75516 64177"
 w3w: "gain.prep.hook"
-image: /assets/img/ralph-allen-cottages-ea713895.jpeg
-image_alt: "Ralph Allen Cottages"
-image_credit: ""
+image: /assets/img/ralph-allen-cottages-jaggery.jpg
+image_alt: "Ralph Allen's Cottages, Prior Park Road, Bath"
+image_credit: "Ralph Allen's Cottages, Prior Park Road. Photo: [Jaggery](https://www.geograph.org.uk/photo/6212224), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Ralph Allen Cottages were built in 1740 by John Wood the Elder by Ralph Allen to provide homes for his workers…"
 ---
 

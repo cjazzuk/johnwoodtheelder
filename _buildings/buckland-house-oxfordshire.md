@@ -7,9 +7,9 @@ year: 1757
 kind: building
 lat: 51.6799271
 lng: -1.5100047
-image: /assets/img/buckland-house-9d6a0caf.jpeg
-image_alt: "Buckland House"
-image_credit: "Buckland House, Faringdon, Oxfordshire. Photo [britishlistedbuildings.co.uk](https://britishlistedbuildings.co.uk/101368380-buckland-house-buckland)"
+image: /assets/img/buckland-house-mick-crawley.jpg
+image_alt: "Buckland House, Oxfordshire"
+image_credit: "Buckland House, with its two octagonal pavilions. Photo: [Mick Crawley](https://www.geograph.org.uk/photo/2214187), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Buckland House was built in 1757 by John Wood the Younger for Sir Robert Throckmorton to replace a previous manor house."
 ---
 

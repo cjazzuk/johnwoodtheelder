@@ -9,9 +9,9 @@ lat: 50.204444
 lng: -5.478333
 grid_ref: "SW 51893 39631"
 w3w: "perfectly.juggler.cape"
-image: /assets/img/tregenna-castle-edb8046b.jpeg
+image: /assets/img/tregenna-castle-andy-f.jpg
 image_alt: "Tregenna Castle, St Ives"
-image_credit: ""
+image_credit: "The north front of Tregenna Castle. Photo: [Andy F](https://www.geograph.org.uk/photo/1551892), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Tregenna Castle was built in 1773 to 1774 for Samuel Stephens by John Wood the Younger."
 ---
 

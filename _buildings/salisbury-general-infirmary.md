@@ -9,9 +9,9 @@ lat: 51.068889
 lng: -1.799722
 grid_ref: "SU 14135 29962"
 w3w: "will.pulled.dizzy"
-image: /assets/img/salisbury-old-infirmary-093ef84d.jpg
-image_alt: "Salisbury General Infirmary"
-image_credit: "Salisbury General Infirmary"
+image: /assets/img/salisbury-infirmary-philip-halling.jpg
+image_alt: "The former General Infirmary, Salisbury"
+image_credit: "The former General Infirmary, Salisbury. Photo: [Philip Halling](https://www.geograph.org.uk/photo/4097758), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The red-brick Salisbury General Infirmary was built in 1771 from designs by John Wood the Younger…"
 ---
 

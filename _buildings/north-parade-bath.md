@@ -9,9 +9,9 @@ lat: 51.380833
 lng: -2.356667
 grid_ref: "ST 75279 64702"
 w3w: "monday.mouth.beam"
-image: /assets/img/north-parade-df4af942.jpeg
+image: /assets/img/north-parade-lewis-clarke.jpg
 image_alt: "North Parade, Bath"
-image_credit: "North Parade, Bath"
+image_credit: "North Parade, Bath. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/7905226), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "North Parade was built around 1741 by John Wood the Elder as part of his unfinished Royal Forum."
 ---
 

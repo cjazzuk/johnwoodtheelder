@@ -9,9 +9,9 @@ lat: 51.383333
 lng: -2.362778
 grid_ref: "ST 74859 64970"
 w3w: "froth.firms.family"
-image: /assets/img/wood-street-0efb2809.jpeg
+image: /assets/img/wood-street-lewis-clarke.jpg
 image_alt: "Wood Street, Bath"
-image_credit: "Wood Street, Bath"
+image_credit: "Wood Street, Bath. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/1123764), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Wood Street was designed by John Wood the Elder as part of his Queen Square development, and was among the first houses he built."
 ---
 

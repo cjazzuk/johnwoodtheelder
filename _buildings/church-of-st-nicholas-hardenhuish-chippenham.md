@@ -7,9 +7,9 @@ year: 1779
 kind: building
 lat: 51.4717014
 lng: -2.1320036
-image: /assets/img/st-nicholas-church-hardenhuish-6149935b.jpg
+image: /assets/img/hardenhuish-church-des-blenkinsopp.jpg
 image_alt: "St Nicholas Church, Hardenhuish"
-image_credit: ""
+image_credit: "St Nicholas Church, Hardenhuish. Photo: [Des Blenkinsopp](https://www.geograph.org.uk/photo/7927601), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Church of St. Nicholas, Hardenhuish was built in 1779 by John Wood the Younger."
 ---
 

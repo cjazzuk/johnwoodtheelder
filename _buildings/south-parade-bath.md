@@ -9,9 +9,9 @@ lat: 51.38
 lng: -2.356667
 grid_ref: "ST 75282 64606"
 w3w: "teeth.gladiators.rotate"
-image: /assets/img/south-parade-69b4089c.jpeg
+image: /assets/img/south-parade-stephen-richards.jpg
 image_alt: "South Parade, Bath"
-image_credit: "South Parade, Bath"
+image_credit: "South Parade, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3802828), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "South Parade was built around 1743 by John Wood the Elder as part of his unfinished Royal Forum."
 ---
 

@@ -9,9 +9,9 @@ lat: 50.105556
 lng: -5.425833
 grid_ref: "SW 55139 28438"
 w3w: "boggles.vowel.racked"
-image: /assets/img/acton-castle-8b491ae8.jpeg
+image: /assets/img/acton-castle-lewis-clarke.jpg
 image_alt: "Acton Castle, Cornwall"
-image_credit: "Acton Castle, Cornwall"
+image_credit: "Acton Castle, Cornwall. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/5750523), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Acton Castle over looking St Michael’s Mount in Cornwall was built in 1773. It was designed by John Wood the Younger …"
 ---
 

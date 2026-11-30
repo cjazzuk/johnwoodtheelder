@@ -9,9 +9,9 @@ lat: 53.407222
 lng: -2.991667
 grid_ref: "SJ 34180 90490"
 w3w: "normal.booth.milk"
-image: /assets/img/liverpool-town-hall-37869aa3.jpeg
+image: /assets/img/liverpool-town-hall-david-dixon.jpg
 image_alt: "Liverpool Town Hall"
-image_credit: "Liverpool Town Hall"
+image_credit: "Liverpool Town Hall. Photo: [David Dixon](https://www.geograph.org.uk/photo/4454313), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Liverpool Town Hall was built between 1749 and 1754 to a design by John Wood the Elder replacing an earlier town hall nearby."
 ---
 
