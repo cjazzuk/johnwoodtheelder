@@ -36,4 +36,4 @@ exclude: [Gemfile, Gemfile.lock, vendor, README.md, CLAUDE.md, .bundle, tools]
 
 # Cookie-free visitor counting (GoatCounter). Put the site code here, e.g. johnwoodtheelder
 # (from https://johnwoodtheelder.goatcounter.com). Leave blank to turn analytics off.
-goatcounter: ""
+goatcounter: "johnwoodtheelder"
