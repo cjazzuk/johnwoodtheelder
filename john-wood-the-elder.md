@@ -1,5 +1,6 @@
 ---
-title: John Wood the Elder
+title: "John Wood the Elder: his life"
+heading: John Wood the Elder
 permalink: /john-wood-the-elder/
 kicker: Biography · 1704 – 1754
 intro: Surveyor, builder, antiquarian and the architect who gave Bath the identity it has today.

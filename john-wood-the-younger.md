@@ -1,5 +1,6 @@
 ---
-title: John Wood the Younger
+title: "John Wood the Younger: his life"
+heading: John Wood the Younger
 permalink: /john-wood-the-younger/
 kicker: Biography · 1728 – 1781
 intro: The son who completed The Circus and went on to build the Royal Crescent.

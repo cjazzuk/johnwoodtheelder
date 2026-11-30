@@ -22,7 +22,7 @@ John Wood the Elder designed the Bath stone front and different builders complet
 The street overlooks the River Avon and is closed to traffic. Several of the houses are Grade I listed.
 
 <figure>
-  <img src="/assets/img/duke-street-thorpes-map-89a5fb8e.jpg" alt="" loading="lazy">
+  <img src="/assets/img/duke-street-thorpes-map-89a5fb8e.jpg" alt="Thorpe’s map of Bath showing Duke Street" loading="lazy">
   <figcaption markdown="span">Thorpe’s Map of Bath showing Duke Street.</figcaption>
 </figure>
 

@@ -1,5 +1,5 @@
 ---
-title: "Architect of Obsession"
+title: "Architect of Obsession: the new edition"
 date: 2022-06-17
 image: /assets/img/architect-of-obsession-776ba54b.jpeg
 image_alt: "Architect of Obsession"

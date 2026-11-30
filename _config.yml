@@ -4,6 +4,8 @@ description: A gazetteer of the buildings, writings and legacy of John Wood the 
 url: https://www.johnwoodtheelder.co.uk
 baseurl: ""
 lang: en-GB
+# Picture used when a page is shared on social media and has no image of its own
+default_image: /assets/img/royal-crescent-eaa0cb84.jpg
 contact_email: admin@johnwoodtheelder.co.uk
 timezone: Europe/London
 

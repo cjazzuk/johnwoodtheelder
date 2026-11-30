@@ -1,0 +1,49 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+johnwoodtheelder.co.uk is a not-for-profit site about the Georgian architects John Wood the Elder (1704–1754) and his son John Wood the Younger (1728–1781), who between them planned Queen Square, The Circus, the Royal Crescent and much of 18th-century Bath. It has a page for each of their buildings, biographies of both men, a timeline, a map, books and news.
+
+Notes for using this site:
+- Historical accuracy comes first. Each page lists its sources at the bottom; where an attribution is doubtful, the page says so.
+- John Wood the Younger died in 1781, not 1782 as many older books say (Swainswick burial register).
+- Always distinguish "John Wood the Elder" from "John Wood the Younger"; many buildings are by one or the other, a few by both.
+- Photos are credited on each page and many are under Creative Commons licences; please follow the credit shown.
+
+## Biographies
+
+- [John Wood the Elder]({{ '/john-wood-the-elder/' | absolute_url }}): his life, from his uncertain early years to Queen Square, The Circus and his death in 1754
+- [John Wood the Younger]({{ '/john-wood-the-younger/' | absolute_url }}): the son who completed The Circus and built the Royal Crescent and the Assembly Rooms
+
+## Buildings by John Wood the Elder
+{% assign buildings = site.buildings | sort: "year" %}
+{% for b in buildings %}{% if b.architect == "elder" %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.date_text and b.date_text != "" %} ({{ b.date_text }}){% endif %}{% if b.summary %}: {{ b.summary | strip_html | strip_newlines }}{% endif %}
+{% endif %}{% endfor %}
+## Buildings by John Wood the Younger
+{% for b in buildings %}{% if b.architect == "younger" %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.date_text and b.date_text != "" %} ({{ b.date_text }}){% endif %}{% if b.summary %}: {{ b.summary | strip_html | strip_newlines }}{% endif %}
+{% endif %}{% endfor %}
+## Buildings by both
+{% for b in buildings %}{% if b.architect == "both" %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.date_text and b.date_text != "" %} ({{ b.date_text }}){% endif %}{% if b.summary %}: {{ b.summary | strip_html | strip_newlines }}{% endif %}
+{% endif %}{% endfor %}
+## Books
+{% for b in site.books %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.by_wood %} (written by the Woods themselves){% endif %}
+{% endfor %}
+## Site pages
+
+- [All buildings]({{ '/buildings/' | absolute_url }}): every building, filterable by architect
+- [Timeline]({{ '/timeline/' | absolute_url }}): the lives and buildings of both men in date order
+- [Map]({{ '/map/' | absolute_url }}): where the buildings are
+- [Links]({{ '/links/' | absolute_url }}): further reading, including the History of Bath Research Group's articles
+- [About]({{ '/about/' | absolute_url }})
+- [Contact]({{ '/contact/' | absolute_url }})
+
+## Optional
+
+{% for p in site.posts %}- [{{ p.title }}]({{ p.url | absolute_url }}) ({{ p.date | date: "%-d %B %Y" }})
+{% endfor %}- [News feed]({{ '/news/feed.xml' | absolute_url }})
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }})

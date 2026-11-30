@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  {% unless page.image %}<meta property="og:image" content="{{ site.default_image | absolute_url }}">
+  <meta name="twitter:image" content="{{ site.default_image | absolute_url }}">{% endunless %}
   {% feed_meta %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
