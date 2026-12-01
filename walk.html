@@ -1,0 +1,76 @@
+---
+layout: default
+title: "A walk through John Wood's Bath"
+permalink: /walk/
+leaflet: true
+description: A self-guided walk through Bath following the buildings of John Wood the Elder and John Wood the Younger, from St John's Hospital to the Royal Crescent and the Assembly Rooms.
+image: /assets/img/the-circus-robert-lamb.jpg
+---
+{% assign km = site.data.walk_route.distance_m | divided_by: 100 | divided_by: 10.0 %}
+<div class="wrap page__head walk__head">
+  <p class="kicker">Self-guided walk</p>
+  <h1>A walk through John Wood's Bath</h1>
+  <p class="lede">Follow John Wood the Elder and John Wood the Younger through the city they built, in the order they built it: from the Elder's first job in 1727 to the Younger's Royal Crescent and Assembly Rooms.</p>
+  <ul class="walk__facts">
+    <li><strong>Distance</strong> about 2¼ miles ({{ km }} km)</li>
+    <li><strong>Time</strong> 1½ to 2 hours</li>
+    <li><strong>Start</strong> St John's Hospital, Hot Bath Street</li>
+    <li><strong>Finish</strong> the Assembly Rooms, Bennett Street</li>
+    <li><strong>Going</strong> mostly level pavements, with a steady climb up Gay Street</li>
+  </ul>
+  <p class="walk__print no-print"><a href="#" onclick="window.print();return false;">Print this walk</a></p>
+</div>
+
+<div class="wrap">
+  <div id="walkmap" class="walkmap" role="img" aria-label="Map of the walk route with numbered stops"></div>
+  <p class="walk__mapnote no-print">Tap a number on the map to jump to that stop. Route line © OpenStreetMap contributors.</p>
+</div>
+
+<div class="wrap prose walk">
+  <ol class="walk__stops">
+  {% for s in site.data.walk %}
+    <li class="walk__stop" id="stop-{{ forloop.index }}">
+      <span class="walk__num" aria-hidden="true">{{ forloop.index }}</span>
+      <h2>{{ s.title }}</h2>
+      <p class="walk__where">{{ s.where }}</p>
+      {{ s.text | markdownify }}
+      <p class="walk__more no-print">Read more:
+      {% for l in s.links %}{% assign b = site.buildings | where_exp: "x", "x.url contains l" | first %}{% if b %}<a href="{{ b.url | relative_url }}">{{ b.title | remove: ", Bath" }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}{% endfor %}
+      </p>
+    </li>
+  {% endfor %}
+  </ol>
+
+  <h2>If you have more time</h2>
+  <ul>
+    <li><a href="/buildings/prior-park-bath/">Prior Park</a>, Ralph Allen's mansion by John Wood the Elder, on the hill south of the city. The landscape garden belongs to the National Trust.</li>
+    <li><a href="/buildings/york-buildings-bath/">York Buildings</a> on George Street, John Wood the Younger's first building after his father's death.</li>
+    <li><a href="/buildings/lilliput-castle-bath/">Lilliput Castle</a> on Lansdown and <a href="/buildings/titanbarrow-logia/">Titanbarrow</a> at Bathford, two of John Wood the Elder's small villas. Both are private houses.</li>
+    <li><a href="/buildings/de-montalt-place-combe-down/">De Montalt Place</a> on Combe Down, the cottages he designed for Ralph Allen's quarrymen.</li>
+    <li>St Mary's Church, Swainswick, where both John Wood the Elder and John Wood the Younger are buried. <a href="/news/john-wood-the-elders-graves-restored/">Read about the restoration of the graves</a>.</li>
+  </ul>
+
+  <p>For more about the two architects, read the lives of <a href="/john-wood-the-elder/">John Wood the Elder</a> and <a href="/john-wood-the-younger/">John Wood the Younger</a>, or see <a href="/map/">all their buildings on the map</a>.</p>
+
+  <p>Have you done the walk? Does anyone have a correction or something we should add? <a href="/contact/">Please let us know</a>.</p>
+</div>
+
+<script>
+var STOPS = [
+{% for s in site.data.walk %}  { n: {{ forloop.index }}, t: {{ s.title | jsonify }}, lat: {{ s.lat }}, lng: {{ s.lng }} }{% unless forloop.last %},{% endunless %}
+{% endfor %}];
+var ROUTE = {{ site.data.walk_route.latlngs | jsonify }};
+(function () {
+  var map = L.map('walkmap', { scrollWheelZoom: false });
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  var line = L.polyline(ROUTE, { color: '#7a4a1f', weight: 5, opacity: 0.75, lineCap: 'round', lineJoin: 'round' }).addTo(map);
+  STOPS.forEach(function (s) {
+    var icon = L.divIcon({ className: 'walkpin', html: '<span>' + s.n + '</span>', iconSize: [26, 26], iconAnchor: [13, 13] });
+    L.marker([s.lat, s.lng], { icon: icon, title: s.n + '. ' + s.t, keyboard: true }).addTo(map)
+      .on('click', function () { document.getElementById('stop-' + s.n).scrollIntoView({ behavior: 'smooth' }); });
+  });
+  function fit() { map.invalidateSize(); map.fitBounds(line.getBounds(), { padding: [24, 24], maxZoom: 16 }); }
+  fit();
+  window.addEventListener('load', fit);
+})();
+</script>

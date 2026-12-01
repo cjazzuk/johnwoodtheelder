@@ -1,0 +1,129 @@
+# The guided walk at /walk/. Stops in walking order.
+# lat/lng place the numbered marker; links are building page slugs.
+# The route line is in walk_route.json (walking route from OpenStreetMap, 1 December 2026).
+
+- title: St John's Hospital and Chandos Buildings
+  where: Chapel Court, off Hot Bath Street
+  lat: 51.38065
+  lng: -2.36170
+  links: [st-johns-hospital-chandos-buildings-bath]
+  text: |
+    This is where it all began. John Wood the Elder signed his contract with the Duke of Chandos in January 1727, and the rooms over the old almshouse were, in his own words, ‘the first House that was undertaken by me’. The plan he inherited was so badly surveyed that there was ‘scarce a Right Angle in the whole Building’.
+
+    The Duke's letters show he wanted the best: his new lodgings were to have ten water closets with marble basins. Walk into Chapel Court to see Chandos Buildings. St John's is still an almshouse today, one of the oldest in England.
+
+- title: The Hot Bath
+  where: Hot Bath Street
+  lat: 51.380556
+  lng: -2.361111
+  links: [the-hot-bath]
+  text: |
+    Next door is the Hot Bath, rebuilt by John Wood the Younger between 1775 and 1778. It was his only civic building in Bath, and the council paid him 100 guineas for it. He also rebuilt the spring itself inside a stone cylinder 15 feet deep. It is now part of Thermae Bath Spa.
+
+- title: Ralph Allen's Town House
+  where: York Street and Lilliput Alley (now North Parade Passage)
+  lat: 51.380833
+  lng: -2.358611
+  links: [ralph-allen-town-house-bath]
+  text: |
+    Walk east along York Street. Ralph Allen, whose quarries supplied the stone for much of Georgian Bath, was John Wood the Elder's most important patron. In the spring of 1727 John Wood the Elder designed an addition to Mr Allen's house in Lilliput Alley, and he made a model of it in London. Whether the building now called Ralph Allen's Town House is that house is still debated.
+
+- title: North Parade, South Parade, Duke Street and Pierrepont Street
+  where: The Parades
+  lat: 51.380833
+  lng: -2.356667
+  links: [north-parade-bath, south-parade-bath, duke-street-bath, pierrepont-street-bath]
+  text: |
+    These four streets are what was built of John Wood the Elder's Royal Forum, a grand square he planned for the old Abbey Orchard but never finished. He called North Parade the Grand Parade. Its first stone was laid on 10 March 1740, and by Michaelmas houses stretching 500 feet were ready for their roofs.
+
+    Walk round by Duke Street, which looks over the river, to South Parade. Its corner house was begun on 16 March 1743, ‘just two hundred Years, perhaps to an Hour’, he noticed, after Henry VIII sold the old Priory. Then head north up Pierrepont Street.
+
+- title: The Royal Mineral Water Hospital
+  where: Upper Borough Walls
+  lat: 51.3824263
+  lng: -2.3608679
+  links: [royal-mineral-water-hospital-bath]
+  text: |
+    Head through the city to Upper Borough Walls. John Wood the Elder drew plans for a hospital for the poor sick as early as 1727, but it took until 6 July 1738 to lay the first stone. He gave his plans and supervision for nothing, Ralph Allen gave the stone, and Beau Nash collected money for it. The top storey was added in 1793.
+
+- title: Queen Square
+  where: Queen Square
+  lat: 51.38395
+  lng: -2.36430
+  links: [queen-square-bath, st-marys-chapel-queen-square-bath]
+  text: |
+    John Wood the Elder's first big development, built from 1728 and named ‘in Compliment to the Queen’. Stand on the south side and look north: the whole side is designed to look like one grand palace. He lived at No. 9, the centre of the south side, now part of the Francis Hotel. Beau Nash put up the obelisk in 1738.
+
+    St Mary's Chapel, which John Wood the Elder built in 1732 to 1734 for the people of his new houses, stood just off the south-west corner in Chapel Row. It was pulled down in 1875. 2028 will be 300 years since work began on the square.
+
+- title: Wood Street, Old King Street and George Street
+  where: North-east corner of Queen Square
+  lat: 51.383333
+  lng: -2.362778
+  links: [wood-street-bath, old-king-street-bath, george-street-bath, miless-buildings-bath]
+  text: |
+    Leave the square by its north-east corner along Wood Street, some of the very first houses John Wood the Elder built, from 1729. The fine shop fronts were added in 1871. Turn up Old King Street, built at the same time, to George Street.
+
+    Just off George Street is Miles's Buildings, a terrace by John Wood the Younger.
+
+- title: Gay Street
+  where: Gay Street
+  lat: 51.384722
+  lng: -2.363611
+  links: [gay-street-bath]
+  text: |
+    Gay Street climbs from Queen Square to The Circus. It was begun by John Wood the Elder in 1735 and finished by his son, and it is named after Robert Gay, who owned the land. Look out for No. 8, ‘The Carved House’, and No. 41 on the corner of Queen Square, built for Richard Marchant and later the home of John Wood the Younger. Jane Austen lived at No. 25.
+
+- title: The Circus
+  where: The Circus
+  lat: 51.386111
+  lng: -2.364167
+  links: [the-circus-bath]
+  text: |
+    John Wood the Elder's last and greatest work. He first showed a plan for ‘a grand Circus’ in 1730, but the first stone of this one was only laid in 1754, less than three months before he died. His son finished it.
+
+    Stand in the middle. Whichever street you came in by, you face a classical front. Each floor has a different order of columns, and the frieze above the ground floor has 525 carved emblems. John Wood the Elder believed Bath had been a great centre of the Druids, and The Circus is close to the size of Stonehenge's outer bank.
+
+- title: Brock Street
+  where: Brock Street
+  lat: 51.386389
+  lng: -2.365833
+  links: [brock-street-bath]
+  text: |
+    John Wood the Younger's street from The Circus to the Royal Crescent, built between 1763 and 1770. It is named after Thomas Brock, the brother of John Wood the Younger's wife Elizabeth. Historic England records No. 12 as John Wood the Younger's own house.
+
+- title: The Royal Crescent
+  where: Royal Crescent
+  lat: 51.387222
+  lng: -2.368056
+  links: [the-royal-crescent-bath]
+  text: |
+    John Wood the Younger's masterpiece, built between 1767 and 1774, and the first crescent of terraced houses ever built. Thirty houses and 114 Ionic columns look out over open parkland: ‘rus in urbe’, the country in the city.
+
+    He designed only the front. Each buyer bought a length of it and had their own builder put a house behind, which is why the back is such a jumble. No. 1, whose first resident was Thomas Brock, is now a museum.
+
+- title: Catharine Place and Rivers Street
+  where: Behind the Royal Crescent
+  lat: 51.387222
+  lng: -2.365833
+  links: [catharine-place-bath, rivers-street]
+  text: |
+    Head up behind the crescent to Catharine Place, by John Wood the Younger, and on along Rivers Street, which he developed from 1766. Bath builders followed his design here for the next ten years.
+
+- title: Russell Street and Bennett Street
+  where: Russell Street
+  lat: 51.386944
+  lng: -2.362778
+  links: [russell-street-bath, bennett-street-bath]
+  text: |
+    Turn down Russell Street, built from 1770 on land John Wood the Younger bought on 30 December 1768 together with the site of the Assembly Rooms. At the bottom, Bennett Street runs between The Circus and the Assembly Rooms.
+
+- title: The Assembly Rooms and Alfred Street
+  where: Bennett Street and Alfred Street
+  lat: 51.38660
+  lng: -2.36170
+  links: [assembly-rooms-bath, alfred-street-bath]
+  text: |
+    The walk ends at John Wood the Younger's Assembly Rooms, built in 1769 to 1771, the centre of fashionable Bath with its ballroom, tea room, card room and octagon. The National Trust has closed them while it creates a new Georgian experience, due to open in 2027.
+
+    Alfred Street, opposite, was built by John Wood the Younger at the same time. Look at the window heads, built as arches spanning two windows at a time. From here it is a short walk down to the city centre.

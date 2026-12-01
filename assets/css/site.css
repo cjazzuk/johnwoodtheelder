@@ -200,3 +200,28 @@ h4 { font-size: 1.1rem; font-style: italic; }
 /* Tall engravings and plans: keep them a sensible size in the text column */
 figure.tall { max-width: 26rem; margin-left: auto; margin-right: auto; }
 figure.tall img { width: 100%; height: auto; }
+
+/* ---------- Guided walk (/walk/) ---------- */
+.walk__facts { list-style: none; padding: 0; margin: 1.2rem 0 .6rem; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; color: var(--muted); }
+.walk__facts strong { display: block; font: 500 .72rem var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+.walkmap { z-index: 0; height: 460px; border-radius: var(--radius); border: 1px solid var(--rule); margin: 1rem 0 .4rem; }
+.walk__mapnote { font-size: .85rem; color: var(--muted); margin: 0 0 2rem; }
+.walkpin span { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font: 600 .8rem var(--sans); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.walk__stops { list-style: none; padding: 0; margin: 0; counter-reset: none; }
+.walk__stop { position: relative; padding: 0 0 1.6rem 3.2rem; margin-bottom: 1.6rem; border-bottom: 1px solid var(--rule); }
+.walk__stop h2 { margin-top: 0; }
+.walk__num { position: absolute; left: 0; top: .15rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font: 600 1rem var(--sans); }
+.walk__where { margin-top: -.6rem; color: var(--muted); font-size: .9rem; font-style: italic; }
+.walk__more { font-size: .9rem; }
+@media (max-width: 600px) {
+  .walkmap { height: 340px; }
+  .walk__stop { padding-left: 2.6rem; }
+  .walk__num { width: 1.9rem; height: 1.9rem; font-size: .9rem; }
+}
+@media print {
+  .masthead, .site-footer, footer, .nav, .no-print, .leaflet-control-container { display: none !important; }
+  body { background: #fff; }
+  .walkmap { height: 520px; break-inside: avoid; }
+  .walk__stop { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
