@@ -31,9 +31,20 @@ Green points out that the idea of making a row of houses look like one grand bui
 
 [St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/) and [Wood Street](/buildings/wood-street-bath/) were both part of the Queen Square development. A section of the square's original balustrade is kept at the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/?p=157), which is closed at present.
 
+## In John Wood the Elder's own words
+
+John Wood the Elder told the story of Queen Square himself in his ‘Essay towards a Description of Bath’. On 18 November 1726 he agreed terms with Robert Gay, who owned the land. His first idea was a broad street, to be called Berton Street, leading to a grand development beyond. But after King George I died in 1727 Robert Gay went cool on the scheme, and John Wood the Elder had to cut his plans back.
+
+The city council treated his schemes as ‘Chimerical’, so he decided to take the land himself and build a square, ‘which we agreed should bear the Name of Queen Square, in Compliment to the Queen’. He took the lease of the first part on 28 November 1728. They began digging the foundations on 10 December, and laid the first stone on 27 January 1729.
+
+He took more leases on six different dates between June 1730 and October 1734. From the first stone of the first house to the last stone of the last one took seven years ‘to a single Day’, and in that time they also built about sixty other houses in the streets around it and a chapel, [St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/).
+
+He measured the finished square at 316 feet from north to south and 306 feet from east to west.
+
 2028 will be 300 years since work started on Queen Square.
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), The Georgian Group Report & Journal (1986), pp. 77–79
 - [Historic England list entry 1394551 (Francis Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1394551)
 - [Wikipedia: Queen Square, Bath](https://en.wikipedia.org/wiki/Queen_Square,_Bath)

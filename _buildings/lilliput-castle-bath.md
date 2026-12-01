@@ -25,7 +25,12 @@ In his ‘A Description of Bath’ John Wood describes the building:
 
 Mowbray Green says the house was only 21 feet square. Jerry Peirce was the first surgeon of the Mineral Water Hospital, and the wits of Bath called the house ‘T. Totum’ because it was so small. His generous hospitality nearly destroyed it: the kitchen chimney caught fire from too much use. Afterwards Jerry Peirce took off the roof, ‘much to Wood's disgust’, and replaced it with a flat lead roof and a balustrade.
 
+John Wood the Elder had two regrets about Lilliput. The first was that ‘such a Toy of Architecture was not put into the Hands of our most accurate Workmen’. The second was Jerry Peirce's hospitality, which twice set the kitchen chimney alight and brought the little castle ‘to the very Brink of Destruction’. The pyramid roof was then taken off, and the walls were ‘disgraced with an ill proportioned Balustrade’.
+
+He also chose the site for its view. From Lilliput, he wrote, you could see Bristol, ‘the second City of England’, with towns, villages and country houses beyond counting. He believed, wrongly, that the field it stands in, called Rogers, had been a place where the Druids burned their sacrifices.
+
 For more information about Lilliput Castle and Jeremiah (Jerry) Peirce check out the excellent article ‘[*For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle*](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf)’ by Cathryn Spence from [Bath History Volume XII - 2011](https://historyofbath.org/BathHistorys/BathHistorys?page=2)
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 234–237
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 112–113. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

@@ -24,4 +24,5 @@ Dr William Oliver, a Bath physician began construction of a pavilion in 1746 usi
 Mowbray Green describes the pavilion as a double-fronted Doric portico, begun in 1746.
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 69, 81–82
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 110–111. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

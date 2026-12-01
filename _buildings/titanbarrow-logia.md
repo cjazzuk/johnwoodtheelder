@@ -17,6 +17,8 @@ summary: "Titanbarrow Logia (Titan Barrow) was built for Southwell Pigott in 174
 
 Titan Barrow was built for Southwell Pigott in 1748 by John Wood the Elder.
 
+John Wood the Elder named the house himself. It stands below the north-west corner of Kingsdown, whose north end was called Titan, and its hall front faces an ancient barrow on top of the hill: hence Titanbarrow Logia. He said the main idea of the design was ‘Beauty’, and that every room would ‘command a rich and beautiful Landskip’.
+
 In his book ‘A Description of Bath’ John Wood the Elder describes the building:
 
 > **The principal Front of this Example of Beauty faces the North West, and is composed of the Corinthian Order, crowned with a Balustrade :The central Part of the Front makes a Tetrastyle of almost whole Columns ; and while the Spaces between the Capitals are filled with Festoons, the Windows are dressed so as to become rich Tabernacles ; and all the Mouldings and Sofits in the whole Front, proper to be carved, are to be sully enriched, that nothing may be wanting to decorate the Order, which, as it represents Nature in all her Bloom, requires the greatest Profusion of Ornament to embellish it that can be put together with Propriety and Elegance.**
@@ -34,4 +36,5 @@ Titan Barrow was featured in [House and Garden](https://www.houseandgarden.co.uk
 In July 2026 the house was reported to be for sale. [Read the news](/news/titan-barrow-for-sale/).
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 239–240
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 128–135. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

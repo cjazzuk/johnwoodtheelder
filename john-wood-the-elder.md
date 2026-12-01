@@ -25,6 +25,8 @@ In January 1726 a John Wood married Jenny Withers in London. The History of Bath
 
 ## Coming to Bath
 
+He agreed terms with Robert Gay for land outside the city on 18 November 1726, and arrived in Bath to live on 16 May 1727.
+
 John Wood the Elder came to Bath in 1727 to work for the Duke of Chandos at [St John's Hospital](/buildings/st-johns-hospital-chandos-buildings-bath/), when he was only twenty-three. He brought masons from Yorkshire and carpenters, joiners and plasterers from London, and claimed that until then the lever, the pulley and the windlass were not used by the builders of Bath.
 
 At the same time he took on a second big job. On 10 March 1727 he signed an agreement to dig a canal to complete the navigation of the River Avon between Bath and Bristol. He brought down labourers who had worked on the Chelsea Water-Works, and claimed that until then ‘the real Use of the Spade was unknown’ in Bath. He said he took on both jobs to build up a team of experienced workmen for his own plans for the city.
@@ -44,6 +46,11 @@ His last and greatest work was [The Circus](/buildings/the-circus-bath/). The fi
 From early on John Wood the Elder took on work far from Bath, often several jobs at once. In 1728 he designed a house and a remarkable oak altarpiece at [Tyberton](/buildings/church-of-st-mary-tyberton/) in Herefordshire for a cousin of the Duke of Chandos. From 1734 he rebuilt part of [Llandaff Cathedral](/buildings/llandaff-cathedral/) as a classical ‘Italian Temple’. He designed [the Exchange in Bristol](/buildings/the-exchange-bristol/) (1741–43) and the Exchange that is now [Liverpool Town Hall](/buildings/liverpool-town-hall/) (1749–54), where he was made a freeman of the town.
 
 ## Ideas and writings
+
+<figure class="tall">
+  <img src="/assets/img/bladud-wood-essay-1765.jpg" alt="Engraving of King Bladud from John Wood the Elder's Essay" loading="lazy">
+  <figcaption markdown="span">King Bladud, the legendary founder of Bath, from John Wood the Elder's ‘Essay towards a Description of Bath’ (1765 edition)</figcaption>
+</figure>
 
 John Wood the Elder was fascinated by ancient history. He believed Bath had been founded by the legendary King Bladud and had been a great centre of the Druids, and that true architecture came from the Temple of Solomon. In 1740 he surveyed Stonehenge and the stone circles at Stanton Drew. These ideas shaped his buildings: The Circus is close to the size of Stonehenge's outer bank.
 

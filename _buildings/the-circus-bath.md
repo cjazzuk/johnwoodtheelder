@@ -28,6 +28,8 @@ John Wood the Elder believed Bath had been an important centre for the ancient D
 
 Like the Colosseum in Rome, each floor uses a different order of columns: Doric on the ground floor, Ionic on the first floor and Corinthian on the top floor. The Doric frieze has 525 carved emblems, including serpents, nautical symbols, symbols of the arts and sciences, and Masonic symbols. Stone acorns line the top of the parapet.
 
+John Wood the Elder had the idea of a circus long before it was built. In his ‘Essay towards a Description of Bath’ he tells us that in April 1730, at the opening of Dame Lindsey's new Assembly House, he showed ‘a Plan … for a grand Circus in the Abbey Orchard’, south-east of the old city. That scheme fell through, and in 1738 he turned the idea into a Royal Forum instead, of which only the [North](/buildings/north-parade-bath/) and [South Parades](/buildings/south-parade-bath/) were built. The Circus as we know it was begun 24 years later, on a different site.
+
 The leases were granted section by section between 1755 and 1767. The painter Thomas Gainsborough lived at No. 17 from 1758 to 1774 and used it as his studio. Several houses were destroyed by a bomb in April 1942 and have since been rebuilt in the original style.
 
 The centre was originally paved over a reservoir that supplied water to the houses. The residents turned it into a garden in 1800, and the great plane trees are thought to date from about 1820.
@@ -38,6 +40,7 @@ Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14.
 - Tim Mowl, [‘Prehistory and Palladian: John Wood’s King’s Circus, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2021/12/GGS_1988_Symposium_04_Mowl_0001.pdf), in ‘New Light on English Palladianism’, Georgian Group Symposium (1988), pp. 31–50
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 245–247
 - [Wikipedia: The Circus, Bath](https://en.wikipedia.org/wiki/The_Circus,_Bath)
 - [Jean Manco, The Hub of the Circus (Bath and North East Somerset Council, 2004)](https://en.wikipedia.org/wiki/The_Circus,_Bath#Bibliography)
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)

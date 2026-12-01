@@ -21,6 +21,8 @@ The spring was found by Mr Charles Milsom, a Cooper of Bath who accidentally dis
 
 Mowbray Green says the spring was later bought by Dr Hillary, who put up a large building costing £1,500 in imitation of a German spa. The ground had to be piled to a depth of eight feet, which ruined the spring. Green thought John Wood the Elder's design was probably made for Charles Milsom before Dr Hillary came along, and that it may never have been built in its circular form.
 
+John Wood the Elder blamed Dr Hillary. If the doctor ‘had not taken upon him more of the Architect than the Physician’ and had simply copied the spa buildings at Geronstère, Wood thought the spring would have stayed a fruitful one.
+
 Thorpe’s 1742 map of Bath below shows the location of Lyncombe Spaw, south of the city. The building is now no longer standing.
 
 Article in The Bath Magazine where Kirsten Elliott takes us on a walk to the Pleasure Gardens of Bath including Lyncombe Spaw. [The lost pleasures of Lyncombe](https://thebathmagazine.co.uk/the-lost-pleasures-of-lyncombe/)
@@ -31,4 +33,5 @@ Article in The Bath Magazine where Kirsten Elliott takes us on a walk to the Ple
 </figure>
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 80–81
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 109–110. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

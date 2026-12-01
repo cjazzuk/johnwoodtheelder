@@ -25,6 +25,12 @@ In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new hou
 >
 > **The two Ends of Belcomb-Brook-Villa the one fronting to the Eastward, the other to the Westward, are finished with Pediments, or Footments to the Roof of the Building…**
 
+John Wood the Elder tells us more about the owner. Francis Yerbury was a clothier, and his house was built onto his workshops, using the water of Belcomb Brook for the cloth trade. Wood says the ladies of the Sultan's court in Constantinople wore a fine cloth made by Yerbury, ‘and only him’, for their robes of state.
+
+Some years later Yerbury had his mason build a little round temple in the garden, with eight Doric columns and a domed roof. John Wood the Elder compared it to the ancient temple at Delphi, though he thought the mason had got the proportions wrong. He also believed the site had once been sacred to the ancient British god Belenus.
+
 Belcombe Court was featured in [House and Garden](https://www.houseandgarden.co.uk/gallery/belcombe-court-gardens-in-wiltshire) magazine December 2020.
 For more information about the House and Gardens at [Belcombe Court www.belcombe.com](https://www.belcombe.com/)
 
+### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 237–239

@@ -21,7 +21,10 @@ John Wood the Elder designed the Bath stone façade and a number of different bu
 
 No. 1 was the home of John Palmer, who owned the Theatre Royal, started the mail coach service and later became MP for Bath. Edmund Burke and Oliver Goldsmith lived at No. 11 in 1771, and No. 14 at the river end was known as Sheridan House.
 
+John Wood the Elder called it the Grand Parade. In his ‘Essay towards a Description of Bath’ he tells us that he became the contractor for the land of the old Abbey Orchard on 22 May 1739, and spent the rest of that year building a sewer to drain the ground. The first stone of the first house was laid on 10 March 1740, and by Michaelmas (29 September) that year houses stretching 500 feet were ready for their roofs.
+
 North Parade Bridge was built nearly 100 years later, in 1836. Several of the houses are Grade I listed.
 
 ### Sources
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: North Parade, Bath](https://en.wikipedia.org/wiki/North_Parade,_Bath)
