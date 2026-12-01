@@ -27,6 +27,8 @@ In January 1726 a John Wood married Jenny Withers in London. The History of Bath
 
 John Wood the Elder came to Bath in 1727 to work for the Duke of Chandos at [St John's Hospital](/buildings/st-johns-hospital-chandos-buildings-bath/), when he was only twenty-three. He brought masons from Yorkshire and carpenters, joiners and plasterers from London, and claimed that until then the lever, the pulley and the windlass were not used by the builders of Bath.
 
+At the same time he took on a second big job. On 10 March 1727 he signed an agreement to dig a canal to complete the navigation of the River Avon between Bath and Bristol. He brought down labourers who had worked on the Chelsea Water-Works, and claimed that until then ‘the real Use of the Spade was unknown’ in Bath. He said he took on both jobs to build up a team of experienced workmen for his own plans for the city.
+
 The city council made light of his grand schemes, so he went outside the old city walls. He leased land from Robert Gay and from 1728 built [Queen Square](/buildings/queen-square-bath/), named in honour of Queen Caroline. He made his own home at No. 9, the centre of the south side. He designed the fronts, divided the ground into plots and let them to builders, who built the houses behind his design. It was the start of speculative building in Bath.
 
 ## A classical city
@@ -66,6 +68,7 @@ Nikolaus Pevsner called him ‘one of the outstanding architects of the day’. 
 - David Crellin and John Oswin, [Understanding the Burials of the Wood Family and Others at Swainswick Church](https://historyofbath.org/images/documents/Understanding%20the%20Burials%20of%20the%20Wood%20Family%20and%20Others%20at%20Swainswick%20Church.pdf), History of Bath Research Group
 - Will of John Wood of Queen Square, Bath, Esquire, proved 20 June 1754 (Prerogative Court of Canterbury, The National Archives)
 - [Bath Record Office: Swainswick burials](https://www.batharchives.co.uk/cemeteries/swainswick/john-wood)
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 241–242
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 35–37, 59. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 14–16, 77, 251
