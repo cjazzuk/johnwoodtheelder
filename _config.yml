@@ -17,12 +17,17 @@ collections:
   books:
     output: true
     permalink: /books/:name/
+  articles:
+    output: true
+    permalink: /articles/:name/
 
 defaults:
   - scope: { path: "", type: buildings }
     values: { layout: building, leaflet: true }
   - scope: { path: "", type: books }
     values: { layout: article, section: Books }
+  - scope: { path: "", type: articles }
+    values: { layout: article, section: Articles }
   - scope: { path: "", type: posts }
     values: { layout: article, section: News }
   - scope: { path: "" }

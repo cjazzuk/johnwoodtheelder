@@ -14,6 +14,7 @@ David's not-for-profit site about John Wood the Elder (1704–1754) and John Woo
   `kind` (building | publication), `lat`, `lng`, `grid_ref`, `w3w`, `image`, `image_alt`, `image_credit` (markdown, include the photographer and licence), `summary` (one sentence for cards).
   The map, timeline and Elder/Younger filter are all generated from these files, so adding a file is enough.
 - `_posts/YYYY-MM-DD-<slug>.md` holds news (served at /news/<slug>/).
+- `_articles/<slug>.md` holds David's longform articles (served at /articles/<slug>/). Copy `tools/article-template.md` to start one. Front matter: `title`, `date`, `author`, `summary`, optional `image`/`image_alt`/`image_credit`, and `published: false` while it's a draft (drafts are left out of the live site; preview them locally with `--unpublished`). The Articles link in the menu only appears once at least one article is published. Articles are David's own writing: help with drafting, checking and sources when asked, but don't publish an article or add opinions he hasn't written.
 - `_books/<slug>.md` holds books. Set `by_wood: true` for works written by the Woods themselves.
 - `_data/timeline.yml` holds life events on the timeline. Use well-established facts only.
 - Images go in `assets/img/`. Resize photos to about 1600px wide max before adding them.

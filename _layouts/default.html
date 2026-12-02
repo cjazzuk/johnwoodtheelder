@@ -27,6 +27,7 @@
       </a>
       <nav class="nav" aria-label="Main">
         {% for item in site.data.nav %}
+          {% if item.url == "/articles/" and site.articles.size == 0 %}{% continue %}{% endif %}
           {% assign active = false %}
           {% if page.url contains item.url %}{% assign active = true %}{% endif %}
           <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>

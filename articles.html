@@ -1,0 +1,30 @@
+---
+layout: default
+title: Articles
+permalink: /articles/
+description: Longer articles about John Wood the Elder, John Wood the Younger and the world they worked in.
+---
+{% assign list = site.articles | sort: "date" | reverse %}
+<div class="wrap page__head page__head--wide">
+  <h1>Articles</h1>
+  <p class="lede">Longer pieces about John Wood the Elder, John Wood the Younger and the world they worked in, drawing on their own books, letters and the latest research.</p>
+</div>
+<div class="wrap wrap--text">
+  {% if list.size == 0 %}
+  <p>The first articles are on their way. In the meantime, read the lives of <a href="/john-wood-the-elder/">John Wood the Elder</a> and <a href="/john-wood-the-younger/">John Wood the Younger</a>.</p>
+  {% endif %}
+  <ol class="article-list">
+  {% for a in list %}
+    <li>
+      <a class="article-list__link" href="{{ a.url | relative_url }}">
+        {% if a.image %}<img src="{{ a.image | relative_url }}" alt="" loading="lazy">{% endif %}
+        <span>
+          <span class="article-list__title">{{ a.title }}</span>
+          {% if a.summary %}<span class="article-list__summary">{{ a.summary }}</span>{% endif %}
+          <span class="article-list__meta">{% if a.date %}{{ a.date | date: "%-d %B %Y" }} · {% endif %}{% assign words = a.content | strip_html | number_of_words %}{{ words | divided_by: 200 | plus: 1 }} min read</span>
+        </span>
+      </a>
+    </li>
+  {% endfor %}
+  </ol>
+</div>

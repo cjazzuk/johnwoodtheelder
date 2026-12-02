@@ -5,9 +5,12 @@ layout: default
   <header class="page__head">
     <p class="kicker">
       {% if page.section == "News" %}<a href="{{ '/news/' | relative_url }}">News</a> · {{ page.date | date: "%-d %B %Y" }}
+      {% elsif page.section == "Articles" %}{% assign words = content | strip_html | number_of_words %}<a href="{{ '/articles/' | relative_url }}">Articles</a>{% if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %} · {{ words | divided_by: 200 | plus: 1 }} min read
       {% else %}<a href="{{ '/books/' | relative_url }}">Books &amp; writings</a>{% endif %}
     </p>
     <h1>{{ page.title }}</h1>
+    {% if page.section == "Articles" and page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+    {% if page.section == "Articles" and page.author %}<p class="byline">By {{ page.author }}</p>{% endif %}
   </header>
 
   {% if page.image %}
@@ -20,6 +23,16 @@ layout: default
   <div class="prose">
     {{ content }}
   </div>
+
+  {% if page.section == "Articles" %}
+  {% assign others = site.articles | where_exp: "a", "a.url != page.url" | sort: "date" | reverse %}
+  {% if others.size > 0 %}
+  <aside class="more-articles">
+    <h2>More articles</h2>
+    <ul>{% for a in others limit: 4 %}<li><a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>{% endfor %}</ul>
+  </aside>
+  {% endif %}
+  {% endif %}
 
   {% if page.section == "News" %}
   <nav class="pager">

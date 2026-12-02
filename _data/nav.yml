@@ -4,6 +4,7 @@
 - { title: Map, url: /map/ }
 - { title: Walk, url: /walk/ }
 - { title: Timeline, url: /timeline/ }
+- { title: Articles, url: /articles/ }
 - { title: News, url: /news/ }
 - { title: Books, url: /books/ }
 - { title: About, url: /about/ }

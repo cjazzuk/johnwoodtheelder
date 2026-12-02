@@ -30,7 +30,10 @@ Notes for using this site:
 ## Buildings by both
 {% for b in buildings %}{% if b.architect == "both" %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.date_text and b.date_text != "" %} ({{ b.date_text }}){% endif %}{% if b.summary %}: {{ b.summary | strip_html | strip_newlines }}{% endif %}
 {% endif %}{% endfor %}
-## Books
+{% if site.articles.size > 0 %}## Articles
+{% assign arts = site.articles | sort: "date" | reverse %}{% for a in arts %}- [{{ a.title }}]({{ a.url | absolute_url }}){% if a.summary %}: {{ a.summary | strip_newlines }}{% endif %}
+{% endfor %}
+{% endif %}## Books
 {% for b in site.books %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.by_wood %} (written by the Woods themselves){% endif %}
 {% endfor %}
 ## Site pages
