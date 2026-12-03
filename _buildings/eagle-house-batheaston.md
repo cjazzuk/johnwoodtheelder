@@ -12,9 +12,9 @@ w3w: "aware.habit.pops"
 summary: "Eagle House, Batheaston was the home of John Wood the Younger from the early 1770s until his death in 1781. The story that his father lived here is probably a myth."
 ---
 
-#### John Wood the Younger lived here until he died in 1781
+## John Wood the Younger lived here until he died in 1781
 
-#### Details:
+## Details:
 
 There are consistent rumors that John Wood the Elder inhabited and carried out work at Eagle House, Batheaston, and that he even lived here. In the latest edition of “[**Architect of Obsession**](/books/architect-of-obsession/) (pg.143)” Tim Mowl point to the facts that this rumor probably came about from “**The History and Antiquities of the County of Somerset** (pg.103)” Reverend John Collinson, published in 1791 states:
 
