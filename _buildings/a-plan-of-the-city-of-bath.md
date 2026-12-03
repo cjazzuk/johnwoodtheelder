@@ -13,3 +13,5 @@ summary: "In 1735 John Wood the Elder published his ‘Plan of the City of Bath�
 ---
 
 In 1735 John Wood the Elder published his ‘Plan of the City of Bath’. The plan shows the size of the city at that time and also how Queen Square dominates the city layout.
+
+[View the plan at full size](/assets/img/a-plan-of-the-city-of-bath-16660044.jpeg) (2,000 pixels wide, 1 MB).

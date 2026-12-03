@@ -25,6 +25,7 @@ body {
   font-feature-settings: "onum" 1, "liga" 1;
 }
 img { max-width: 100%; height: auto; display: block; }
+picture { display: contents; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
 h1, h2, h3, h4 { font-weight: 400; line-height: 1.15; letter-spacing: -0.005em; margin: 0 0 .5em; }

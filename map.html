@@ -17,7 +17,7 @@ description: A map of the buildings of John Wood the Elder and John Wood the You
 var BUILDINGS = [
 {% for b in site.buildings %}{% if b.lat %}  { t: {{ b.title | jsonify }}, u: {{ b.url | relative_url | jsonify }}, a: {{ b.architect | jsonify }}, y: {{ b.year | default: "" | jsonify }}, lat: {{ b.lat }}, lng: {{ b.lng }} }{% unless forloop.last %},{% endunless %}
 {% endif %}{% endfor %}];
-(function () {
+document.addEventListener('DOMContentLoaded', function () {
   var map = L.map('bigmap');
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
   var colours = { elder: '#7a4a1f', younger: '#2f5d62', both: '#7a4a1f' };
@@ -44,5 +44,5 @@ var BUILDINGS = [
     return d;
   };
   btn.addTo(map);
-})();
+});
 </script>
