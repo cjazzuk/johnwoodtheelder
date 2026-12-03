@@ -36,3 +36,9 @@ Everything on the site should read as David wrote it. His style, taken from his 
 - Book titles in single quotes, as he does: John Wood the Elder’s ‘A Description of Bath’.
 - "We"/"us" for the site ("please let us know"). Use "I" only for things David has actually said himself; never invent his opinions or memories.
 - British spelling. Words for numbers under ten in prose, figures for house numbers and dates.
+
+## Research wiki (Obsidian)
+- David's research vault is at `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/John Wood the Elder/`. It has its own CLAUDE.md with its rules (`raw/` is never edited; `wiki/index.md` and `wiki/log.md` are kept up to date).
+- Check `wiki/index.md` there when researching. Its pages often draw on Mowl and Earnshaw's ‘Architect of Obsession’, which is in copyright: facts in our own words only. Where the wiki and this site disagree, ask David rather than changing either.
+- The vault has a `site` symlink to this folder, so Obsidian on the Mac can browse and edit these files. Never move this repo into iCloud.
+- `raw/archives/` in the vault holds copies of the Chandos letter transcriptions and index, the will transcription and the bibliography, taken on 3 December 2026. Refresh them when the originals change.
