@@ -6,7 +6,7 @@ David's not-for-profit site about John Wood the Elder (1704–1754) and John Woo
 - Jekyll 4, no theme: everything is in `_layouts/`, `_includes/` and `assets/css/site.css`.
 - Hosted on GitHub Pages and built by `.github/workflows/pages.yml` on every push to `main`.
 - Local preview: `bundle exec jekyll serve --port 4103` (uses Homebrew Ruby: `$(brew --prefix ruby)/bin/bundle`).
-- No cookies or tracking. Visitor numbers come from GoatCounter (cookie-free, no personal data), switched on by `goatcounter:` in `_config.yml`; the privacy page changes to match automatically. Don't add Google Analytics or anything that needs a cookie banner.
+- No cookies or tracking. Visitor numbers come from GoatCounter (cookie-free, no personal data), switched on by `goatcounter:` in `_config.yml`; the privacy page changes to match automatically. Ahrefs Web Analytics (also cookie-free) is switched on by `ahrefs_analytics:` in `_config.yml` and is mentioned on the privacy page. Don't add Google Analytics or anything that needs a cookie banner.
 
 ## Content
 - `_buildings/<slug>.md` holds one building. Front matter:

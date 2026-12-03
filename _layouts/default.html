@@ -20,6 +20,9 @@
   {% if site.goatcounter != "" and site.goatcounter and jekyll.environment == "production" %}
   <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   {% endif %}
+  {% if site.ahrefs_analytics and site.ahrefs_analytics != "" and jekyll.environment == "production" %}
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="{{ site.ahrefs_analytics }}" async></script>
+  {% endif %}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

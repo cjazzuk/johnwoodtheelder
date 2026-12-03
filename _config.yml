@@ -44,3 +44,6 @@ exclude: [Gemfile, Gemfile.lock, vendor, README.md, CLAUDE.md, SITE-REVIEW.md, .
 # Cookie-free visitor counting (GoatCounter). Put the site code here, e.g. johnwoodtheelder
 # (from https://johnwoodtheelder.goatcounter.com). Leave blank to turn analytics off.
 goatcounter: "johnwoodtheelder"
+
+# Cookie-free Ahrefs Web Analytics. Leave blank to turn it off.
+ahrefs_analytics: "V7XZyzYXx/KX385dC35c3w"
