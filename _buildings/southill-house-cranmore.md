@@ -11,7 +11,7 @@ grid_ref: "ST 67170 42637"
 w3w: "uplifting.gliders.jazzy"
 image: /assets/img/southill-house-cranmore-ebfa0705.jpeg
 image_alt: "Southill House, Cranmore"
-image_credit: "Southill House [Cox25, CC](https://en.wikipedia.org/wiki/Southill_House,_Cranmore#/media/File:Southill_House,_Cranmore.JPG)"
+image_credit: "Southill House. Photo: Cox25, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Southill_House,_Cranmore.JPG) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/))"
 summary: "Southill House, Cranmore is a Grade I listed house that has long been attributed to John Wood the Younger, but recent research doubts it."
 ---
 

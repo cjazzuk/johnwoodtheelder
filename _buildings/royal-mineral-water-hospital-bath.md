@@ -7,9 +7,9 @@ year: 1738
 kind: building
 lat: 51.3824263
 lng: -2.3608679
-image: /assets/img/royal-mineral-water-hospital-bath-40d22928.jpg
+image: /assets/img/royal-mineral-water-hospital-steve-daniels.jpg
 image_alt: "Royal Mineral Water Hospital Bath"
-image_credit: "Photo: Billy Wilson"
+image_credit: "The Royal Mineral Water Hospital on Upper Borough Walls. Photo: [Steve Daniels](https://www.geograph.org.uk/photo/7588371), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Royal Mineral Water Hospital was founded in 1738.  The original building was designed by John Wood the Elder and built with Bath stone donated by Ralph Allen and was completed in 1742."
 ---
 

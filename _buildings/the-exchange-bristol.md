@@ -9,9 +9,9 @@ lat: 51.454722
 lng: -2.593333
 grid_ref: "ST 58876 73032"
 w3w: "normal.fact.stole"
-image: /assets/img/bristol-corn-exchange-c7f0048c.jpeg
-image_alt: "The Exchange, Bristol (Bristol Corn Exchange)"
-image_credit: "The Exchange, Bristol. (Photo by [Mr Peter Frederick Rushby](https://historicengland.org.uk/services-skills/education/educational-images/the-exchange-all-saints-lane-5698))"
+image: /assets/img/the-exchange-bristol-stephen-richards.jpg
+image_alt: "The Exchange, Corn Street, Bristol"
+image_credit: "The Exchange, Corn Street, Bristol. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3750169), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Exchange, Bristol is commonly referred to as Bristol Corn Exchange. It was designed by John Wood the Elder and built in in 1741-43."
 ---
 

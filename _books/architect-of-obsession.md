@@ -4,7 +4,7 @@ redirect_from: [/bibliography/architect-of-obsession/]
 date: 2022-06-17
 image: /assets/img/architect-of-obsession-776ba54b.jpeg
 image_alt: "Architect of Obsession"
-image_credit: "Architect of Obsession : John Wood and the Creation of Bath"
+image_credit: "Cover image © the publisher"
 summary: "‘Architect of Obsession : John Wood and the Creation Bath’ by Timothy Mowl & Brian Earnshaw with Cathryn Spence has been fully revised and updated with colour photographs and new illustrations."
 ---
 

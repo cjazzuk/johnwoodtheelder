@@ -9,7 +9,7 @@ lat: 51.4151053
 lng: -2.3624117
 image: /assets/img/all-saints-church-woolley-1e546823.jpg
 image_alt: "All Saints Church, Woolley"
-image_credit: "[Photo by: Michael Day](https://www.flickr.com/photos/13706945@N00/49823254171/)"
+image_credit: "Photo: [Michael Day](https://www.flickr.com/photos/13706945@N00/49823254171/), via Flickr ([CC BY-NC 2.0](https://creativecommons.org/licenses/by-nc/2.0/))"
 summary: "All Saints Church, Woolley built in 1761 by John Wood the Younger."
 ---
 

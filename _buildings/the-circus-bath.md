@@ -17,7 +17,7 @@ summary: "The Circus, originally called King's Circus, was designed by John Wood
 
 <figure>
   <img src="/assets/img/the-circus-00bf18aa.jpg" alt="The Circus, Bath" loading="lazy">
-  <figcaption markdown="span">The Circus, Bath (Photo: [Philip N Young](https://www.flickr.com/photos/philny/11373916454/))</figcaption>
+  <figcaption markdown="span">The Circus, Bath (Photo: [Philip N Young](https://www.flickr.com/photos/philny/11373916454/), via Flickr, [CC BY-NC-ND 2.0](https://creativecommons.org/licenses/by-nc-nd/2.0/))</figcaption>
 </figure>
 
 The Circus, originally called King's Circus, was designed by John Wood the Elder. Less than three months after the first stone was laid in 1754 he died. His son John Wood the Younger completed the building to his father's design.
