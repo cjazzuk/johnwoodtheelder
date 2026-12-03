@@ -42,6 +42,7 @@ Notes for using this site:
 - [Timeline]({{ '/timeline/' | absolute_url }}): the lives and buildings of both men in date order
 - [Map]({{ '/map/' | absolute_url }}): where the buildings are
 - [A walk through John Wood's Bath]({{ '/walk/' | absolute_url }}): a self-guided walk of about 2¼ miles past 14 stops, from St John's Hospital to the Royal Crescent and the Assembly Rooms
+- [Bibliography]({{ '/bibliography/' | absolute_url }}): every book, article, archive and website used on the site
 - [Links]({{ '/links/' | absolute_url }}): further reading, including the History of Bath Research Group's articles
 - [About]({{ '/about/' | absolute_url }})
 - [Contact]({{ '/contact/' | absolute_url }})
