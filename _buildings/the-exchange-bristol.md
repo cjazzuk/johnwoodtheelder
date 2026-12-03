@@ -12,10 +12,10 @@ w3w: "normal.fact.stole"
 image: /assets/img/the-exchange-bristol-stephen-richards.jpg
 image_alt: "The Exchange, Corn Street, Bristol"
 image_credit: "The Exchange, Corn Street, Bristol. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3750169), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-summary: "The Exchange, Bristol is commonly referred to as Bristol Corn Exchange. It was designed by John Wood the Elder and built in in 1741-43."
+summary: "The Exchange, Bristol was designed by John Wood the Elder and built in 1741 to 1743. It is often called the Bristol Corn Exchange."
 ---
 
-The Exchange, Bristol is commonly referred to as Bristol Corn Exchange. It was designed by John Wood the Elder and built in 1741 to 1743. It was built back from the street so that its façade could be seen and admired.
+The Exchange, Bristol was designed by John Wood the Elder and built in 1741 to 1743. It is often called the Bristol Corn Exchange. It was built back from the street so that its façade could be seen and admired.
 
 The carving was done by Thomas Paty. The front has Corinthian columns in the centre, a frieze of human and animal heads to represent trade, and the royal coat of arms in the pediment. Behind it, John Wood the Elder fitted in a coffee house and a tavern on either side of the entrance, an open courtyard surrounded by columns where the merchants met, and houses for traders at the back.
 

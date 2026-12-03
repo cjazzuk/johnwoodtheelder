@@ -15,7 +15,7 @@ image_credit: "Lilliput Castle as designed by John Wood the Elder, from his ‘A
 summary: "Lilliput Castle (now known as Battlefields House) on Lansdown was built for Jeremiah Peirce to a design by John Wood the Elder."
 ---
 
-Lilliput Castle (now known as Battlefields House) was built for Jeremiah (Jerry) Peirce based on design by John Wood the Elder.
+Lilliput Castle, Lansdown, Bath (now known as Battlefields House) was built in 1738 for Jeremiah (Jerry) Peirce to a design by John Wood the Elder.
 
 In his ‘A Description of Bath’ John Wood describes the building:
 

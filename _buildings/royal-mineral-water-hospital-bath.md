@@ -2,7 +2,7 @@
 title: "Royal Mineral Water Hospital, Bath"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: ""
+date_text: "1738–42"
 year: 1738
 kind: building
 lat: 51.3824263
@@ -10,10 +10,10 @@ lng: -2.3608679
 image: /assets/img/royal-mineral-water-hospital-steve-daniels.jpg
 image_alt: "Royal Mineral Water Hospital Bath"
 image_credit: "The Royal Mineral Water Hospital on Upper Borough Walls. Photo: [Steve Daniels](https://www.geograph.org.uk/photo/7588371), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-summary: "The Royal Mineral Water Hospital was founded in 1738.  The original building was designed by John Wood the Elder and built with Bath stone donated by Ralph Allen and was completed in 1742."
+summary: "The Royal Mineral Water Hospital, Bath was designed by John Wood the Elder and built between 1738 and 1742, with stone given by Ralph Allen."
 ---
 
-The Royal Mineral Water Hospital was founded in 1738. It provided care for the impoverished sick who were attracted to Bath because of the supposed healing properties of the mineral water. The original building was designed by John Wood the Elder and built with Bath stone donated by Ralph Allen and was completed in 1742.
+The Royal Mineral Water Hospital, Bath was designed by John Wood the Elder and built between 1738 and 1742. It provided care for the impoverished sick who were attracted to Bath because of the supposed healing properties of the mineral water. It was built with Bath stone given by Ralph Allen.
 
 Mowbray Green tells the long story behind it. John Wood the Elder first drew up plans in 1727, including a circular hospital for a site near the Ambury, but arguments over the land held things up for ten years. In 1737 the old theatre site on the Upper Borough Walls became available, John Wood the Elder made new designs, and the first stone was laid in July 1738 by William Pulteney, later Earl of Bath.
 

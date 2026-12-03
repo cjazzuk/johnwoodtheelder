@@ -15,7 +15,7 @@ image_credit: "Wood Street, Bath. Photo: [Lewis Clarke](https://www.geograph.org
 summary: "Wood Street was designed by John Wood the Elder as part of his Queen Square development, and was among the first houses he built."
 ---
 
-Wood Street was designed by John Wood the Elder as part of his [Queen Square](/buildings/queen-square-bath/) development. The underleases were granted in 1729 to 1731 and the houses first appear in the rate books in 1734.
+Wood Street, Bath was designed by John Wood the Elder as part of his [Queen Square](/buildings/queen-square-bath/) development. The underleases were granted in 1729 to 1731 and the houses first appear in the rate books in 1734.
 
 These are some of the very first houses John Wood the Elder built, and work on the street may even have started before the square itself. They are among the earliest examples of the town house front that he went on to use again and again. His first plan, for a terrace with a pediment in the centre, was dropped early on.
 

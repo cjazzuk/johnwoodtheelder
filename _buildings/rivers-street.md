@@ -12,10 +12,10 @@ w3w: "feared.teams.send"
 image: /assets/img/rivers-street-c748b5f7.jpeg
 image_alt: "Rivers Street, Bath"
 image_credit: "Rivers Street, Bath. Photo: [Stephen Richards](https://www.geograph.org.uk/photo/3818156), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-summary: "John Wood the Younger developed Rivers Street in 1766."
+summary: "Rivers Street, Bath was developed by John Wood the Younger from 1766, and most of it was built between about 1770 and 1775."
 ---
 
-John Wood the Younger developed Rivers Street from 1766, on three separate plots of land:
+Rivers Street, Bath was developed by John Wood the Younger from 1766, and most of it was built between about 1770 and 1775. It stands on three separate plots of land:
 
 - Nos. 1 to 11 were built with [Catharine Place](/buildings/catharine-place-bath/), on land leased from Sir Benet Garrard in December 1766. Sir Benet also sold John Wood the Younger the land for the [Royal Crescent](/buildings/the-royal-crescent-bath/).
 - Nos. 16 to 28 and 36 to 47 are on land leased in March 1768 from the Rivers estate, owned by Sir Peter Rivers Gay.

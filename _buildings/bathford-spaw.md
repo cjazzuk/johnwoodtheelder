@@ -2,7 +2,7 @@
 title: "Bathford Spaw"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: ""
+date_text: "Begun 1746 (no longer standing)"
 year: 1746
 kind: building
 lat: 51.4051638
@@ -10,10 +10,12 @@ lng: -2.2978984
 image: /assets/img/bathford-spaw-8c0cec52.png
 image_alt: "bathford spaw / bathford spa"
 image_credit: "Bathford Spaw plan from John Wood ‘A Description of Bath’"
-summary: "Bathford Spaw is no longer standing."
+summary: "Bathford Spaw was a pavilion over a mineral spring, begun in 1746 for Dr William Oliver to a design by John Wood the Elder. It is no longer standing."
 ---
 
-Bathford Spaw is no longer standing. John Wood the Elder writes his his book ‘A Description of Bath’ :
+Bathford Spaw was a pavilion over a mineral spring at Bathford, begun in 1746 for Dr William Oliver to a design by John Wood the Elder. It is no longer standing.
+
+John Wood the Elder writes in his book ‘A Description of Bath’:
 
 > **About a Year or two after the Discovery of Lyncombe Spaw, one Arnold Townsend, a Miller of Bathford, began to clear a certain Piece of Ground… …as he was amusing himself with seeing the Wood cut down, he observed a Spring of Water in the midst of it, which discoloured every thing it ran over, and made him conclude that it was strongly impregnated with some sort of Minerals.**
 >

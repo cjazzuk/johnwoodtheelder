@@ -12,10 +12,10 @@ w3w: "give.civil.globe"
 image: /assets/img/titan-barrow-drawing-3d99e161.png
 image_alt: "John Wood the Elder's elevation of Titanbarrow Logia"
 image_credit: "Titanbarrow Logia as designed by John Wood the Elder, from his ‘A Description of Bath’"
-summary: "Titanbarrow Logia (Titan Barrow) was built for Southwell Pigott in 1748 by John Wood the Elder."
+summary: "Titanbarrow Logia, Bathford was built in 1748 for Southwell Pigott by John Wood the Elder."
 ---
 
-Titan Barrow was built for Southwell Pigott in 1748 by John Wood the Elder.
+Titanbarrow Logia, Bathford was built in 1748 for Southwell Pigott by John Wood the Elder.
 
 John Wood the Elder named the house himself. It stands below the north-west corner of Kingsdown, whose north end was called Titan, and its hall front faces an ancient barrow on top of the hill: hence Titanbarrow Logia. He said the main idea of the design was ‘Beauty’, and that every room would ‘command a rich and beautiful Landskip’.
 

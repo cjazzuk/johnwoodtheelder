@@ -12,6 +12,18 @@ John Wood the Younger completed his father's Circus and went on to build the Roy
 
 Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of John Wood the Younger's buildings](/buildings/#younger).
 
+## Quick facts
+
+- **Born:** February 1728, and baptised in Bath Abbey
+- **Married:** Elizabeth Brock, in 1752 or early 1753
+- **Lived:** [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758, then [Eagle House, Batheaston](/buildings/eagle-house-batheaston/) by 1773
+- **Died:** 16 June 1781 at Eagle House, aged 53
+- **Buried:** St Mary's Church, Swainswick, 24 June 1781
+- **Main works in Bath:** completed [The Circus](/buildings/the-circus-bath/) and [Gay Street](/buildings/gay-street-bath/); [Brock Street](/buildings/brock-street-bath/) (1763–70), the [Royal Crescent](/buildings/the-royal-crescent-bath/) (1767–74), the [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) and the [Hot Bath](/buildings/the-hot-bath/) (1775–78)
+- **Beyond Bath:** [Buckland House](/buildings/buckland-house-oxfordshire/), Oxfordshire (1757), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1767–71) and [Hardenhuish church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779)
+- **Book:** ‘A Series of Plans for Cottages or Habitations of the Labourer’ (1781)
+- **Father:** [John Wood the Elder](/john-wood-the-elder/)
+
 ## Early life
 
 John Wood the Younger was born in February 1728, soon after his father settled in Bath, and was baptised in Bath Abbey. He was trained by his father and worked with him on his projects.
@@ -36,7 +48,7 @@ His style was plainer than his father's. Where The Circus has three orders of co
 
 His other works include [Buckland House](/buildings/buckland-house-oxfordshire/) in Oxfordshire (1757), [All Saints Church, Woolley](/buildings/all-saints-church-woolley/) (1761), [Kelston Park](/buildings/kelston-park/) (1765–70), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1771), [Hardenhuish Church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779), and in Cornwall [Acton Castle](/buildings/acton-castle-cornwall/), [Tregenna Castle](/buildings/tregenna-castle-st-ives/) and [Knill's Monument](/buildings/knills-monument/).
 
-In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Labourer’, the first British pattern book for labourers' cottages. [Read it on our Books page](/books/a-series-of-plans-for-cottages-or-habitations/).
+In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Labourer’, the first British pattern book for labourers' cottages. [Read more about it](/books/a-series-of-plans-for-cottages-or-habitations/).
 
 ## Family and death
 

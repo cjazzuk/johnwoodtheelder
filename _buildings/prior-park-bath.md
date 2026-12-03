@@ -13,7 +13,7 @@ image_credit: "Prior Park and Ralph Allen's stone railway as they were in 1750, 
 summary: "Prior Park was designed by John Wood the Elder for Ralph Allen, his most important patron, and completed by Richard Jones."
 ---
 
-Prior Park was built for Ralph Allen, who owned the stone mines at Combe Down and was John Wood the Elder's most important patron. Ralph Allen wanted the house to show off the quality of his Bath stone.
+Prior Park, Bath was designed by John Wood the Elder for Ralph Allen and building began in the mid-1730s. It was finished by Richard Jones. Ralph Allen owned the stone mines at Combe Down and was John Wood the Elder's most important patron. Ralph Allen wanted the house to show off the quality of his Bath stone.
 
 John Wood the Elder designed a grand Palladian mansion with wings on the hillside above the city, and building started in the mid-1730s. His involvement ended before the house was finished and it was completed by Richard Jones, Ralph Allen's clerk of works. Sources differ on exactly when John Wood the Elder stopped working on it.
 

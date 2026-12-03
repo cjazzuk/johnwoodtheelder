@@ -12,10 +12,10 @@ w3w: "distilled.protester.violin"
 image: /assets/img/belcomb-brook-drawing-2eb90503.png
 image_alt: "John Wood the Elder's elevation of Belcomb Brook Villa"
 image_credit: "Belcomb Brook Villa as designed by John Wood the Elder, from his ‘A Description of Bath’"
-summary: "In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new house. Belcomb Brook (Known today as Belcombe Court) …"
+summary: "Belcomb Brook, Bradford on Avon (now Belcombe Court) was designed by John Wood the Elder in 1734 for Francis Yerbury."
 ---
 
-In 1734 Francis Yerbury commissioned John Wood the Elder to design him a new house. Belcomb Brook (Known today as Belcombe Court) has been extended since, but you can still see the facade that John Wood the Elder designed. A print of his design is in his book ‘A Descripton of Bath’ where he also descibes the Villa:
+Belcomb Brook, Bradford on Avon (known today as Belcombe Court) was designed by John Wood the Elder in 1734 for Francis Yerbury. It has been extended since, but you can still see the facade that John Wood the Elder designed. A print of his design is in his book ‘A Description of Bath’, where he also describes the Villa:
 
 > **This Villa is a small Addition to some other Buildings erected for the Offices and Work Houses proper for one concerned in the Cloathing Manufacture…**
 >

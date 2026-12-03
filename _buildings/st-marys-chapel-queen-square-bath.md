@@ -2,7 +2,7 @@
 title: "St. Mary's Chapel, Queen Square, Bath"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: ""
+date_text: "1732–34 (demolished 1875)"
 year: 1732
 kind: building
 lat: 51.3828133
@@ -10,10 +10,10 @@ lng: -2.3647136
 image: /assets/img/st-mary-s-chapel-queen-square-bath-aefec497.jpg
 image_alt: "St. Mary's Chapel, Queen Square, Bath"
 image_credit: "St. Mary's Chapel, Queen Square, Bath (now demolished). Photo from The Eighteenth Century Architecture of Bath. by Mowbray A. Green"
-summary: "St. Mary’s Chapel stood at the south-west of Queen Square in Chapel Row. It was demolished in 1875…"
+summary: "St Mary’s Chapel, Queen Square, Bath was built by John Wood the Elder between 1732 and 1734 and demolished in 1875."
 ---
 
-Part of John Wood the Elder’s plan for Queen Square was to include a Chapel for the residents. St. Mary’s Chapel stood at the south-west of Queen Square in Chapel Row. The foundation stone of the chapel was laid on 25 March 1732 by John Wood the Elder. It was opened on 25 December 1734.
+St Mary’s Chapel, Queen Square, Bath was built by John Wood the Elder between 1732 and 1734 for the people living in his new houses, and was demolished in 1875. It stood at the south-west of Queen Square in Chapel Row. The foundation stone of the chapel was laid on 25 March 1732 by John Wood the Elder. It was opened on 25 December 1734.
 
 It was demolished in 1875 to enable Chapel Row to be widened and improve the access to Green Park Station.
 

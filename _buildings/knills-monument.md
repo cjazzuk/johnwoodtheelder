@@ -15,7 +15,7 @@ image_credit: "Knill's Monument, St Ives. Photo: [Rude Health](https://www.geogr
 summary: "Knill’s Monument on Worvas Hill, St Ives, Cornwall, was built in 1782. It is said to be the last design of John Wood the Younger."
 ---
 
-Knill’s Monument located on Worvas Hill, St.Ives, Cornwall. Knill’s Monument is a 50-foot-high granite obelisk. It was built in 1782 as a mausoleum for and memorial to the mayor of St Ives, John Knill (1733–1811). It is Grade II* listed.
+Knill’s Monument, on Worvas Hill above St Ives in Cornwall, is a 50-foot-high granite obelisk attributed to John Wood the Younger. It was built in 1782 as a mausoleum for and memorial to the mayor of St Ives, John Knill (1733–1811). It is Grade II* listed.
 
 It is often called the last work of John Wood the Younger. John Wood the Younger died in June 1781, so if he did design it, he must have done so before his death, and it was built the following year. The Historic England list entry does not name an architect.
 

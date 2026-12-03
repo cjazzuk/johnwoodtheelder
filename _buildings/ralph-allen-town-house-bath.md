@@ -12,10 +12,10 @@ w3w: "listed.secure.apple"
 image: /assets/img/ralph-allen-town-house-rick-crowley.jpg
 image_alt: "Ralph Allen's Town House, Bath"
 image_credit: "Ralph Allen's Town House, Bath. Photo: [Rick Crowley](https://www.geograph.org.uk/photo/1759922), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-summary: "Ralph Allen’s Town House in Bath was built in 1727 some people have this attributed to John Wood the Elder but…"
+summary: "Ralph Allen’s Town House in Bath is said to have been built in 1727 and is often attributed to John Wood the Elder, but this is debated."
 ---
 
-Ralph Allen’s Town House in Bath was built in 1727 some people have this attributed to John Wood the Elder but it is also thought that the building he referred to in his book ‘A Description of Bath’ is in fact a different building that Ralph Allen was living in at the time in Lilliput Alley.
+Ralph Allen’s Town House in Bath is said to have been built in 1727 and is often attributed to John Wood the Elder. It is also thought that the building he wrote about in ‘A Description of Bath’ was a different house in Lilliput Alley, where Ralph Allen was living at the time.
 
 In his ‘Essay towards a Description of Bath’ John Wood the Elder says that one of his first jobs was ‘an Addition to the North Part of Mr. Allen's House’ in Lilliput Alley, and that he made the designs and a model for it in London in the spring of 1727. While it was being built, Ralph Allen also gave the old house a new front and raised it a full storey, making it ‘a Sample for the greatest Magnificence that was ever proposed by me for our City Houses’. Whether this is the building now called Ralph Allen's Town House is still debated.
 

@@ -2,7 +2,7 @@
 title: "Lyncombe Spaw, Bath"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: ""
+date_text: "Designed 1737 (no longer standing)"
 year: 1737
 kind: building
 lat: 51.37082419999999
@@ -10,10 +10,10 @@ lng: -2.3519364
 image: /assets/img/lyncombe-spaw-46c5339e.png
 image_alt: "Lyncombe Spaw, Bath"
 image_credit: "Detail from ‘A Description of Bath’ John Wood"
-summary: "In 1737 John Wood the Elder designed a ‘Duodecastyle Edifice’ to be built to protect the spring."
+summary: "Lyncombe Spaw was a mineral spring south of Bath. In 1737 John Wood the Elder designed a building to protect it. It is no longer standing."
 ---
 
-In 1737 John Wood the Elder designed a ‘Duodecastyle Edifice’ to be built to protect the spring.
+Lyncombe Spaw was a mineral spring south of Bath. In 1737 John Wood the Elder designed a ‘Duodecastyle Edifice’ to protect it, but it may never have been built as he drew it.
 
 The spring was found by Mr Charles Milsom, a Cooper of Bath who accidentally discovered the spring in what is now the grounds of Lyncombe House. John Wood the Elder in his ‘A Description of Bath’ tells us:
 

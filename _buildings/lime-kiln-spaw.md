@@ -13,6 +13,8 @@ image_credit: "John Wood the Elder's design for the Lime Kiln Spaw portico, engr
 summary: "John Wood the Elder designed a small Doric portico for the Lime Kiln Spaw, a mineral spring found about 1729 west of Bath. It no longer stands."
 ---
 
+Lime Kiln Spaw was a portico over a mineral spring near Bath, designed by John Wood the Elder sometime between about 1729 and 1737. It is no longer standing.
+
 In his ‘A Description of Bath’ John Wood the Elder describes the finding of the spring and the erecting of the Portico:
 
 > **For the first Discovery of the Lime-Kiln Spaw, and the medicinal Virtues of the Water, was no earlier than about the Year 1729; in which Year, or near it, one James Hellier, a Carpenter of Bath, having been troubled with a Diabetes, he was directed to drink the Bristol Water for its Softness ; but the Cost of that Water prevented him from doing it, and set him upon enquiring for a soft Water nearer home. He was not long before he met with the Spring now called the Lime-Kiln Spaw, of which Water he no sooner began to drink, than he found great Relief in his Disease. Mr. John George, an Inn Keeper of Bath, having had the same Disorder at that time, he drank of the same Water, and it had the like Effect upon him : So that the Cases of these two Persons Discovering a medicinal Virtue in the Water of our Lime-Kiln-Spaw, several People began to drink of it for other Complaints, and thus that Spring, as well as the Virtues of the Water, were first rescued from Oblivion.**

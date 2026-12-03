@@ -12,10 +12,10 @@ w3w: "paint.impose.pines"
 image: /assets/img/royal-crescent-eaa0cb84.jpg
 image_alt: "The Royal Crescent, Bath"
 image_credit: "The Royal Crescent, Bath (Photo: [Chris Bertram](https://www.flickr.com/photos/chrisbertram/1950772580/), via Flickr, [CC BY-NC-ND 2.0](https://creativecommons.org/licenses/by-nc-nd/2.0/))"
-summary: "The Royal Crescent comprises 30 terraced houses that are laid out in a sweeping crescent…"
+summary: "The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1774. It is a sweeping crescent of 30 houses."
 ---
 
-The Royal Crescent comprises 30 terraced houses that are laid out in a sweeping crescent. They were designed by John Wood the Younger and built between 1767 and 1774. It was the first crescent of terraced houses to be built.
+The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1774. It is a sweeping crescent of 30 terraced houses. It was the first crescent of terraced houses to be built.
 
 The land was bought from Sir Benet Garrard in December 1766. The crescent is 500 feet long, with 114 Ionic columns above a rusticated ground floor, and it looks out over the parkland in front: ‘rus in urbe’, the country in the city. It was originally just called ‘The Crescent’. It is said that ‘Royal’ was added at the end of the 18th century after Prince Frederick, Duke of York, stayed there.
 

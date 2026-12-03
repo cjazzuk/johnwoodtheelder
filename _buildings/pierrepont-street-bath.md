@@ -12,10 +12,10 @@ w3w: "deflection.inner.alert"
 image: /assets/img/pierrepont-street-chris.jpg
 image_alt: "Pierrepont Street, Bath"
 image_credit: "Nos. 7 to 13 Pierrepont Street. Photo: [Chris debian](https://commons.wikimedia.org/wiki/File:7-13,_Pierrepont_Street.jpg), via Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))"
-summary: "Pierrepont Street was built by John Wood the Elder between 1732 and 1748. It was built on land …"
+summary: "Pierrepont Street, Bath was built by John Wood the Elder between 1732 and 1748, on land that was once the monks’ orchard."
 ---
 
-Pierrepont Street was built by John Wood the Elder between 1732 and 1748. It was built on land once belonging to monks of Bath Abbey, who had used it as an orchard.
+Pierrepont Street, Bath was built by John Wood the Elder between 1732 and 1748. It was built on land once belonging to monks of Bath Abbey, who had used it as an orchard.
 
 It is shown on Thorpes Map of Bath 1743.
 

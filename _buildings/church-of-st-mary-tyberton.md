@@ -15,7 +15,7 @@ image_credit: "The reredos at St Mary's, Tyberton. Photo: [Fabian Musto](https:/
 summary: "In 1728 John Wood the Elder designed the carved oak altarpiece at Tyberton for William Brydges, cousin of the Duke of Chandos."
 ---
 
-In 1728 John Wood the Elder designed the carved oak reredos.
+The carved oak reredos (altarpiece) in the Church of St Mary, Tyberton, Herefordshire was designed by John Wood the Elder in 1728.
 
 The church at Tyberton in Herefordshire was rebuilt by William Brydges, a cousin of the Duke of Chandos. When William Brydges was planning a new house at Tyberton, the Duke recommended the young John Wood the Elder, who was already working for him in Bath. On 12 April 1728 the Duke wrote: ‘I am glad to hear you intend to consult Mr. Wood in relation to your building at Tyberton, for I take him to be an able and honest man.’
 

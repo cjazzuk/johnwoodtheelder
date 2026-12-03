@@ -12,15 +12,15 @@ w3w: "aware.habit.pops"
 summary: "Eagle House, Batheaston was the home of John Wood the Younger from the early 1770s until his death in 1781. The story that his father lived here is probably a myth."
 ---
 
-## John Wood the Younger lived here until he died in 1781
+Eagle House, Batheaston was the home of John Wood the Younger from at least 1773 until he died there in June 1781. The story that his father, John Wood the Elder, lived here is probably a myth.
 
-## Details:
+## Did John Wood the Elder live here?
 
-There are consistent rumors that John Wood the Elder inhabited and carried out work at Eagle House, Batheaston, and that he even lived here. In the latest edition of “[**Architect of Obsession**](/books/architect-of-obsession/) (pg.143)” Tim Mowl point to the facts that this rumor probably came about from “**The History and Antiquities of the County of Somerset** (pg.103)” Reverend John Collinson, published in 1791 states:
+There are consistent rumours that John Wood the Elder inhabited and carried out work at Eagle House, Batheaston, and that he even lived here. In the latest edition of “[**Architect of Obsession**](/books/architect-of-obsession/) (pg.143)” Tim Mowl points to the facts that this rumor probably came about from “**The History and Antiquities of the County of Somerset** (pg.103)” Reverend John Collinson, published in 1791 states:
 
 > …contains the church and several handsome houses, one of which was the residence of the late ingenious architect John Wood, esq; to whom the city of Bath is indebted for so many of its noble structures.
 
-Their is no specific mention of John Wood the Elder and as this was written shortly after the death of John Wood the Younger we can assume that it is he that is referred to.
+There is no specific mention of John Wood the Elder and as this was written shortly after the death of John Wood the Younger we can assume that it is he that is referred to.
 
 Mowbray Green, writing in 1904, took a different view. He called Eagle House the first home of John Wood the Elder as well as of his son. He thought it was a 17th century house rebuilt in 1724, before John Wood the Elder settled in Bath, and then improved by him when he came to live there, probably about 1729. Green says the roof without a parapet and the rubble walls show that John Wood the Elder did not rebuild it completely. The eagle on the front gives the house its name.
 

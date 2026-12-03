@@ -12,6 +12,18 @@ John Wood the Elder planned Queen Square, the North and South Parades and The Ci
 
 Read about [John Wood the Younger](/john-wood-the-younger/), his son, who completed his work. See [all of John Wood the Elder's buildings](/buildings/#elder).
 
+## Quick facts
+
+- **Baptised:** 26 August 1704, St James's Church, Bath
+- **Married:** Jenny (Jane), probably Jenny Withers, in London in January 1726
+- **Lived:** No. 9 [Queen Square](/buildings/queen-square-bath/), Bath
+- **Died:** 23 May 1754, aged 49
+- **Buried:** St Mary's Church, Swainswick, 26 May 1754
+- **Main works in Bath:** [St John's Hospital and Chandos Buildings](/buildings/st-johns-hospital-chandos-buildings-bath/) (1727–30), [Queen Square](/buildings/queen-square-bath/) (1728–36), [St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/) (1732–34), the [Royal Mineral Water Hospital](/buildings/royal-mineral-water-hospital-bath/) (1738–42), [North](/buildings/north-parade-bath/) and [South Parade](/buildings/south-parade-bath/) (1740s) and [The Circus](/buildings/the-circus-bath/) (begun 1754)
+- **Beyond Bath:** [The Exchange, Bristol](/buildings/the-exchange-bristol/) (1741–43) and [Liverpool Town Hall](/buildings/liverpool-town-hall/) (1749–54)
+- **Books:** ‘The Origin of Building’, ‘An Essay towards a Description of Bath’ and ‘A Description of the Exchange of Bristol’
+- **Son:** [John Wood the Younger](/john-wood-the-younger/)
+
 ## Early life: a mystery
 
 Very little is certain about John Wood the Elder's early life, and he said almost nothing about it himself in his books and letters.
@@ -55,7 +67,7 @@ From early on John Wood the Elder took on work far from Bath, often several jobs
 
 John Wood the Elder was fascinated by ancient history. He believed Bath had been founded by the legendary King Bladud and had been a great centre of the Druids, and that true architecture came from the Temple of Solomon. In 1740 he surveyed Stonehenge and the stone circles at Stanton Drew. These ideas shaped his buildings: The Circus is close to the size of Stonehenge's outer bank.
 
-His books include ‘An Essay towards a Description of Bath’, ‘The Origin of Building’ and ‘A Description of the Exchange of Bristol’. See our [Books](/books/) page.
+His books include ‘An Essay towards a Description of Bath’, ‘The Origin of Building’ and ‘A Description of the Exchange of Bristol’. See our [Bibliography](/bibliography/).
 
 ## Family and death
 

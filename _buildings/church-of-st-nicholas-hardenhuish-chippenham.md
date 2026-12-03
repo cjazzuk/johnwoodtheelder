@@ -10,10 +10,10 @@ lng: -2.1320036
 image: /assets/img/hardenhuish-church-des-blenkinsopp.jpg
 image_alt: "St Nicholas Church, Hardenhuish"
 image_credit: "St Nicholas Church, Hardenhuish. Photo: [Des Blenkinsopp](https://www.geograph.org.uk/photo/7927601), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-summary: "Church of St. Nicholas, Hardenhuish was built in 1779 by John Wood the Younger."
+summary: "The Church of St Nicholas, Hardenhuish, near Chippenham, was built in 1779 by John Wood the Younger."
 ---
 
-Church of St. Nicholas, Hardenhuish was built in 1779 by John Wood the Younger in classical Georgian style.
+The Church of St Nicholas, Hardenhuish, near Chippenham, was built in 1779 by John Wood the Younger in classical Georgian style.
 
 Mowbray Green thought it ‘a far superior effort to that of Woolley’, John Wood the Younger's earlier church at [All Saints, Woolley](/buildings/all-saints-church-woolley/). The church is square on plan, with an octagonal apse at the east end and a tower at the west end. The tower has a square lower stage with four round-headed windows, and above it an octagonal lantern with pairs of columns at the corners and an ogee-shaped dome on top.
 

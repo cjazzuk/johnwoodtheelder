@@ -2,7 +2,7 @@
 title: "All Saints Church, Woolley"
 architect: younger
 architect_text: "John Wood the Younger"
-date_text: ""
+date_text: "1761"
 year: 1761
 kind: building
 lat: 51.4151053
@@ -10,12 +10,10 @@ lng: -2.3624117
 image: /assets/img/all-saints-church-woolley-1e546823.jpg
 image_alt: "All Saints Church, Woolley"
 image_credit: "Photo: [Michael Day](https://www.flickr.com/photos/13706945@N00/49823254171/), via Flickr ([CC BY-NC 2.0](https://creativecommons.org/licenses/by-nc/2.0/))"
-summary: "All Saints Church, Woolley built in 1761 by John Wood the Younger."
+summary: "All Saints Church, Woolley, four miles north west of Bath, was built in 1761 by John Wood the Younger."
 ---
 
-All Saints Church, Woolley is situated just four miles north west of Bath.
-
-The Church was built on the site of an earlier chapel in 1761 by John Wood the Younger. It was paid for by Mrs Elizabeth Parkin who was the owner of the nearby gunpowder factory in Woolley.
+All Saints Church, Woolley, four miles north west of Bath, was built in 1761 by John Wood the Younger on the site of an earlier chapel. It was paid for by Mrs Elizabeth Parkin who was the owner of the nearby gunpowder factory in Woolley.
 
 [For more information about the Gunpowder Factory](http://historyofbath.org/images/BathHistory/Vol%2010%20-%2005.%20Buchanan%20-%20Bath's%20Forgotten%20Gunpowder%20History%20-%20The%20Powder%20Mills%20at%20Woolley%20in%20the%20Eighteenth%20Century.pdf)
 
