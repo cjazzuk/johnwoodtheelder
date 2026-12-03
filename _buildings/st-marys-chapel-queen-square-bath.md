@@ -37,7 +37,7 @@ To pay for it he divided the chapel into twelve equal shares, kept one himself a
 </figure>
 
 <figure>
-  <img src="/assets/img/queen-square-f-curtis-1effa0e4.jpeg" alt="F Curtis engraving  of Queen Square, Bath" loading="lazy">
+  <img src="/assets/img/queen-square-f-curtis-1effa0e4.jpeg" alt="F. Curtis engraving of Queen Square, Bath" loading="lazy">
   <figcaption markdown="span">F Curtis engraving of Queen Square, Bath. Showing St Mary’s Chapel on the left.</figcaption>
 </figure>
 

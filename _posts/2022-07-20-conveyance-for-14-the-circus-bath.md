@@ -2,7 +2,7 @@
 title: "Conveyance for 14 The Circus, Bath"
 date: 2022-07-20
 image: /assets/img/14-the-circus-8b0b89ea.jpeg
-image_alt: "14 The Circus Bath"
+image_alt: "14 The Circus, Bath"
 image_credit: "14 The Circus, Bath"
 summary: "Ancestor Homes has a very interesting article on House History: An in depth look at the 1764 Conveyance for 14 The Circus, Bath."
 ---

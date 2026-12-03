@@ -40,7 +40,7 @@ John George, the Bath innkeeper who was cured by the water, may be the "Mr John 
 Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House. The portico is no longer there.
 
 <figure>
-  <img src="/assets/img/lime-kiln-spaw-map-jekyll.jpeg" alt="Thorpes map of Bath 1742" loading="lazy">
+  <img src="/assets/img/lime-kiln-spaw-map-jekyll.jpeg" alt="Thorpe’s 1742 map of Bath, showing Lime Kiln Spaw" loading="lazy">
   <figcaption markdown="span">Thorpes map of Bath from 1742 showing Lime Kiln House (circled)</figcaption>
 </figure>
 

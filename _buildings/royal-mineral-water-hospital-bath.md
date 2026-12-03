@@ -8,7 +8,7 @@ kind: building
 lat: 51.3824263
 lng: -2.3608679
 image: /assets/img/royal-mineral-water-hospital-steve-daniels.jpg
-image_alt: "Royal Mineral Water Hospital Bath"
+image_alt: "The Royal Mineral Water Hospital on Upper Borough Walls, Bath"
 image_credit: "The Royal Mineral Water Hospital on Upper Borough Walls. Photo: [Steve Daniels](https://www.geograph.org.uk/photo/7588371), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Royal Mineral Water Hospital, Bath was designed by John Wood the Elder and built between 1738 and 1742, with stone given by Ralph Allen."
 people: [ralph-allen]

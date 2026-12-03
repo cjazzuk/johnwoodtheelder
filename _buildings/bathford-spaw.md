@@ -8,7 +8,7 @@ kind: building
 lat: 51.4051638
 lng: -2.2978984
 image: /assets/img/bathford-spaw-8c0cec52.png
-image_alt: "bathford spaw / bathford spa"
+image_alt: "John Wood the Elder's plan and elevation of a square pavilion for Bathford Spaw, 1746"
 image_credit: "Bathford Spaw plan from John Wood ‘A Description of Bath’"
 summary: "Bathford Spaw was a pavilion over a mineral spring, begun in 1746 for Dr William Oliver to a design by John Wood the Elder. It is no longer standing."
 ---

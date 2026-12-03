@@ -15,9 +15,9 @@ Order direct £35 from [johnwood1754@gmail.com](mailto:johnwood1754@gmail.com?su
 [Download Promotional Flyer](/assets/files/Architect-of-Obsession.pdf)
 
 <figure>
-  <img src="/assets/img/architect-of-obsession-1-16554562.jpeg" alt="Architect of Obsession 1.jpeg" loading="lazy">
+  <img src="/assets/img/architect-of-obsession-1-16554562.jpeg" alt="Pages from ‘Architect of Obsession’ about the Mineral Water Hospital, with a map, a photograph of the hospital and William Hoare's painting of Dr Oliver and Jerry Peirce" loading="lazy">
 </figure>
 
 <figure>
-  <img src="/assets/img/architect-of-obsession-2-16554562.jpeg" alt="Architect of Obsession 2.jpeg" loading="lazy">
+  <img src="/assets/img/architect-of-obsession-2-16554562.jpeg" alt="Pages from ‘Architect of Obsession’ showing two drawings of Prior Park by John Wood the Elder and John Wood the Younger" loading="lazy">
 </figure>

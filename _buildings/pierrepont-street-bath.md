@@ -17,9 +17,9 @@ summary: "Pierrepont Street, Bath was built by John Wood the Elder between 1732 
 
 Pierrepont Street, Bath was built by John Wood the Elder between 1732 and 1748. It was built on land once belonging to monks of Bath Abbey, who had used it as an orchard.
 
-It is shown on Thorpes Map of Bath 1743.
+It is shown on Thorpe’s Map of Bath of 1743.
 
 <figure>
-  <img src="/assets/img/pierrepont-street-bath-a1c9aa28.jpg" alt="Thorpes Map of Bath 1743" loading="lazy">
+  <img src="/assets/img/pierrepont-street-bath-a1c9aa28.jpg" alt="Thorpe’s map of Bath, showing Pierrepont Street" loading="lazy">
   <figcaption markdown="span">Thorpe’s Map of Bath 1743 showing Pierrepont Street</figcaption>
 </figure>

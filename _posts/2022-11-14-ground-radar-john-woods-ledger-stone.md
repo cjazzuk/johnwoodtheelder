@@ -14,7 +14,7 @@ They carried out ground radar analysis above the ledger stones of John Wood the 
 Read more at [Bath Newseum: Putting the Woods under our radar](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)
 
 <figure>
-  <img src="/assets/img/bathnewseum-6c3db80f.jpg" alt="Bath Newseum" loading="lazy">
+  <img src="/assets/img/bathnewseum-6c3db80f.jpg" alt="The ground radar survey inside St Mary's Church, Swainswick, from Bath Newseum's article" loading="lazy">
   <figcaption markdown="span">Photo: [Bath Newseum](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)</figcaption>
 </figure>
 
