@@ -2,6 +2,7 @@
 title: "The Duke and the Architect: John Wood the Elder and the Duke of Chandos, 1726–1737"
 date: 2026-12-03
 author: ""
+about: [elder]
 summary: "The Duke of Chandos gave John Wood the Elder his first big job in Bath. More than a hundred of the Duke's letters to him survive, and they tell a story of ambition, quarrels, an arrest and, in the end, a reconciliation."
 image: /assets/img/st-johns-hospital-courtyard.jpg
 image_alt: "The courtyard of St John's Hospital, Bath"

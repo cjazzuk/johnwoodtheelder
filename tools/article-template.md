@@ -3,6 +3,7 @@
 # The file name becomes the web address: /articles/the-chandos-letters/
 title: "The title of the article"
 date: 2026-12-02   # the publication date; an article dated in the future stays hidden until a rebuild after that date
+about: [elder]   # who the article is about: elder, younger, or both [elder, younger]
 author: ""   # optional: your name as you want it shown, or leave empty
 summary: "One or two sentences saying what the article is about. Shown under the title and on the Articles page."
 image: /assets/img/the-picture.jpg

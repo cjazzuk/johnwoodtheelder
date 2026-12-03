@@ -2,6 +2,7 @@
 title: "John Wood the Younger: his life"
 heading: John Wood the Younger
 permalink: /john-wood-the-younger/
+person: younger
 kicker: Biography · 1728 – 1781
 intro: The son who completed The Circus and went on to build the Royal Crescent.
 description: The life of John Wood the Younger (1728–1781), architect of the Royal Crescent and the Assembly Rooms in Bath.

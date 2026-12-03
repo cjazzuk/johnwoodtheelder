@@ -2,6 +2,7 @@
 title: "John Wood the Elder: his life"
 heading: John Wood the Elder
 permalink: /john-wood-the-elder/
+person: elder
 kicker: Biography · 1704 – 1754
 intro: The architect of Queen Square, the Parades and The Circus in Bath.
 description: The life of John Wood the Elder (1704–1754), architect of Queen Square, the Parades and The Circus in Bath.
