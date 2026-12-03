@@ -31,6 +31,6 @@ He also chose the site for its view. From Lilliput, he wrote, you could see Bris
 
 For more information about Lilliput Castle and Jeremiah (Jerry) Peirce check out the excellent article ‘[*For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle*](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf)’ by Cathryn Spence from [Bath History Volume XII - 2011](https://historyofbath.org/BathHistorys/BathHistorys?page=2)
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 234–237
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 112–113. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

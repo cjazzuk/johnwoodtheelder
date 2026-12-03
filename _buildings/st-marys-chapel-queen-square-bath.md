@@ -40,5 +40,5 @@ To pay for it he divided the chapel into twelve equal shares, kept one himself a
   <figcaption markdown="span">F Curtis engraving of Queen Square, Bath. Showing St Mary’s Chapel on the left.</figcaption>
 </figure>
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 312–314

@@ -28,6 +28,6 @@ Mowl and Earnshaw call the idea that John Wood the Elder lived at Eagle House a 
 
 John Wood the Younger, however, certainly lived here. His son Richard was baptised at Batheaston on 6 September 1773, and he died at Eagle House in June 1781. His executors advertised the house for sale later that year.
 
-### Sources
+## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 72. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143–144, 272

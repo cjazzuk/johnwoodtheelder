@@ -25,6 +25,6 @@ The front has four Ionic columns with a pediment. A carving of the Good Samarita
 
 The attic storey was added later in 1793. Green says this was by John Palmer, and ‘much to the detriment of the design’.
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 242, 246–247
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 101–107. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

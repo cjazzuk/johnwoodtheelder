@@ -21,6 +21,6 @@ No. 41, on the corner with Queen Square, was built by John Wood the Elder for Ri
 
 The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, better known as Mrs Piozzi, lived here in 1781. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
 
-### Sources
+## Sources
 - [Wikipedia: Gay Street, Bath](https://en.wikipedia.org/wiki/Gay_Street,_Bath)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 272

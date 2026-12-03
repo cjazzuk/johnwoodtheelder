@@ -28,6 +28,6 @@ Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House just out
   <figcaption markdown="span">Thorpes map of Bath from 1742 showing Lime Kiln House (circled)</figcaption>
 </figure>
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 69, 79
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 108. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

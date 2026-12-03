@@ -35,6 +35,6 @@ Titan Barrow was featured in [House and Garden](https://www.houseandgarden.co.uk
 
 In July 2026 the house was reported to be for sale. [Read the news](/news/titan-barrow-for-sale/).
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 239–240
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 128–135. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

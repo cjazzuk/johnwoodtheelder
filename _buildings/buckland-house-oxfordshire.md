@@ -21,6 +21,6 @@ The main house is nine bays wide over three storeys and is set in a landscaped p
 
 The old manor house is still in the park and was converted into stables in 1797.
 
-### Sources
+## Sources
 - [Wikipedia: Buckland House](https://en.wikipedia.org/wiki/Buckland_House)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 213–214, 278

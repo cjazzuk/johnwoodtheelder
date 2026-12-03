@@ -29,7 +29,7 @@ Nos. 2 and 17 were gutted by incendiary bombs in 1942. After the war the council
 
 For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.org.uk/).
 
-### Sources
+## Sources
 - [Wikipedia: Royal Crescent](https://en.wikipedia.org/wiki/Royal_Crescent)
 - [No. 1 Royal Crescent museum](https://www.no1royalcrescent.org.uk/)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 149. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

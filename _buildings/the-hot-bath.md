@@ -27,6 +27,6 @@ The Hot Bath was restored in 1925 to 1927 by Alfred Taylor, and much altered ins
 
 Next door is [St John's Hospital](/buildings/st-johns-hospital-chandos-buildings-bath/), John Wood the Elder's first job in Bath.
 
-### Sources
+## Sources
 - [Historic England list entry 1395891 (Old Royal Baths)](https://historicengland.org.uk/listing/the-list/list-entry/1395891)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 181–185. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

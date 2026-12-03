@@ -25,7 +25,7 @@ Mowbray Green points out a curious detail. The window heads all along Alfred Str
 
 On the north side, Nos. 16 to 19 (1773 to 1775) were part of Thomas Warr Atwood's Oxford Row development, but John Wood the Younger designed the fronts, and they make a fine group with the Assembly Rooms next door.
 
-### Sources
+## Sources
 - [Historic England list entry 1394108 (1–7 Alfred Street)](https://historicengland.org.uk/listing/the-list/list-entry/1394108)
 - [Historic England list entry 1394111 (8–13 Alfred Street)](https://historicengland.org.uk/listing/the-list/list-entry/1394111)
 - [Historic England list entry 1394143 (16–19 Alfred Street)](https://historicengland.org.uk/listing/the-list/list-entry/1394143)

@@ -25,5 +25,5 @@ Hardenhuish was one of John Wood the Younger's last works. He died at Batheaston
 
 Church Website: [harnish.org.uk](https://www.harnish.org.uk)
 
-### Sources
+## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 185–186. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

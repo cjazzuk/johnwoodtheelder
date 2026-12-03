@@ -25,7 +25,7 @@ When John Wood the Elder died in May 1754, The Circus had only just been started
 
 ## The Royal Crescent and upper Bath
 
-He then went further than his father. [Brock Street](/buildings/brock-street-bath/) leads from The Circus to his masterpiece, [the Royal Crescent](/buildings/the-royal-crescent-bath/), built between 1767 and 1774: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
+His best-known work is [the Royal Crescent](/buildings/the-royal-crescent-bath/), reached from The Circus along [Brock Street](/buildings/brock-street-bath/) and built between 1767 and 1774: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
 
 Around it he laid out [Rivers Street](/buildings/rivers-street/), [Catharine Place](/buildings/catharine-place-bath/), [Russell Street](/buildings/russell-street-bath/), [Bennett Street](/buildings/bennett-street-bath/), [Alfred Street](/buildings/alfred-street-bath/) and [Miles's Buildings](/buildings/miless-buildings-bath/). His [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) became the centre of fashionable Bath. His only civic building in the city was [the Hot Bath](/buildings/the-hot-bath/), rebuilt in the 1770s.
 
@@ -48,6 +48,8 @@ He died deeply in debt, partly because of his father's building speculations. Th
 ## What did he look like?
 
 For more than two hundred years there was no known picture of John Wood the Younger. In 2023 the History of Bath Research Group found miniature portraits of him and his father in Florence, owned by the family's descendants. They are the first accredited images of either man. [Read the story](/news/portraits-of-the-woods-discovered/).
+
+See all the buildings in date order on our [timeline](/timeline/), or follow our [walk](/walk/) through the Bath they built. For longer pieces, read our [articles](/articles/), and for every source we use, see the [bibliography](/bibliography/).
 
 ### Sources
 - David Crellin and John Oswin, [Understanding the Burials of the Wood Family and Others at Swainswick Church](https://historyofbath.org/images/documents/Understanding%20the%20Burials%20of%20the%20Wood%20Family%20and%20Others%20at%20Swainswick%20Church.pdf), History of Bath Research Group

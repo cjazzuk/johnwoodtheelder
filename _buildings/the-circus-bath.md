@@ -36,10 +36,10 @@ The centre was originally paved over a reservoir that supplied water to the hous
 
 Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14. [Read our news post about it](/news/conveyance-for-14-the-circus-bath/).
 
-### Further reading
+## Further reading
 - Tim Mowl, [‘Prehistory and Palladian: John Wood’s King’s Circus, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2021/12/GGS_1988_Symposium_04_Mowl_0001.pdf), in ‘New Light on English Palladianism’, Georgian Group Symposium (1988), pp. 31–50
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 245–247
 - [Wikipedia: The Circus, Bath](https://en.wikipedia.org/wiki/The_Circus,_Bath)
 - [Jean Manco, The Hub of the Circus (Bath and North East Somerset Council, 2004)](https://en.wikipedia.org/wiki/The_Circus,_Bath#Bibliography)

@@ -25,6 +25,6 @@ John Wood the Elder called it the Grand Parade. In his ‘Essay towards a Descri
 
 North Parade Bridge was built nearly 100 years later, in 1836. Several of the houses are Grade I listed.
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: North Parade, Bath](https://en.wikipedia.org/wiki/North_Parade,_Bath)

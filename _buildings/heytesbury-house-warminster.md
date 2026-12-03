@@ -20,6 +20,6 @@ The war poet Siegfried Sassoon lived at Heytesbury House from 1933 until his dea
 
 Does anyone have more information about John Wood the Younger's work at Heytesbury, or know where his drawings are kept? [Please let us know](/contact/).
 
-### Sources
+## Sources
 - [Preternatural: Heytesbury House archive](https://preternatural.co.uk/heytesbury-house-archive/)
 - [Strutt & Parker: Heytesbury Park](https://www.struttandparker.com/properties/CSD252981-heytesbury-park) (estate agent's listing, 2026)

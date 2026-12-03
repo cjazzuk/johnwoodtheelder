@@ -24,7 +24,7 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder says that o
   <figcaption markdown="span">Part of John Wood the Elder's plan of his new buildings at the south-east corner of Bath (Plate 14), from his ‘Essay towards a Description of Bath’, showing Mr Allen's Garden and Lilliput Alley. Only part of the fold-out plate survives in this copy.</figcaption>
 </figure>
 
-For more images and maps [visit](https://www.freshford.com/Ralph%20Allen%60s%20Town%20House.html).
+For more images and maps, see [Freshford's page on Ralph Allen's Town House](https://www.freshford.com/Ralph%20Allen%60s%20Town%20House.html).
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 244–245

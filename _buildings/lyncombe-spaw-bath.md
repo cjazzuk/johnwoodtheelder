@@ -32,6 +32,6 @@ Article in The Bath Magazine where Kirsten Elliott takes us on a walk to the Ple
   <figcaption markdown="span">Thorpe’s 1742 map of Bath</figcaption>
 </figure>
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 80–81
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 109–110. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

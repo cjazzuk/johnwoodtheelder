@@ -3,7 +3,7 @@ title: "John Wood the Elder: his life"
 heading: John Wood the Elder
 permalink: /john-wood-the-elder/
 kicker: Biography · 1704 – 1754
-intro: Surveyor, builder, antiquarian and the architect who gave Bath the identity it has today.
+intro: The architect of Queen Square, the Parades and The Circus in Bath.
 description: The life of John Wood the Elder (1704–1754), architect of Queen Square, the Parades and The Circus in Bath.
 ---
 
@@ -39,11 +39,11 @@ Queen Square was followed by [Wood Street](/buildings/wood-street-bath/), [Old K
 
 He designed [Prior Park](/buildings/prior-park-bath/) for Ralph Allen, whose Bath stone built much of the city, and the [Mineral Water Hospital](/buildings/royal-mineral-water-hospital-bath/), for which he gave his plans and supervision for nothing. He also designed villas around Bath such as [Belcomb Brook](/buildings/belcomb-brook/), [Lilliput Castle](/buildings/lilliput-castle-bath/) and [Titanbarrow Logia](/buildings/titanbarrow-logia/).
 
-His last and greatest work was [The Circus](/buildings/the-circus-bath/). The first stone was laid in 1754, less than three months before he died, and his son completed it.
+His last work was [The Circus](/buildings/the-circus-bath/). The first stone was laid in 1754, less than three months before he died, and his son completed it.
 
 ## Beyond Bath
 
-From early on John Wood the Elder took on work far from Bath, often several jobs at once. In 1728 he designed a house and a remarkable oak altarpiece at [Tyberton](/buildings/church-of-st-mary-tyberton/) in Herefordshire for a cousin of the Duke of Chandos. From 1734 he rebuilt part of [Llandaff Cathedral](/buildings/llandaff-cathedral/) as a classical ‘Italian Temple’. He designed [the Exchange in Bristol](/buildings/the-exchange-bristol/) (1741–43) and the Exchange that is now [Liverpool Town Hall](/buildings/liverpool-town-hall/) (1749–54), where he was made a freeman of the town.
+From early on John Wood the Elder took on work far from Bath, often several jobs at once. In 1728 he designed a house and a carved oak altarpiece at [Tyberton](/buildings/church-of-st-mary-tyberton/) in Herefordshire for a cousin of the Duke of Chandos. From 1734 he rebuilt part of [Llandaff Cathedral](/buildings/llandaff-cathedral/) as a classical ‘Italian Temple’. He designed [the Exchange in Bristol](/buildings/the-exchange-bristol/) (1741–43) and the Exchange that is now [Liverpool Town Hall](/buildings/liverpool-town-hall/) (1749–54), where he was made a freeman of the town.
 
 ## Ideas and writings
 
@@ -69,6 +69,8 @@ Until 2023 the only picture said to show John Wood the Elder was a naïve group 
 ## His legacy
 
 Nikolaus Pevsner called him ‘one of the outstanding architects of the day’. Mowbray Green thought his real genius lay in ‘the conception of a city as a whole’: not only the buildings themselves, but the way the squares and streets fit together. Bath is now a World Heritage Site, in large part because of the city he and his son created.
+
+See all the buildings in date order on our [timeline](/timeline/), or follow our [walk](/walk/) through the Bath they built. For longer pieces, read our [articles](/articles/), and for every source we use, see the [bibliography](/bibliography/).
 
 ### Sources
 - David Crellin and Penny Gay, [John Wood born in Bath, the son of a builder: The Shadow of Doubt](https://historyofbath.org/images/documents/John%20Wood%203%20The%20Shadow%20of%20Doubt.pdf) and [John Wood and Mrs Chivers' Garden](https://historyofbath.org/images/documents/John%20Wood%202%20Was%20his%20wife%20Jane%20Chivers.pdf), History of Bath Research Group

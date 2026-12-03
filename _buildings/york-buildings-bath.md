@@ -21,6 +21,6 @@ The council auctioned the land for building leases on 1 October 1753. John Wood 
 
 Mowbray Green notes that John Wood the Younger designed Prince's Buildings at the same time, between 1755 and 1759.
 
-### Sources
+## Sources
 - [Historic England list entry 1395804 (York House Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1395804)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 152. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)

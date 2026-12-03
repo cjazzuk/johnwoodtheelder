@@ -1,6 +1,6 @@
 # johnwoodtheelder.co.uk
 
-David's not-for-profit site about John Wood the Elder (1704–1754) and John Wood the Younger (1728–1782). Claude maintains it; David asks for changes in plain English.
+David's not-for-profit site about John Wood the Elder (1704–1754) and John Wood the Younger (1728–1781). Claude maintains it; David asks for changes in plain English.
 
 ## Stack
 - Jekyll 4, no theme: everything is in `_layouts/`, `_includes/` and `assets/css/site.css`.

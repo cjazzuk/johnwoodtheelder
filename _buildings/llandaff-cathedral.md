@@ -29,7 +29,7 @@ The temple was removed when the cathedral was restored from the 1840s, and almos
 
 For a long time historians assumed John Wood the Elder simply did not understand Gothic architecture. Christine Stevenson argues that he believed his classical temple was an accurate reconstruction of the original church, because he thought classical temples and the first churches shared the same model: the Temple of Solomon.
 
-### Sources
+## Sources
 - John Goodall, [Llandaff Cathedral: The creation, destruction and re-building of a monumental, expected and unforgettable building](https://www.countrylife.co.uk/architecture/llandaff-cathedral-the-creation-destruction-and-re-buidling-of-a-monumental-expected-and-unforgettable-building-214388), Country Life, 19 April 2020
 - [Wikipedia: Llandaff Cathedral](https://en.wikipedia.org/wiki/Llandaff_Cathedral)
 - [Coflein (RCAHMW): Llandaff Cathedral](https://www.coflein.gov.uk/en/site/131)

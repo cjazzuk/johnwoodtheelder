@@ -11,7 +11,7 @@ Last week Bristol University visited St Mary’s Church at Upper Swainswick, the
 
 They carried out ground radar analysis above the ledger stones of John Wood the Elder and one of his daughters to try and find out whether there is a family vault below and whether there are more people interred beneath.
 
-Read more at [bathnewseum.](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)[com](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)
+Read more at [Bath Newseum: Putting the Woods under our radar](https://bathnewseum.com/2022/11/10/putting-the-woods-under-our-radar/)
 
 <figure>
   <img src="/assets/img/bathnewseum-6c3db80f.jpg" alt="Bath Newseum" loading="lazy">

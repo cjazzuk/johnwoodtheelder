@@ -21,5 +21,5 @@ It is a terrace of nine Bath stone houses with mansard roofs, altered in the ear
 
 Does anyone have more information about Miles's Buildings? [Please let us know](/contact/).
 
-### Sources
+## Sources
 - [Historic England list entry 1395725 (3–11 Miles's Buildings)](https://historicengland.org.uk/listing/the-list/list-entry/1395725)

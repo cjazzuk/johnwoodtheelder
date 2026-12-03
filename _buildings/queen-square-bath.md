@@ -43,7 +43,7 @@ He measured the finished square at 316 feet from north to south and 306 feet fro
 
 2028 will be 300 years since work started on Queen Square.
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), The Georgian Group Report & Journal (1986), pp. 77–79
 - [Historic England list entry 1394551 (Francis Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1394551)

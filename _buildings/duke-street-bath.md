@@ -26,5 +26,5 @@ The street overlooks the River Avon and is closed to traffic. Several of the hou
   <figcaption markdown="span">Thorpe’s Map of Bath showing Duke Street.</figcaption>
 </figure>
 
-### Sources
+## Sources
 - [Wikipedia: Duke Street, Bath](https://en.wikipedia.org/wiki/Duke_Street,_Bath)

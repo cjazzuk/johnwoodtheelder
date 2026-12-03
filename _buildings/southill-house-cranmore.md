@@ -23,6 +23,6 @@ They suggest the Georgian house was more likely the work of Nathaniel Ireson, a 
 
 So for now we list Southill House as attributed to John Wood the Younger, but doubted. Does anyone have more information? [Please let us know](/contact/).
 
-### Sources
+## Sources
 - [Historic England list entry 1058567: Southill House and outbuildings](https://historicengland.org.uk/listing/the-list/list-entry/1058567)
 - [South Hill House Heritage Impact Assessment, August 2024](https://docs.planning.org.uk/20240917/134/SJEDJGKPMR300/yx2q116joxghiwmz.pdf), including the AHC Heritage Statement by Timothy Mowl and Carole Fry (planning application documents)

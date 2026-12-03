@@ -41,6 +41,6 @@ By 1891 the residents included a pharmaceutical chemist, a cabinet maker and sev
 
 For much more about the people who lived here, see [De Montalt Place 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/) on the Prior to Now website, and the [Combe Down Heritage Society](https://combedownheritage.org.uk/combe-down/history).
 
-### Sources
+## Sources
 - Combe Down Heritage Society (Prior to Now), [De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/), quoting the 1788 conveyance, the 1841 and 1891 censuses and the Bath Chronicle
 - [Combe Down Heritage Society: History](https://combedownheritage.org.uk/combe-down/history)

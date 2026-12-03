@@ -10,7 +10,7 @@ image_credit: "The courtyard of St John's Hospital, where John Wood the Elder bu
 
 James Brydges, first Duke of Chandos, was one of the richest men in England. He was also a great letter writer. Every letter he sent was copied by a clerk into his letterbooks, and those letterbooks now belong to the Huntington Library in California. Between October 1726 and November 1737 the Duke, or his secretary, wrote more than a hundred letters to John Wood the Elder.
 
-We have read all of them. Only the Duke's side of the correspondence survives: John Wood the Elder's own letters to him are lost. So everything below is the Duke's point of view, and he was a demanding and often angry client. But even read with that in mind, the letters tell a remarkable story of a young architect's first years in Bath.
+We have read all of them. Only the Duke's side of the correspondence survives: John Wood the Elder's own letters to him are lost. So everything below is the Duke's point of view, and he was a demanding and often angry client. Even so, they tell us a great deal about John Wood the Elder's first years in Bath.
 
 ## A plan for Mr Gay's ground
 
@@ -90,7 +90,7 @@ The last letter, in November 1737, is a polite refusal. John Wood the Elder had 
 
 ## What the letters tell us
 
-It would be easy to read these letters as a catalogue of failure, and the Duke certainly did. But they also show a young man of twenty-two running a large building job for one of the most powerful men in England, dealing with masons, carpenters, bankers, the council and a hostile tenant, while at the same time planning Queen Square, working at Tyberton and dreaming of sending Bath stone to London.
+The Duke was often angry with John Wood the Elder, and he had reason to be. But he kept employing him. While the work for the Duke went on, John Wood the Elder was also working at Tyberton and starting Queen Square.
 
 He made mistakes, and the Duke never let him forget them. Yet the Duke kept employing him, defended him to the Mayor, recommended him to his family, and in the end stood godfather to his daughter. Within ten years of the last angry letter, John Wood the Elder had finished Queen Square and begun the Parades.
 

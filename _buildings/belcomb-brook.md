@@ -32,5 +32,5 @@ Some years later Yerbury had his mason build a little round temple in the garden
 Belcombe Court was featured in [House and Garden](https://www.houseandgarden.co.uk/gallery/belcombe-court-gardens-in-wiltshire) magazine December 2020.
 For more information about the House and Gardens at [Belcombe Court www.belcombe.com](https://www.belcombe.com/)
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 237–239

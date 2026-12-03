@@ -19,6 +19,6 @@ The building was gutted by fire in the bombing of Bath in 1942 and later restore
 
 The National Trust took the building back in 2023 and closed it in early 2025 to create a new Georgian experience, which is due to open in 2027. [Read the latest news](/news/assembly-rooms-closed-until-2027/).
 
-### Sources
+## Sources
 - [National Trust: history of Bath Assembly Rooms](https://www.nationaltrust.org.uk/visit/bath-bristol/bath-assembly-rooms/history-of-bath-assembly-rooms)
 - [National Trust: Bath Assembly Rooms](https://www.nationaltrust.org.uk/visit/bath-bristol/bath-assembly-rooms/index)

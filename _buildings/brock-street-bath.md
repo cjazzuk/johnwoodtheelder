@@ -21,7 +21,7 @@ The south side is a terrace of seventeen houses that back onto Royal Victoria Pa
 
 No. 1, on the corner of The Circus, is really part of The Circus. It was designed by John Wood the Elder and completed by his son between 1754 and 1759.
 
-### Sources
+## Sources
 - [Historic England list entry 1395030 (2–18 Brock Street)](https://historicengland.org.uk/listing/the-list/list-entry/1395030)
 - [Historic England list entry 1395031 (19–23 Brock Street)](https://historicengland.org.uk/listing/the-list/list-entry/1395031)
 - [Historic England list entry 1395029 (1 Brock Street)](https://historicengland.org.uk/listing/the-list/list-entry/1395029)

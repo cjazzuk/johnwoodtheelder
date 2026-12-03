@@ -7,7 +7,7 @@ sitemap: false
 
 > {{ site.description }}
 
-johnwoodtheelder.co.uk is a not-for-profit site about the Georgian architects John Wood the Elder (1704–1754) and his son John Wood the Younger (1728–1781), who between them planned Queen Square, The Circus, the Royal Crescent and much of 18th-century Bath. It has a page for each of their buildings, biographies of both men, a timeline, a map, books and news.
+johnwoodtheelder.co.uk is a not-for-profit site about the Georgian architects John Wood the Elder (1704–1754) and his son John Wood the Younger (1728–1781), who between them planned Queen Square, The Circus, the Royal Crescent and much of 18th-century Bath. It has a page for each of their buildings, biographies of both men, a timeline, a map, a self-guided walk, a bibliography, articles and news.
 
 Notes for using this site:
 - Historical accuracy comes first. Each page lists its sources at the bottom; where an attribution is doubtful, the page says so.

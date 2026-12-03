@@ -23,6 +23,6 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us th
 
 The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775, and No. 14 with the novelist Fanny Burney in 1780. All the houses are Grade I listed.
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)

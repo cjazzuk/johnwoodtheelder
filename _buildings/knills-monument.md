@@ -19,7 +19,7 @@ Knill’s Monument located on Worvas Hill, St.Ives, Cornwall. Knill’s Monument
 
 It is often called the last work of John Wood the Younger. John Wood the Younger died in June 1781, so if he did design it, he must have done so before his death, and it was built the following year. The Historic England list entry does not name an architect.
 
-[For more information.](https://www.wmf.org/project/knill%E2%80%99s-monument)
+For more information, see the [World Monuments Fund's page on Knill's Monument](https://www.wmf.org/project/knill%E2%80%99s-monument).
 
 [Restoration of Knill’s Monument.](https://www.chadburnconservationarchitect.com/the-john-knill-monument)
 
@@ -29,7 +29,7 @@ Does anyone have more information about John Wood the Younger's design for Knill
 
 Not everyone agrees about John Wood the Younger's work in Cornwall. The latest edition of Pevsner's ‘Cornwall’ moved several buildings in west Cornwall that had been attributed to him to a local architect, William Wood of Truro. At the Cornish Buildings Group's 2019 conference Nick Cahill argued the opposite, that John Wood the Younger did work in Cornwall. Does anyone know what Pevsner's ‘Cornwall’ now says about Knill's Monument? [Please let us know](/contact/).
 
-### Sources
+## Sources
 - [Historic England list entry 1143386: Knill's Monument](https://historicengland.org.uk/listing/the-list/list-entry/1143386)
 - [Cornish Buildings Group: Conference 2019](https://sites.google.com/site/cornishbuildingsgroup/events-2011/conference-2019)
 - [World Monuments Fund: Knill's Monument](https://www.wmf.org/project/knill%E2%80%99s-monument)

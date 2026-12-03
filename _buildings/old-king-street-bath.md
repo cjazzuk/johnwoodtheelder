@@ -21,5 +21,5 @@ Nos. 4, 5 and 6 are a listed terrace of three Bath stone houses, each two window
 
 Does anyone have more information about Old King Street? [Please let us know](/contact/).
 
-### Sources
+## Sources
 - [Historic England list entry 1396222 (4, 5 and 6 Old King Street)](https://historicengland.org.uk/listing/the-list/list-entry/1396222)

@@ -27,7 +27,7 @@ The famous Palladian Bridge in the gardens is by Richard Jones, not John Wood. T
 
 Also on this site: [Ralph Allen's Town House](/buildings/ralph-allen-town-house-bath/), [Ralph Allen Cottages](/buildings/ralph-allen-cottages/) and [De Montalt Place](/buildings/de-montalt-place-combe-down/), the cottages Ralph Allen built for his quarry workers.
 
-### Sources
+## Sources
 - [Historic England: Prior Park (register of parks and gardens, 1000144)](https://historicengland.org.uk/listing/the-list/list-entry/1000144)
 - [Wikipedia: Prior Park](https://en.wikipedia.org/wiki/Prior_Park)
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)

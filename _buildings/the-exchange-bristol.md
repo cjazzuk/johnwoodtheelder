@@ -27,5 +27,5 @@ The courtyard was roofed over in 1872 to a design by E. M. Barry. In front of th
 
 [John Wood the Elder wrote an account of its history and his design.](/books/a-description-of-the-exchange-of-bristol/)
 
-### Sources
+## Sources
 - [Wikipedia: The Exchange, Bristol](https://en.wikipedia.org/wiki/The_Exchange,_Bristol)

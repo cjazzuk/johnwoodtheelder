@@ -23,5 +23,5 @@ The street was built on fields that belonged to Barton Farm, and at the time it 
 
 The fine shop fronts were added in 1871 by J. Elkington Gill. The terrace on the other side of the street, Northumberland Buildings, is not by John Wood. It was built about fifty years later.
 
-### Sources
+## Sources
 - [Historic England list entry 1395789 (1A and 1–6 Wood Street)](https://historicengland.org.uk/listing/the-list/list-entry/1395789)

@@ -37,7 +37,7 @@ St John's Hospital is still an almshouse charity today and is one of the oldest 
 
 Next door is [the Hot Bath](/buildings/the-hot-bath/), which his son John Wood the Younger rebuilt in 1775 to 1778.
 
-### Sources
+## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part II pp. 120, 219; Part III pp. 241–242, 303–304, 339–340
 - David Crellin and Penny Gay, [John Wood and Mrs Chivers' Garden](https://historyofbath.org/images/documents/John%20Wood%202%20Was%20his%20wife%20Jane%20Chivers.pdf), History of Bath Research Group
 - [Historic England list entry 1395488](https://historicengland.org.uk/listing/the-list/list-entry/1395488)

@@ -14,4 +14,4 @@ Published in 1781, the year of his death. John Wood the Younger’s book: A Seri
 
 It is available to read online below and direct on Google Books.
 
-<iframe data-embed="true" frameborder="0" height="900" scrolling="no" src="https://books.google.dk/books?id=ahpPAAAAYAAJ&amp;dq=A%20series%20of%20plans%20for%20cottages&amp;pg=PA1&amp;output=embed&amp;wmode=opaque" style="border:0px" width="800"></iframe>
+<iframe data-embed="true" frameborder="0" height="900" scrolling="no" src="https://books.google.dk/books?id=ahpPAAAAYAAJ&amp;dq=A%20series%20of%20plans%20for%20cottages&amp;pg=PA1&amp;output=embed&amp;wmode=opaque" class="book-embed" width="800"></iframe>

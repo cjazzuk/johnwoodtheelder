@@ -21,6 +21,6 @@ Historic England notes that the windows of No. 1, on the corner with Bennett Str
 
 The corner houses later became the Regina Hotel. They were damaged by bombing in the Second World War and have since been restored and turned into flats.
 
-### Sources
+## Sources
 - [Historic England list entry 1394796 (1 Russell Street)](https://historicengland.org.uk/listing/the-list/list-entry/1394796)
 - [Historic England list entry 1406034 (The Regina)](https://historicengland.org.uk/listing/the-list/list-entry/1406034)

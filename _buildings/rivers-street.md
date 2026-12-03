@@ -23,5 +23,5 @@ John Wood the Younger developed Rivers Street from 1766, on three separate plots
 
 John Wood the Younger did not build the houses himself. A number of Bath builders followed his design over the next ten years, and much of the street dates from about 1770 to 1775.
 
-### Sources
+## Sources
 - [Historic England list entry 1394701 (28 Rivers Street)](https://historicengland.org.uk/listing/the-list/list-entry/1394701)
