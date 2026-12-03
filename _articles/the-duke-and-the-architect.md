@@ -1,13 +1,11 @@
 ---
 title: "The Duke and the Architect: John Wood the Elder and the Duke of Chandos, 1726–1737"
-date: 2026-12-02
+date: 2026-12-03
 author: ""
 summary: "The Duke of Chandos gave John Wood the Elder his first big job in Bath. More than a hundred of the Duke's letters to him survive, and they tell a story of ambition, quarrels, an arrest and, in the end, a reconciliation."
 image: /assets/img/st-johns-hospital-courtyard.jpg
 image_alt: "The courtyard of St John's Hospital, Bath"
 image_credit: "The courtyard of St John's Hospital, where John Wood the Elder built for the Duke of Chandos. Photo: [Maigheach-gheal](https://www.geograph.org.uk/photo/988164), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
-# DRAFT: written by Claude from the letter transcriptions for David to edit. Remove this line to publish.
-published: false
 ---
 
 James Brydges, first Duke of Chandos, was one of the richest men in England. He was also a great letter writer. Every letter he sent was copied by a clerk into his letterbooks, and those letterbooks now belong to the Huntington Library in California. Between October 1726 and November 1737 the Duke, or his secretary, wrote more than a hundred letters to John Wood the Elder.
