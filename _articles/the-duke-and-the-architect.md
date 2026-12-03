@@ -86,7 +86,7 @@ Then, on 19 December 1734, his secretary wrote:
 
 The child was a daughter. The Duke sent three guineas for the midwife and nurses, and after the christening asked what the other godparents had given, so that he would not give less.
 
-The last letter, in November 1737, is a polite refusal. John Wood the Elder had asked the Duke to subscribe to a book, almost certainly one of his own, ‘The Origin of Building’ or ‘An Essay towards a Description of Bath’. The Duke had "long since taken a resolution to subscribe no more for Books".
+The last letter, in November 1737, is a polite refusal. John Wood the Elder had asked the Duke to subscribe to a book. Mowl and Earnshaw say it can only have been his ‘The Origin of Building’, which was finally published in 1741. The Duke had "long since taken a resolution to subscribe no more for Books".
 
 ## What the letters tell us
 
@@ -99,6 +99,7 @@ St John's Hospital and Chandos Buildings still stand. [Read more about them](/bu
 Does anyone know which of John Wood the Elder's daughters was born in December 1734? [Please let us know](/contact/).
 
 ### Sources
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 151
 - The Duke of Chandos's out-letter books, Stowe Papers, Huntington Library, San Marino, California, mssST 57, vols. 29–49 (1726–1737). [Huntington Digital Library](https://hdl.huntington.org/digital/collection/p16003coll20). A microfilm of the letters to John Wood the Elder is held by Bath Archives (B 826.5 CHA).
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 241–242, 303–304
 - David Crellin and Penny Gay, [John Wood and Mrs Chivers' Garden](https://historyofbath.org/images/documents/John%20Wood%202%20Was%20his%20wife%20Jane%20Chivers.pdf), History of Bath Research Group

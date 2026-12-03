@@ -2,7 +2,7 @@
 title: "Lime Kiln Spaw"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: "Between c. 1729 and 1742"
+date_text: "Between c. 1729 and 1737"
 year: 1729
 kind: building
 lat: 51.385585
@@ -21,9 +21,9 @@ In his ‘A Description of Bath’ John Wood the Elder describes the finding of 
 
 Mowbray Green describes John Wood the Elder's portico as about 18 feet square, with a Doric portico of two columns and a pyramid-shaped roof. He also points out that John Wood the Elder, as Sir Philip Parker Long's architect, ‘says nothing of the questionable tactics’ of his client in drawing off his neighbour's water.
 
-Mowbray Green says this was the earliest of John Wood the Elder's three designs for buildings at Bath's mineral springs. The others were at [Lyncombe](/buildings/lyncombe-spaw-bath/) and [Bathford](/buildings/bathford-spaw/), and none of them survive. We don't know exactly when the portico was built, only that it was after the spring was found in about 1729 and before Thorpe's map of 1742.
+Mowbray Green says this was the earliest of John Wood the Elder's three designs for buildings at Bath's mineral springs. The others were at [Lyncombe](/buildings/lyncombe-spaw-bath/) and [Bathford](/buildings/bathford-spaw/), and none of them survive. John Wood the Elder never gives a date for the portico. Mowl and Earnshaw work out from the order of events in his ‘Essay’ that he designed it after the spring was found in about 1729 and before Lyncomb Spaw was discovered in 1737. They say the portico was actually built, for Sir Philip Parker Long, to compete with the rival spa house owned by John Hobbs.
 
-John Wood the Elder's engraving of the design, by P. Fourdrinier, is titled "The Plan and Elevation of the Lime Kiln Spaw Porticoe, with the House of the lower Well, near Bath, as it was first Designed". The words "as it was first Designed" suggest the building may not have been built exactly like this. The plate was bound into his ‘Essay’ after page 80.
+John Wood the Elder's engraving of the design, by P. Fourdrinier, is titled "The Plan and Elevation of the Lime Kiln Spaw Porticoe, with the House of the lower Well, near Bath, as it was first Designed". The words "as it was first Designed" suggest the building may not have been built exactly like this. The plate was bound into his ‘Essay’ after page 80. Mowl and Earnshaw also doubt that the finished building was as handsome as the engraving. They say that, like the Lyncomb Spaw, it spoiled the spring it was meant to protect and did not last long. They suggest John Wood the Elder based its proportions on Moses's Tabernacle in the Wilderness, an idea that runs through many of his designs.
 
 ## Where it was
 
@@ -45,4 +45,5 @@ Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House. The por
 ## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 34, 77, 107–110. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - The Duke of Chandos to John Wood the Elder, 26 June 1728, Huntington Library, mssST 57 vol. 32, p. 17
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 152 and note 30
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 69, 79–80
