@@ -27,6 +27,8 @@ layout: default
         <dt>Architect</dt><dd>{{ page.architect_text | default: arch.name }}</dd>
         {% if page.date_text and page.date_text != "" %}<dt>Date</dt><dd>{{ page.date_text }}</dd>
         {% elsif page.year %}<dt>Date</dt><dd>c. {{ page.year }}</dd>{% endif %}
+        {% assign who_links = "" | split: "" %}{% for slug in page.people %}{% assign who = site.people | where: "slug", slug | first %}{% if who %}{% capture l %}<a href="{{ who.url | relative_url }}">{{ who.title }}</a>{% endcapture %}{% assign who_links = who_links | push: l %}{% endif %}{% endfor %}
+        {% if who_links.size > 0 %}<dt>People</dt><dd>{{ who_links | join: ", " }}</dd>{% endif %}
         {% if page.grid_ref %}<dt>Grid reference</dt><dd>{{ page.grid_ref }}</dd>{% endif %}
         {% if page.lat %}<dt>Lat, long</dt><dd>{{ page.lat | round: 5 }}, {{ page.lng | round: 5 }}</dd>{% endif %}
         {% if page.w3w %}<dt>what3words</dt><dd><a href="https://w3w.co/{{ page.w3w }}">///{{ page.w3w }}</a></dd>{% endif %}

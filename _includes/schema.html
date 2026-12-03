@@ -29,6 +29,14 @@ Structured data (schema.org JSON-LD), added alongside jekyll-seo-tag's own.
  "sameAs":["https://en.wikipedia.org/wiki/John_Wood,_the_Younger","https://www.wikidata.org/wiki/Q1534547"]}
 </script>
 {%- endif %}
+{%- if page.collection == "people" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","@id":{{ page.url | absolute_url | append: '#person' | jsonify }},
+ "name":{{ page.name | default: page.title | jsonify }}{% if page.birth_date %},"birthDate":{{ page.birth_date | jsonify }}{% endif %}{% if page.death_date %},"deathDate":{{ page.death_date | jsonify }}{% endif %},
+ "description":{{ page.description | strip_html | jsonify }},"url":{{ page.url | absolute_url | jsonify }}{% if page.same_as %},
+ "sameAs":{{ page.same_as | jsonify }}{% endif %}}
+</script>
+{%- endif %}
 {%- if page.collection == "buildings" and page.kind != "publication" %}
 {%- capture architects -%}{% if page.architect == "younger" %}{"@id":{{ younger_id | jsonify }}}{% elsif page.architect == "both" %}{"@id":{{ elder_id | jsonify }}},{"@id":{{ younger_id | jsonify }}}{% else %}{"@id":{{ elder_id | jsonify }}}{% endif %}{%- endcapture %}
 <script type="application/ld+json">
@@ -56,6 +64,7 @@ Structured data (schema.org JSON-LD), added alongside jekyll-seo-tag's own.
 {%- when "books" -%}{%- assign crumb_name = "Bibliography" -%}{%- assign crumb_url = "/bibliography/" -%}
 {%- when "articles" -%}{%- assign crumb_name = "Articles" -%}{%- assign crumb_url = "/articles/" -%}
 {%- when "posts" -%}{%- assign crumb_name = "News" -%}{%- assign crumb_url = "/news/" -%}
+{%- when "people" -%}{%- assign crumb_name = "People" -%}{%- assign crumb_url = "/people/" -%}
 {%- endcase -%}
 {%- if crumb_name %}
 <script type="application/ld+json">

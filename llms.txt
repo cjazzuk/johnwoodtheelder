@@ -33,6 +33,9 @@ Notes for using this site:
 {% if site.articles.size > 0 %}## Articles
 {% assign arts = site.articles | sort: "date" | reverse %}{% for a in arts %}- [{{ a.title }}]({{ a.url | absolute_url }}){% if a.summary %}: {{ a.summary | strip_newlines }}{% endif %}
 {% endfor %}
+{% endif %}{% if site.people.size > 0 %}## People
+{% assign ppl = site.people | sort: "sort_name" %}{% for p in ppl %}- [{{ p.title }}]({{ p.url | absolute_url }}){% if p.dates_text %} ({{ p.dates_text }}){% endif %}{% if p.summary %}: {{ p.summary | strip_newlines }}{% endif %}
+{% endfor %}
 {% endif %}## Books
 {% for b in site.books %}- [{{ b.title }}]({{ b.url | absolute_url }}){% if b.by_wood %} (written by the Woods themselves){% endif %}
 {% endfor %}
@@ -42,6 +45,7 @@ Notes for using this site:
 - [Timeline]({{ '/timeline/' | absolute_url }}): the lives and buildings of both men in date order
 - [Map]({{ '/map/' | absolute_url }}): where the buildings are
 - [A walk through John Wood's Bath]({{ '/walk/' | absolute_url }}): a self-guided walk of about 2¼ miles past 14 stops, from St John's Hospital to the Royal Crescent and the Assembly Rooms
+- [People]({{ '/people/' | absolute_url }}): the patrons, landlords and family in the Woods' story
 - [Bibliography]({{ '/bibliography/' | absolute_url }}): every book, article, archive and website used on the site
 - [Links]({{ '/links/' | absolute_url }}): further reading, including the History of Bath Research Group's articles
 - [About]({{ '/about/' | absolute_url }})

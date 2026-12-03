@@ -11,6 +11,7 @@ image: /assets/img/queen-square-lewis-clarke.jpg
 image_alt: "Queen Square, Bath, looking towards the obelisk"
 image_credit: "Queen Square, Bath. Photo: [Lewis Clarke](https://www.geograph.org.uk/photo/7993592), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Queen Square, Bath was designed by John Wood the Elder and built between 1728 and 1736. He lived at No. 9 until his death in 1754."
+people: [robert-gay]
 ---
 
 Queen Square, Bath was designed by John Wood the Elder and built between 1728 and 1736. It was his first big development in Bath, on land he leased from 1728. It was named in honour of Queen Caroline, the wife of George II.

@@ -250,3 +250,9 @@ a:focus-visible, button:focus-visible, .card:focus-visible, input:focus-visible,
 
 /* Embedded book previews */
 .book-embed { border: 0; width: 100%; }
+
+/* People */
+.people-list { list-style: none; padding: 0; margin: 2rem 0; }
+.people-list li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.people-list a { font-size: 1.15rem; }
+.muted { color: var(--muted); }

@@ -11,6 +11,7 @@ image: /assets/img/st-mary-s-chapel-queen-square-bath-aefec497.jpg
 image_alt: "St. Mary's Chapel, Queen Square, Bath"
 image_credit: "St. Mary's Chapel, Queen Square, Bath (now demolished). Photo from The Eighteenth Century Architecture of Bath. by Mowbray A. Green"
 summary: "St Mary’s Chapel, Queen Square, Bath was built by John Wood the Elder between 1732 and 1734 and demolished in 1875."
+people: [robert-gay]
 ---
 
 St Mary’s Chapel, Queen Square, Bath was built by John Wood the Elder between 1732 and 1734 for the people living in his new houses, and was demolished in 1875. It stood at the south-west of Queen Square in Chapel Row. The foundation stone of the chapel was laid on 25 March 1732 by John Wood the Elder. It was opened on 25 December 1734.

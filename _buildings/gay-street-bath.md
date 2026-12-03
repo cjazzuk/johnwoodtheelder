@@ -13,6 +13,7 @@ image: /assets/img/gay-street-9a5c2fb4.jpeg
 image_alt: "Gay Street, Bath"
 image_credit: "Number 8, Gay Street, Bath. Photo: [Richard Croft](https://www.geograph.org.uk/photo/2214021), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Gay Street links Queen Square to the Circus. It was designed by John Wood the Elder in 1735 and completed by his son."
+people: [robert-gay]
 ---
 
 Gay Street, Bath links [Queen Square](/buildings/queen-square-bath/) to [The Circus](/buildings/the-circus-bath/). It was designed by John Wood the Elder in 1735 and completed by his son John Wood the Younger. The land was leased to John Wood the Elder by Robert Gay, MP for Bath, and the street is named after him. The east side was built before the west side.

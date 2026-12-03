@@ -10,7 +10,7 @@ description: The life of John Wood the Elder (1704–1754), architect of Queen S
 
 John Wood the Elder planned Queen Square, the North and South Parades and The Circus, and between 1727 and his death in 1754 he began to turn Bath into a planned classical city. He also designed buildings as far away as Liverpool, Bristol, Herefordshire and Llandaff, and wrote books on architecture, ancient history and Bath itself.
 
-Read about [John Wood the Younger](/john-wood-the-younger/), his son, who completed his work. See [all of John Wood the Elder's buildings](/buildings/#elder).
+Read about [John Wood the Younger](/john-wood-the-younger/), his son, who completed his work. See [all of John Wood the Elder's buildings](/buildings/#elder), and the [people in his story](/people/).
 
 ## Quick facts
 

@@ -1,0 +1,19 @@
+---
+title: People
+layout: default
+permalink: /people/
+description: The people who worked with, paid for and argued with John Wood the Elder and John Wood the Younger.
+---
+<article class="wrap wrap--text page">
+  <header class="page__head">
+    <h1>People</h1>
+    <p class="lede">The people who appear again and again in the story of John Wood the Elder and John Wood the Younger: their patrons, landlords and family.</p>
+  </header>
+  <ul class="people-list">
+    {% assign ppl = site.people | sort: "sort_name" %}
+    {% for p in ppl %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.dates_text %} <span class="muted">({{ p.dates_text }})</span>{% endif %}<br>{{ p.summary }}</li>
+    {% endfor %}
+  </ul>
+  <p>Read about <a href="{{ '/john-wood-the-elder/' | relative_url }}">John Wood the Elder</a> and <a href="{{ '/john-wood-the-younger/' | relative_url }}">John Wood the Younger</a>.</p>
+</article>

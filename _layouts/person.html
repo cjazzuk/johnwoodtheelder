@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% assign slug = page.slug %}
+{% assign bldgs = site.buildings | where_exp: "b", "b.people contains slug" | sort: "year" %}
+{% assign arts = site.articles | where_exp: "a", "a.people contains slug" %}
+<article class="wrap wrap--text page">
+  <header class="page__head">
+    <p class="kicker"><a href="{{ '/people/' | relative_url }}">People</a>{% if page.dates_text %} · {{ page.dates_text }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  </header>
+
+  {% if page.image %}
+  <figure class="hero-figure">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+    {% if page.image_credit and page.image_credit != "" %}<figcaption>{{ page.image_credit | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if bldgs.size > 0 or arts.size > 0 %}
+  <aside class="more-articles">
+    <h2>{{ page.title }} on this site</h2>
+    <ul>
+      {% for b in bldgs %}<li><a href="{{ b.url | relative_url }}">{{ b.title }}</a>{% if b.date_text and b.date_text != "" %} ({{ b.date_text }}){% endif %}</li>{% endfor %}
+      {% for a in arts %}<li>Article: <a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>{% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+
+  <p class="ask">Know more about {{ page.title }}? <a href="{{ '/contact/' | relative_url }}?about={{ page.title | url_encode }}">Please tell us</a>.</p>
+</article>

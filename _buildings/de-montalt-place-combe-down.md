@@ -13,6 +13,7 @@ image: /assets/img/de-montalt-place-church-road-combe-down-thorpes-map-1e7cd74f.
 image_alt: "De Montalt Place on Thorpe's map of 1742"
 image_credit: "De Montalt Place (now Church Road), Combe Down, on Thomas Thorpe's map of Bath, 1742"
 summary: "De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729…"
+people: [ralph-allen]
 ---
 
 De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729. It is a terrace of 11 cottages that Ralph Allen built to house the men who worked in his stone quarries. They were the first houses on Combe Down. The centre cottage, with a pediment and a sun dial, was the home of Richard Jones, Ralph Allen's clerk of works. It is now known as Dial House.

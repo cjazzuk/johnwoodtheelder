@@ -10,7 +10,7 @@ description: The life of John Wood the Younger (1728–1781), architect of the R
 
 John Wood the Younger completed his father's Circus and went on to build the Royal Crescent, the Assembly Rooms and many of the streets of upper Bath. He also designed country houses, churches and a hospital from Oxfordshire to Cornwall.
 
-Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of John Wood the Younger's buildings](/buildings/#younger).
+Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of John Wood the Younger's buildings](/buildings/#younger), and the [people in the Woods' story](/people/).
 
 ## Quick facts
 

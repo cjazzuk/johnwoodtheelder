@@ -20,6 +20,9 @@ collections:
   articles:
     output: true
     permalink: /articles/:name/
+  people:
+    output: true
+    permalink: /people/:name/
 
 defaults:
   - scope: { path: "", type: buildings }
@@ -28,6 +31,8 @@ defaults:
     values: { layout: article, section: Books, seo: { type: Book } }
   - scope: { path: "", type: articles }
     values: { layout: article, section: Articles, seo: { type: Article } }
+  - scope: { path: "", type: people }
+    values: { layout: person, seo: { type: WebPage } }
   - scope: { path: "", type: posts }
     values: { layout: article, section: News }
   - scope: { path: "" }

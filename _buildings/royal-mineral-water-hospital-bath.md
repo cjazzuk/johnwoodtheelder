@@ -11,6 +11,7 @@ image: /assets/img/royal-mineral-water-hospital-steve-daniels.jpg
 image_alt: "Royal Mineral Water Hospital Bath"
 image_credit: "The Royal Mineral Water Hospital on Upper Borough Walls. Photo: [Steve Daniels](https://www.geograph.org.uk/photo/7588371), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "The Royal Mineral Water Hospital, Bath was designed by John Wood the Elder and built between 1738 and 1742, with stone given by Ralph Allen."
+people: [ralph-allen]
 ---
 
 The Royal Mineral Water Hospital, Bath was designed by John Wood the Elder and built between 1738 and 1742. It provided care for the impoverished sick who were attracted to Bath because of the supposed healing properties of the mineral water. It was built with Bath stone given by Ralph Allen.

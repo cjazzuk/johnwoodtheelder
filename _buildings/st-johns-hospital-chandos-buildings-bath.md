@@ -11,6 +11,7 @@ image: /assets/img/st-johns-hospital-courtyard.jpg
 image_alt: "The courtyard of St John's Hospital, Bath"
 image_credit: "The courtyard of St John's Hospital. Photo: [Maigheach-gheal](https://www.geograph.org.uk/photo/988164), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "St John's Hospital and Chandos Buildings, for the Duke of Chandos, was John Wood the Elder's first job in Bath."
+people: [duke-of-chandos]
 ---
 
 St John's Hospital and Chandos Buildings was John Wood the Elder's first job in Bath. In 1727 the Duke of Chandos employed him to rebuild part of St John's Hospital, the old almshouse next to the Cross Bath, as lodgings. John Wood the Elder reworked an earlier scheme, and the building, known as Chandos Buildings, was finished around 1730.
