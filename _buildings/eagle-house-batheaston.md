@@ -9,7 +9,7 @@ lat: 51.413611
 lng: -2.318333
 grid_ref: "ST 77956 68344"
 w3w: "aware.habit.pops"
-summary: "Eagle House, Batheaston was the home of John Wood the Younger from the early 1770s until his death in 1781. The story that his father lived here is probably a myth."
+summary: "Eagle House, Batheaston was the home of John Wood the Younger from the early 1770s until he died in 1781. His father probably never lived here."
 ---
 
 Eagle House, Batheaston was the home of John Wood the Younger from at least 1773 until he died there in June 1781. The story that his father, John Wood the Elder, lived here is probably a myth.
