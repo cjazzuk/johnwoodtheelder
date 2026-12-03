@@ -2,15 +2,15 @@
 title: "Lime Kiln Spaw"
 architect: elder
 architect_text: "John Wood the Elder"
-date_text: ""
-year: 1742
+date_text: "Between c. 1729 and 1742"
+year: 1729
 kind: building
 lat: 51.385585
 lng: -2.3787696
 image: /assets/img/lime-kiln-spaw-d53a46d0.png
 image_alt: "Lime Kiln Spaw"
-image_credit: "Design from John Wood’s ‘A Description of Bath’ - no longer standing"
-summary: "Lime Kiln Spaw portico no longer remains. Thorpe’s 1742 map of Bath shows the location of Lime Kiln House just outside the then city on the road to Bristol."
+image_credit: "John Wood the Elder's design for the Lime Kiln Spaw portico, engraved by P. Fourdrinier for his ‘Essay towards a Description of Bath’. The building no longer stands."
+summary: "John Wood the Elder designed a small Doric portico for the Lime Kiln Spaw, a mineral spring found about 1729 west of Bath. It no longer stands."
 ---
 
 In his ‘A Description of Bath’ John Wood the Elder describes the finding of the spring and the erecting of the Portico:
@@ -21,7 +21,21 @@ In his ‘A Description of Bath’ John Wood the Elder describes the finding of 
 
 Mowbray Green describes John Wood the Elder's portico as about 18 feet square, with a Doric portico of two columns and a pyramid-shaped roof. He also points out that John Wood the Elder, as Sir Philip Parker Long's architect, ‘says nothing of the questionable tactics’ of his client in drawing off his neighbour's water.
 
-Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House just outside the then city on the road to Bristol. The portico is no longer there.
+Mowbray Green says this was the earliest of John Wood the Elder's three designs for buildings at Bath's mineral springs. The others were at [Lyncombe](/buildings/lyncombe-spaw-bath/) and [Bathford](/buildings/bathford-spaw/), and none of them survive. We don't know exactly when the portico was built, only that it was after the spring was found in about 1729 and before Thorpe's map of 1742.
+
+John Wood the Elder's engraving of the design, by P. Fourdrinier, is titled "The Plan and Elevation of the Lime Kiln Spaw Porticoe, with the House of the lower Well, near Bath, as it was first Designed". The words "as it was first Designed" suggest the building may not have been built exactly like this. The plate was bound into his ‘Essay’ after page 80.
+
+## Where it was
+
+John Wood the Elder says the spring was about half a mile to the west of a spring on the bank of Muddle Brook, and that it took its name from rising "just by a Lime Kiln". Green explains that Muddle Brook ran down behind Marlborough Buildings. He places Thorpe's "Lime Kiln House" on the west side of the lower end of Park Lane, by the road to Bristol. In 1904 he thought the spring was probably the same as two fountains, one at the bottom of Park Lane west of the turnpike house and one by the entrance to Cranwells on the Weston Road, both then marked by arches in the wall. Do these arches still survive? [Please let us know](/contact/).
+
+## The people
+
+John Hobbs, the Bristol merchant who owned the upper well, was a deal (timber) merchant. Green says he started a subscription in 1724 to make the River Avon navigable to Bath, and he was the patron of John Strahan, who laid out Kingsmead Square.
+
+John George, the Bath innkeeper who was cured by the water, may be the "Mr John George" to whom John Wood the Elder drew a bill for £100 in June 1728, in a letter from the Duke of Chandos. That is likely but not proven.
+
+Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House. The portico is no longer there.
 
 <figure>
   <img src="/assets/img/lime-kiln-spaw-map-jekyll.jpeg" alt="Thorpes map of Bath 1742" loading="lazy">
@@ -29,5 +43,6 @@ Thorpe’s 1742 map of Bath below shows the location of Lime Kiln House just out
 </figure>
 
 ## Sources
-- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 69, 79
-- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 108. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 34, 77, 107–110. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- The Duke of Chandos to John Wood the Elder, 26 June 1728, Huntington Library, mssST 57 vol. 32, p. 17
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part I pp. 69, 79–80
