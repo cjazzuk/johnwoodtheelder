@@ -46,6 +46,7 @@ Notes for using this site:
 - [Map]({{ '/map/' | absolute_url }}): where the buildings are
 - [A walk through John Wood's Bath]({{ '/walk/' | absolute_url }}): a self-guided walk of about 2¼ miles past 14 stops, from St John's Hospital to the Royal Crescent and the Assembly Rooms
 - [People]({{ '/people/' | absolute_url }}): the patrons, landlords and family in the Woods' story
+- [The Chandos letters]({{ '/chandos-letters/' | absolute_url }}): a list of the 108 letters from the Duke of Chandos to John Wood the Elder, 1726–1737, with links to the letterbook pages
 - [Bibliography]({{ '/bibliography/' | absolute_url }}): every book, article, archive and website used on the site
 - [Links]({{ '/links/' | absolute_url }}): further reading, including the History of Bath Research Group's articles
 - [About]({{ '/about/' | absolute_url }})

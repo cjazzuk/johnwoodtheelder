@@ -63,7 +63,7 @@ Also:
 
 ## Archives and manuscripts
 
-- The Duke of Chandos's out-letter books, Stowe Papers, Huntington Library, San Marino, California, mssST 57, vols. 29–49 (1726–1737), including 112 letters to John Wood the Elder. [Huntington Digital Library](https://hdl.huntington.org/digital/collection/p16003coll20). A microfilm of the letters to John Wood the Elder is held by Bath Archives (B 826.5 CHA).
+- The Duke of Chandos's out-letter books, Stowe Papers, Huntington Library, San Marino, California, mssST 57, vols. 29–49 (1726–1737), including 108 letters to John Wood the Elder ([see the list](/chandos-letters/)). [Huntington Digital Library](https://hdl.huntington.org/digital/collection/p16003coll20). A microfilm of the letters to John Wood the Elder is held by Bath Archives (B 826.5 CHA).
 - Will of John Wood of Queen Square, Bath, Esquire, signed 10 December 1753, proved 20 June 1754 (Prerogative Court of Canterbury, PROB 11, The National Archives)
 - [Bath Record Office: Swainswick burials](https://www.batharchives.co.uk/cemeteries/swainswick/john-wood)
 - Historic England, National Heritage List for England: list entries for the individual buildings, cited on each building page

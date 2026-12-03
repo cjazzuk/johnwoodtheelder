@@ -21,7 +21,7 @@ Between October 1726 and November 1737 the Duke, or his secretary, wrote more th
 
 Yet he kept employing him. In October 1727 he asked the new Mayor of Bath to protect "Mr Wood who is employed by me as Architect of my Buildings at Bath". In 1728 he recommended him to his cousin William Brydges at [Tyberton](/buildings/church-of-st-mary-tyberton/) as "an able and honest man". In December 1734 he agreed to stand godfather to John Wood the Elder's new baby daughter.
 
-Read the whole story in our article [The Duke and the Architect](/articles/the-duke-and-the-architect/).
+Read the whole story in our article [The Duke and the Architect](/articles/the-duke-and-the-architect/). There is a list of every letter, with links to the letterbook pages, on [The Chandos letters](/chandos-letters/).
 
 ## Sources
 - [History of Parliament: BRYDGES, Hon. James (1674–1744)](https://www.historyofparliamentonline.org/volume/1690-1715/member/brydges-hon-james-1674-1744)

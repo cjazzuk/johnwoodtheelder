@@ -1,0 +1,759 @@
+# Letters from the Duke of Chandos to John Wood the Elder (Huntington Library, mssST 57).
+# Built from the transcriptions on 3 December 2026. Letters 60, 92, 102 and 107 are left out: they are to other people.
+
+- n: 1
+  date: "17 October 1726"
+  year: 1726
+  title: "The Duke turns down a plan for Mr Gay's ground"
+  vol: 29
+  page: 34
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10341/"
+- n: 2
+  date: "4 February 1727"
+  year: 1727
+  title: "A letter of introduction to Lord Bingley"
+  vol: 29
+  page: 175
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10482/"
+- n: 3
+  date: "21 April 1727"
+  year: 1727
+  title: "The row with Mrs Phillips"
+  vol: 29
+  page: 311
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10618/"
+- n: 4
+  date: "26 April 1727"
+  year: 1727
+  title: "The estimate, and the brothers of St John's Hospital"
+  vol: 29
+  page: 319
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10626/"
+- n: 5
+  date: "27 April 1727"
+  year: 1727
+  title: "Ten water closets"
+  vol: 29
+  page: 321
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10628/"
+- n: 6
+  date: "24 May 1727"
+  year: 1727
+  title: "Bad mortar, thin walls, and Mrs Chivers's garden"
+  vol: 30
+  page: 25
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10716/"
+- n: 7
+  date: "1 June 1727"
+  year: 1727
+  title: "£500 to \"your friend Mr Theobald\""
+  vol: 30
+  page: 44
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10735/"
+- n: 8
+  date: "6 June 1727"
+  year: 1727
+  title: "Still no progress reports, and the old hospital comes down"
+  vol: 30
+  page: 51
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10742/"
+- n: 9
+  date: "8 June 1727"
+  year: 1727
+  title: "The old panelling"
+  vol: 30
+  page: 54
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10745/"
+- n: 10
+  date: "10 June 1727"
+  year: 1727
+  title: "Norwegian timber, and \"my undertaker at Bath\""
+  vol: 30
+  page: 57
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10748/"
+- n: 11
+  date: "14 June 1727"
+  year: 1727
+  title: "Rebuilding the back wall in ashlar"
+  vol: 30
+  page: 63
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10754/"
+- n: 12
+  date: "22 June 1727"
+  year: 1727
+  title: "A threat of fire, and a promise of more work"
+  vol: 30
+  page: 79
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10770/"
+- n: 13
+  date: "13 July 1727"
+  year: 1727
+  title: "A tavern where Escot's house stands?"
+  vol: 30
+  page: 126
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10817/"
+- n: 14
+  date: "25 July 1727"
+  year: 1727
+  title: "No tavern, but carry the plan on to the summerhouse"
+  vol: 30
+  page: 155
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10846/"
+- n: 15
+  date: "10 August 1727"
+  year: 1727
+  title: "Behind schedule"
+  vol: 30
+  page: 196
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10887/"
+- n: 16
+  date: "19 August 1727"
+  year: 1727
+  title: "The deadline day"
+  vol: 30
+  page: 231
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10922/"
+- n: 17
+  date: "2 September 1727"
+  year: 1727
+  title: "The Duke's answers, and Mr Marchant the Quaker"
+  vol: 30
+  page: 256
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10947/"
+- n: 18
+  date: "13 September 1727"
+  year: 1727
+  title: "Damage to the building"
+  vol: 30
+  page: 268
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10959/"
+- n: 19
+  date: "24 September 1727"
+  year: 1727
+  title: "The sewer, and the money"
+  vol: 30
+  page: 284
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10975/"
+- n: 20
+  date: "30 September 1727"
+  year: 1727
+  title: "A new sewer, the stairs, and the rest of the building"
+  vol: 30
+  page: 291
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10982/"
+- n: 21
+  date: "5 October 1727"
+  year: 1727
+  title: "£1,600 for the rest, and Mr Richard Marchant, banker"
+  vol: 30
+  page: 299
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10990/"
+- n: 22
+  date: "9 October 1727"
+  year: 1727
+  title: "Settling the accounts"
+  vol: 30
+  page: 302
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/10993/"
+- n: 23
+  date: "22 October 1727"
+  year: 1727
+  title: "The Duke asks the new Mayor to protect John Wood the Elder"
+  vol: 30
+  page: 314
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11005/"
+- n: 24
+  date: "3 November 1727"
+  year: 1727
+  title: "£100 more for two walls?"
+  vol: 30
+  page: 337
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11028/"
+- n: 25
+  date: "9 November 1727"
+  year: 1727
+  title: "The surveyor is sent"
+  vol: 31
+  page: 2
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11071/"
+- n: 26
+  date: "16 December 1727"
+  year: 1727
+  title: "The surveyors' report, and the mason"
+  vol: 31
+  page: 49
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11118/"
+- n: 27
+  date: "21 December 1727"
+  year: 1727
+  title: "John Wood the Elder is arrested"
+  vol: 31
+  page: 58
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11127/"
+- n: 28
+  date: "23 December 1727"
+  year: 1727
+  title: "The Duke doesn't like the next design"
+  vol: 31
+  page: 60
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11129/"
+- n: 29
+  date: "29 December 1727"
+  year: 1727
+  title: "A lodging house for Mrs Jones with no water closet"
+  vol: 31
+  page: 68
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11137/"
+- n: 30
+  date: "12 January 1728"
+  year: 1728
+  title: "The Corporation consents, and a new plan"
+  vol: 31
+  page: 88
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11157/"
+- n: 31
+  date: "16 January 1728"
+  year: 1728
+  title: "Rubbish in the passage to the chapel"
+  vol: 31
+  page: 93
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11162/"
+- n: 32
+  date: "20 January 1728"
+  year: 1728
+  title: "Escot's house comes down, and £400 for Mrs Chivers's garden"
+  vol: 31
+  page: 96
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11165/"
+- n: 33
+  date: "25 January 1728"
+  year: 1728
+  title: "Nearly finished, and a little garden bought"
+  vol: 31
+  page: 108
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11177/"
+- n: 34
+  date: "28 January 1728"
+  year: 1728
+  title: "Mrs Chivers's garden, Mr Shepherd, and Mr Purlewent"
+  vol: 31
+  page: 111
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11180/"
+- n: 35
+  date: "1 February 1728"
+  year: 1728
+  title: "Stone from Bristol to London?"
+  vol: 31
+  page: 116
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11185/"
+- n: 36
+  date: "6 February 1728"
+  year: 1728
+  title: "£2,512 paid"
+  vol: 31
+  page: 121
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11190/"
+- n: 37
+  date: "29 February 1728"
+  year: 1728
+  title: "The next building, in Mrs Phillips's garden"
+  vol: 31
+  page: 130
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11199/"
+- n: 38
+  date: "4 March 1728"
+  year: 1728
+  title: "The Duke is pleased, and a well is found"
+  vol: 31
+  page: 131
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11200/"
+- n: 39
+  date: "8 March 1728"
+  year: 1728
+  title: "The lease to Mrs Phillips"
+  vol: 31
+  page: 144
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11213/"
+- n: 40
+  date: "14 March 1728"
+  year: 1728
+  title: "The Duke threatens to find another builder"
+  vol: 31
+  page: 151
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11220/"
+- n: 41
+  date: "16 April 1728"
+  year: 1728
+  title: "Shutters \"by no means hung in a workman like manner\""
+  vol: 31
+  page: 203
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11272/"
+- n: 42
+  date: "26 April 1728"
+  year: 1728
+  title: "The Duke threatens legal action"
+  vol: 31
+  page: 226
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11295/"
+- n: 43
+  date: "27 April 1728"
+  year: 1728
+  title: "The next building moves, and the lodgers' back gate"
+  vol: 31
+  page: 228
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11297/"
+- n: 44
+  date: "30 April 1728"
+  year: 1728
+  title: "Too expensive; and a house for the architect himself?"
+  vol: 31
+  page: 234
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11303/"
+- n: 45
+  date: "13 June 1728"
+  year: 1728
+  title: "Cavendish Square"
+  vol: 31
+  page: 325
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11394/"
+- n: 46
+  date: "26 June 1728"
+  year: 1728
+  title: "Bills to Humphry Thayer and John George"
+  vol: 32
+  page: 17
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11466/"
+- n: 47
+  date: "4 July 1728"
+  year: 1728
+  title: "Mrs Jones's house, and \"Stone Pipes\""
+  vol: 32
+  page: 31
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11480/"
+- n: 48
+  date: "6 July 1728"
+  year: 1728
+  title: "A tenant for £350 a year, and Bath stone for London"
+  vol: 32
+  page: 34
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11483/"
+- n: 49
+  date: "11 July 1728"
+  year: 1728
+  title: "\"what the Bath Stone would do in Town\""
+  vol: 32
+  page: 49
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11498/"
+- n: 50
+  date: "16 July 1728"
+  year: 1728
+  title: "The price of Bath stone, and Mr Allen"
+  vol: 32
+  page: 63
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11512/"
+- n: 51
+  date: "24 August 1728"
+  year: 1728
+  title: "Mrs Phillips's maids"
+  vol: 32
+  page: 133
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11582/"
+- n: 52
+  date: "24 September 1728"
+  year: 1728
+  title: "Lord Carnarvon's bad report on the first house"
+  vol: 32
+  page: 172
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11621/"
+- n: 53
+  date: "16 October 1728"
+  year: 1728
+  title: "A bill not paid by Mr Marchant"
+  vol: 32
+  page: 199
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11648/"
+- n: 54
+  date: "24 October 1728"
+  year: 1728
+  title: "Mr Hayward's timbers"
+  vol: 32
+  page: 216
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11665/"
+- n: 55
+  date: "26 October 1728"
+  year: 1728
+  title: "Water closets, and John Wood the Elder at Tyberton"
+  vol: 32
+  page: 222
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11671/"
+- n: 56
+  date: "14 January 1729"
+  year: 1729
+  title: "Twelve or fourteen steps"
+  vol: 32
+  page: 328
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11777/"
+- n: 57
+  date: "26 January 1729"
+  year: 1729
+  title: "A chance to \"regain you the Reputation you lost\""
+  vol: 33
+  page: 2
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11833/"
+- n: 58
+  date: "11 February 1729"
+  year: 1729
+  title: "Mrs Jones's terms"
+  vol: 33
+  page: 22
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11853/"
+- n: 59
+  date: "18 February 1729"
+  year: 1729
+  title: "A ship stranded at Bideford"
+  vol: 33
+  page: 33
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11864/"
+- n: 61
+  date: "22 March 1729"
+  year: 1729
+  title: "Mr Carey's house, and no wine"
+  vol: 33
+  page: 54
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11885/"
+- n: 62
+  date: "30 March 1729"
+  year: 1729
+  title: "Mr Carey the wine merchant"
+  vol: 33
+  page: 60
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11891/"
+- n: 63
+  date: "7 April 1729"
+  year: 1729
+  title: "£950 for Mrs Jones's house"
+  vol: 33
+  page: 67
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11898/"
+- n: 64
+  date: "12 April 1729"
+  year: 1729
+  title: "Paving the street"
+  vol: 33
+  page: 77
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11908/"
+- n: 65
+  date: "22 April 1729"
+  year: 1729
+  title: "£970 agreed for the next house"
+  vol: 33
+  page: 84
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11915/"
+- n: 66
+  date: "29 April 1729"
+  year: 1729
+  title: "The new house covered in"
+  vol: 33
+  page: 94
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11925/"
+- n: 67
+  date: "1 May 1729"
+  year: 1729
+  title: "No windows towards Mrs Phillips"
+  vol: 33
+  page: 96
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11927/"
+- n: 68
+  date: "18 June 1729"
+  year: 1729
+  title: "Mr Carey wants his lease"
+  vol: 33
+  page: 152
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11983/"
+- n: 69
+  date: "19 June 1729"
+  year: 1729
+  title: "When will the new house be ready?"
+  vol: 33
+  page: 153
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11984/"
+- n: 70
+  date: "21 June 1729"
+  year: 1729
+  title: "Mr Carey at Midsummer"
+  vol: 33
+  page: 156
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11987/"
+- n: 71
+  date: "28 June 1729"
+  year: 1729
+  title: "The well, and \"such Complaints as have been made against the other\""
+  vol: 33
+  page: 166
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/11997/"
+- n: 72
+  date: "5 July 1729"
+  year: 1729
+  title: "Drain pipes \"nothing but Boards nailed together\", and Mrs Chivers's house"
+  vol: 33
+  page: 179
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12010/"
+- n: 73
+  date: "10 August 1729"
+  year: 1729
+  title: "Start the paving: \"I have a Confidence in you\""
+  vol: 33
+  page: 225
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12056/"
+- n: 74
+  date: "14 August 1729"
+  year: 1729
+  title: "Water for Mrs Degge"
+  vol: 33
+  page: 226
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12057/"
+- n: 75
+  date: "25 September 1729"
+  year: 1729
+  title: "Greenway the stone mason"
+  vol: 33
+  page: 258
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12089/"
+- n: 76
+  date: "17 October 1729"
+  year: 1729
+  title: "The plan of Mrs Jones's house"
+  vol: 33
+  page: 282
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12113/"
+- n: 77
+  date: "6 November 1729"
+  year: 1729
+  title: "Mrs Chivers, \"without seeming to have any Design\""
+  vol: 33
+  page: 313
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12144/"
+- n: 78
+  date: "23 November 1729"
+  year: 1729
+  title: "The Duke sees the work himself: \"behave yourself like an honest Man\""
+  vol: 33
+  page: 340
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12171/"
+- n: 79
+  date: "2 December 1729"
+  year: 1729
+  title: "Mr Carey's stairs"
+  vol: 34
+  page: 17
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12236/"
+- n: 80
+  date: "16 December 1729"
+  year: 1729
+  title: "The secretary checks up: \"you have used me very unhandsomely\""
+  vol: 34
+  page: 57
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12276/"
+- n: 81
+  date: "24 December 1729"
+  year: 1729
+  title: "Lead, and the water closets taken away"
+  vol: 34
+  page: 76
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12295/"
+- n: 82
+  date: "27 December 1729"
+  year: 1729
+  title: "Brick partitions \"to keep out noise\""
+  vol: 34
+  page: 93
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12312/"
+- n: 83
+  date: "1 January 1730"
+  year: 1730
+  title: "Mrs Froom's and Mr Billings's houses"
+  vol: 34
+  page: 102
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12321/"
+- n: 84
+  date: "4 March 1730"
+  year: 1730
+  title: "Leaking roofs and late work"
+  vol: 34
+  page: 203
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12422/"
+- n: 85
+  date: "19 March 1730"
+  year: 1730
+  title: "The kerb, and waiting for rain"
+  vol: 34
+  page: 227
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12446/"
+- n: 86
+  date: "26 March 1730"
+  year: 1730
+  title: "One of four done"
+  vol: 34
+  page: 244
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12463/"
+- n: 87
+  date: "4 April 1730"
+  year: 1730
+  title: "Smoking chimneys, \"the fault of the Architect\""
+  vol: 34
+  page: 262
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12481/"
+- n: 88
+  date: "26 April 1730"
+  year: 1730
+  title: "Workmen at four in the morning"
+  vol: 34
+  page: 302
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12521/"
+- n: 89
+  date: "9 May 1730"
+  year: 1730
+  title: "Mr Chivers offers part of his father's garden"
+  vol: 34
+  page: 333
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12552/"
+- n: 90
+  date: "15 May 1730"
+  year: 1730
+  title: "£250 for the Chivers ground"
+  vol: 35
+  page: 7
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12608/"
+- n: 91
+  date: "21 May 1730"
+  year: 1730
+  title: "\"Not One Penny more\" for the Chivers ground"
+  vol: 35
+  page: 23
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12624/"
+- n: 93
+  date: "24 June 1730"
+  year: 1730
+  title: "The Chivers deal falls through"
+  vol: 35
+  page: 98
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12699/"
+- n: 94
+  date: "28 June 1730"
+  year: 1730
+  title: "Mrs Robertson complains her house is behind"
+  vol: 35
+  page: 113
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12714/"
+- n: 95
+  date: "10 July 1730"
+  year: 1730
+  title: "The last survey, and an anonymous letter"
+  vol: 35
+  page: 153
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12754/"
+- n: 96
+  date: "29 August 1730"
+  year: 1730
+  title: "The final account"
+  vol: 35
+  page: 228
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/12829/"
+- n: 97
+  date: "24 October 1730"
+  year: 1730
+  title: "The release signed"
+  vol: 36
+  page: 136
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/13117/"
+- n: 98
+  date: "28 October 1730"
+  year: 1730
+  title: "The account signed, and £52 put right"
+  vol: 36
+  page: 151
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/13132/"
+- n: 99
+  date: "5 November 1730"
+  year: 1730
+  title: "Kept on for small jobs"
+  vol: 36
+  page: 201
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/13182/"
+- n: 100
+  date: "6 November 1730"
+  year: 1730
+  title: "Tiles blown off Mrs Robertson's roof"
+  vol: 36
+  page: 211
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/13192/"
+- n: 101
+  date: "8 December 1730"
+  year: 1730
+  title: "Lord Leicester's lodgings"
+  vol: 36
+  page: 292
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/13273/"
+- n: 103
+  date: "10 October 1732"
+  year: 1732
+  title: "Mrs Broom's house"
+  vol: 40
+  page: 136
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/14675/"
+- n: 104
+  date: "18 October 1732"
+  year: 1732
+  title: "Mrs Broom's house: too dear"
+  vol: 40
+  page: 156
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/14695/"
+- n: 105
+  date: "25 October 1732"
+  year: 1732
+  title: "Mrs Broom's house: \"a great deal too much\""
+  vol: 40
+  page: 188
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/14727/"
+- n: 106
+  date: "31 October 1732"
+  year: 1732
+  title: "Mrs Broom's house: the Duke gives up"
+  vol: 40
+  page: 219
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/14758/"
+- n: 108
+  date: "26 March 1734"
+  year: 1734
+  title: "A plan of all the Duke's ground at Bath"
+  vol: 44
+  page: 48
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/16121/"
+- n: 109
+  date: "27 April 1734"
+  year: 1734
+  title: "The plan of the Duke's ground: \"very well done\""
+  vol: 44
+  page: 102
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/16175/"
+- n: 110
+  date: "19 December 1734"
+  year: 1734
+  title: "The Duke agrees to be godfather"
+  vol: 45
+  page: 225
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/16692/"
+- n: 111
+  date: "15 January 1735"
+  year: 1735
+  title: "The christening"
+  vol: 45
+  page: 259
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/16726/"
+- n: 112
+  date: "3 November 1737"
+  year: 1737
+  title: "No more subscriptions to books"
+  vol: 49
+  page: 162
+  url: "https://hdl.huntington.org/digital/collection/p16003coll20/id/18193/"

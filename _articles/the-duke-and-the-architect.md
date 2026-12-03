@@ -98,6 +98,8 @@ He made mistakes, and the Duke never let him forget them. Yet the Duke kept empl
 
 St John's Hospital and Chandos Buildings still stand. [Read more about them](/buildings/st-johns-hospital-chandos-buildings-bath/).
 
+For a list of every letter, with links to the letterbook pages, see [The Chandos letters](/chandos-letters/).
+
 Does anyone know which of John Wood the Elder's daughters was born in December 1734? [Please let us know](/contact/).
 
 ### Sources

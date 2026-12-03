@@ -34,11 +34,14 @@ In 1727 he also rebuilt for the Duke the house nearby where Robert, Lord Brooke 
 
 He called the finished group Chandos Court, and said it was ‘imperfect, for want of a Garden, almost in the Middle of it’, for which he had once been authorised to offer ‘a very large Sum of Money’. The History of Bath Research Group has shown this was Mrs Chivers' garden, which the Duke tried hard to buy in 1729 and 1730.
 
+The Duke's letters to John Wood the Elder about the job survive. Read the story in [The Duke and the Architect](/articles/the-duke-and-the-architect/), or see [the list of every letter](/chandos-letters/).
+
 St John's Hospital is still an almshouse charity today and is one of the oldest in England.
 
 Next door is [the Hot Bath](/buildings/the-hot-bath/), which his son John Wood the Younger rebuilt in 1775 to 1778.
 
 ## Sources
+- The Duke of Chandos's out-letter books, Stowe Papers, Huntington Library, mssST 57, vols. 29–36 (1726–1730). [See the list of letters](/chandos-letters/)
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part II pp. 120, 219; Part III pp. 241–242, 303–304, 339–340
 - David Crellin and Penny Gay, [John Wood and Mrs Chivers' Garden](https://historyofbath.org/images/documents/John%20Wood%202%20Was%20his%20wife%20Jane%20Chivers.pdf), History of Bath Research Group
 - [Historic England list entry 1395488](https://historicengland.org.uk/listing/the-list/list-entry/1395488)

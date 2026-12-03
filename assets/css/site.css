@@ -256,3 +256,11 @@ a:focus-visible, button:focus-visible, .card:focus-visible, input:focus-visible,
 .people-list li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
 .people-list a { font-size: 1.15rem; }
 .muted { color: var(--muted); }
+
+/* Chandos letters list */
+.prose table.letters { width: 100%; border-collapse: collapse; font: .92rem/1.45 var(--sans); }
+.prose table.letters th { text-align: left; font-weight: 600; border-bottom: 2px solid var(--stone-dark); padding: .4em .6em .4em 0; }
+.prose table.letters td { border-bottom: 1px solid var(--stone); padding: .45em .6em .45em 0; vertical-align: top; }
+.prose table.letters td:first-child { white-space: nowrap; }
+.prose table.letters td:last-child { white-space: nowrap; }
+@media (max-width: 560px) { .prose table.letters td { white-space: normal !important; } .prose table.letters td:first-child { width: 5.5em; } .prose table.letters td:last-child { width: 4.5em; } }
