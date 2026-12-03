@@ -239,3 +239,7 @@ figure.tall img { width: 100%; height: auto; }
 .more-articles { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .more-articles h2 { font-size: 1.1rem; }
 @media (max-width: 600px) { .article-list__link img { width: 90px; } }
+
+/* Book covers on the Bibliography page */
+.prose .bib-cards { margin: 1.2rem 0 1.6rem; }
+.prose .bib-cards a.card { text-decoration: none; color: var(--ink); }

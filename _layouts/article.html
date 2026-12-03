@@ -6,7 +6,7 @@ layout: default
     <p class="kicker">
       {% if page.section == "News" %}<a href="{{ '/news/' | relative_url }}">News</a> · {{ page.date | date: "%-d %B %Y" }}
       {% elsif page.section == "Articles" %}{% assign words = content | strip_html | number_of_words %}<a href="{{ '/articles/' | relative_url }}">Articles</a>{% if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %} · {{ words | divided_by: 200 | plus: 1 }} min read
-      {% else %}<a href="{{ '/books/' | relative_url }}">Books &amp; writings</a>{% endif %}
+      {% else %}<a href="{{ '/bibliography/' | relative_url }}">Bibliography</a>{% endif %}
     </p>
     <h1>{{ page.title }}</h1>
     {% if page.section == "Articles" and page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}

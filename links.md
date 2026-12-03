@@ -38,4 +38,4 @@ The [Georgian Group](https://georgiangroup.org.uk/) has put its Journal and symp
 
 [Bath in Time](https://bathintime.co.uk/) is an excellent archive of old photographs, prints and drawings of Bath.
 
-For every book, article and archive used on this site, see our [Bibliography](/bibliography/).
+For the Woods' own books, the best books about them, and every source used on this site, see our [Bibliography](/bibliography/).

@@ -2,26 +2,31 @@
 title: Bibliography
 permalink: /bibliography/
 kicker: Sources
-intro: Every book, article, archive and website used on this site, in one place.
+intro: The Woods' own books, the best books about them, and every article, archive and website used on this site.
 description: A bibliography of the sources used on johnwoodtheelder.co.uk for John Wood the Elder and John Wood the Younger.
 ---
 
-This is a list of all the sources used on the site. Each page also lists its own sources at the bottom. Where a source is free to read online, we have linked to it. For pictures of the main books, see our [Books](/books/) page.
+This is a list of all the sources used on the site, starting with the books. Click on a book for more about it. Each page also lists its own sources at the bottom, and where a source is free to read online we have linked to it.
 
 ## By the Woods
 
-- John Wood the Elder, ‘An Essay towards a Description of Bath’ (first published 1742; second edition, corrected and enlarged, London, 1765)
-- John Wood the Elder, ‘The Origin of Building, or the Plagiarism of the Heathens Detected’ (1741)
-- John Wood the Elder, ‘Choir Gaure, vulgarly called Stonehenge’ (1747)
-{% assign by_wood = site.books | where: "by_wood", true %}{% for b in by_wood %}- [{{ b.title }}]({{ b.url | relative_url }})
-{% endfor %}- [John Wood the Elder, ‘A Plan of the City of Bath’ (1735)](/buildings/a-plan-of-the-city-of-bath/)
+<div class="cards cards--books bib-cards">
+{% assign plan = site.buildings | where: "kind", "publication" %}{% for b in plan %}{% include card.html item=b summary=true %}{% endfor %}
+{% assign by_wood = site.books | where: "by_wood", true %}{% for b in by_wood %}{% include card.html item=b summary=true %}{% endfor %}
+</div>
 
-## Books
+Also by John Wood the Elder:
+- ‘An Essay towards a Description of Bath’ (first published 1742; second edition, corrected and enlarged, London, 1765)
+- ‘The Origin of Building, or the Plagiarism of the Heathens Detected’ (1741)
+- ‘Choir Gaure, vulgarly called Stonehenge’ (1747)
 
-- Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904). [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
-- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (1988; revised edition, 2022)
-- Amy Frost, Cathryn Spence and Timothy Mowl, ‘Obsession: John Wood and the Creation of Georgian Bath’
-- Kirsten Elliott, ‘The Myth Maker: John Wood 1704–1754’
+## Books about the Woods
+
+<div class="cards cards--books bib-cards">
+{% for b in site.books %}{% unless b.by_wood %}{% include card.html item=b summary=true %}{% endunless %}{% endfor %}
+</div>
+
+Also:
 - Jean Manco, ‘The Hub of the Circus’ (Bath and North East Somerset Council, 2004)
 
 ## Articles and papers

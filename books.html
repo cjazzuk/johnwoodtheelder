@@ -1,22 +1,5 @@
 ---
-layout: default
-title: Books & writings
 permalink: /books/
+redirect_to: /bibliography/
+sitemap: false
 ---
-{% assign by_wood = site.books | where: "by_wood", true %}
-<div class="wrap page__head page__head--wide">
-  <h1>Books &amp; writings</h1>
-  <p class="lede">Books written by John Wood the Elder and John Wood the Younger, and the best books written about them since. For every source used on this site, see our <a href="/bibliography/">Bibliography</a>.</p>
-</div>
-<div class="wrap">
-  <h2 class="subhead">By the Woods</h2>
-  <div class="cards cards--books">
-    {% assign plan = site.buildings | where: "kind", "publication" %}
-    {% for b in plan %}{% include card.html item=b summary=true %}{% endfor %}
-    {% for b in by_wood %}{% include card.html item=b summary=true %}{% endfor %}
-  </div>
-  <h2 class="subhead">About the Woods</h2>
-  <div class="cards cards--books">
-    {% for b in site.books %}{% unless b.by_wood %}{% include card.html item=b summary=true %}{% endunless %}{% endfor %}
-  </div>
-</div>
