@@ -4,7 +4,7 @@ layout: default
 {% assign arch = site.data.architects[page.architect] %}
 <article class="building">
   <header class="wrap building__head">
-    <p class="kicker"><a href="{{ '/buildings/' | relative_url }}">Buildings</a> · <a href="{{ '/buildings/' | relative_url }}#{{ page.architect }}">{{ arch.name }}</a></p>
+    <p class="kicker" data-pagefind-ignore><a href="{{ '/buildings/' | relative_url }}">Buildings</a> · <a href="{{ '/buildings/' | relative_url }}#{{ page.architect }}">{{ arch.name }}</a></p>
     <h1>{{ page.title }}</h1>
   </header>
 

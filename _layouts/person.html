@@ -6,7 +6,7 @@ layout: default
 {% assign arts = site.articles | where_exp: "a", "a.people contains slug" %}
 <article class="wrap wrap--text page">
   <header class="page__head">
-    <p class="kicker"><a href="{{ '/people/' | relative_url }}">People</a>{% if page.dates_text %} · {{ page.dates_text }}{% endif %}</p>
+    <p class="kicker" data-pagefind-ignore><a href="{{ '/people/' | relative_url }}">People</a>{% if page.dates_text %} · {{ page.dates_text }}{% endif %}</p>
     <h1>{{ page.title }}</h1>
     {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
   </header>

@@ -5,6 +5,7 @@ David's not-for-profit site about John Wood the Elder (1704–1754) and John Woo
 ## Stack
 - Jekyll 4, no theme: everything is in `_layouts/`, `_includes/` and `assets/css/site.css`.
 - Hosted on GitHub Pages and built by `.github/workflows/pages.yml` on every push to `main`.
+- Search is Pagefind: the publish workflow runs `npx pagefind --site _site` after the Jekyll build, indexing everything inside `<main data-pagefind-body>`. The Search page (`search.md`) only works on a built site with the index, not under `jekyll serve`. Add `data-pagefind-ignore` to anything that shouldn't be searchable.
 - Local preview: `bundle exec jekyll serve --port 4103` (uses Homebrew Ruby: `$(brew --prefix ruby)/bin/bundle`).
 - No cookies or tracking. Visitor numbers come from GoatCounter (cookie-free, no personal data), switched on by `goatcounter:` in `_config.yml`; the privacy page changes to match automatically. Ahrefs Web Analytics (also cookie-free) is switched on by `ahrefs_analytics:` in `_config.yml` and is mentioned on the privacy page. Don't add Google Analytics or anything that needs a cookie banner.
 

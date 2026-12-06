@@ -8,3 +8,4 @@
 - { title: News, url: /news/ }
 - { title: Bibliography, url: /bibliography/ }
 - { title: About, url: /about/ }
+- { title: Search, url: /search/ }

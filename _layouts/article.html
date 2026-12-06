@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="wrap wrap--text page">
   <header class="page__head">
-    <p class="kicker">
+    <p class="kicker" data-pagefind-ignore>
       {% if page.section == "News" %}<a href="{{ '/news/' | relative_url }}">News</a> · {{ page.date | date: "%-d %B %Y" }}
       {% elsif page.section == "Articles" %}{% assign words = content | strip_html | number_of_words %}<a href="{{ '/articles/' | relative_url }}">Articles</a>{% if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %} · {{ words | divided_by: 200 | plus: 1 }} min read
       {% else %}<a href="{{ '/bibliography/' | relative_url }}">Bibliography</a>{% endif %}
