@@ -51,13 +51,13 @@ He also wrote down what he saw. The pillars of the outer circle were about 13 or
 We have made pictures from his plan and his measurements, to show how Stonehenge might have looked when he surveyed it.
 
 <figure>
-  <img src="/assets/img/stonehenge-1740-reconstruction.jpg" alt="A modern reconstruction of Stonehenge as it stood in 1740, seen from the entrance, with two gentlemen in eighteenth century dress and a surveyor’s line and stakes" loading="lazy">
-  <figcaption markdown="span">Stonehenge as John Wood the Elder found it in 1740, seen from the entrance. The two gentlemen show its size. The stakes and line are a reminder of the ones he left in the ground so that others could check his survey. This is a modern reconstruction made for this website from his plan, not a picture of the real monument. The heights of most of the smaller stones, the thickness of the fallen stones and the setting are our guesses.</figcaption>
+  <img src="/assets/img/stonehenge-1740-reconstruction.jpg" alt="A modern reconstruction of Stonehenge as it stood in 1740, seen from the west, with weathered standing, leaning and fallen stones and two gentlemen in eighteenth century dress" loading="lazy">
+  <figcaption markdown="span">Stonehenge as John Wood the Elder found it in 1740, seen from the west. The tall leaning stone is number 32, and fallen stones lie in the foreground. The two gentlemen show its size. This is a modern reconstruction made for this website from his plan, not a picture of the real monument. The heights of most of the smaller stones, the thickness of the fallen stones and the setting are our guesses.</figcaption>
 </figure>
 
 <figure>
   <img src="/assets/img/stonehenge-1740-reconstruction-aerial.jpg" alt="A modern reconstruction of Stonehenge as it stood in 1740, seen from above, showing standing, leaning and fallen stones inside the circular bank" loading="lazy">
-  <figcaption markdown="span">The same reconstruction seen from above, with the entrance nearest to us. Every stone is placed as John Wood the Elder drew it.</figcaption>
+  <figcaption markdown="span">The same reconstruction seen from above, with the entrance nearest to us. Every stone is placed as John Wood the Elder drew it. The stakes and line near the entrance are a reminder of the ones he left in the ground so that others could check his survey.</figcaption>
 </figure>
 
 ## Stonehenge in its ‘perfect State’
