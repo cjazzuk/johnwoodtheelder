@@ -5,8 +5,9 @@ architect_text: "John Wood the Elder"
 date_text: "Designed 1737 (probably never built)"
 year: 1737
 kind: building
-lat: 51.37082419999999
-lng: -2.3519364
+lat: 51.369672
+lng: -2.355836
+grid_ref: "ST 75325 63461"
 image: /assets/img/lyncombe-spaw-46c5339e.png
 image_alt: "Lyncombe Spaw, Bath"
 image_credit: "Detail from ‘A Description of Bath’ John Wood"
