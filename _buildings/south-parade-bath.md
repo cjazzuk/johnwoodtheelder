@@ -21,6 +21,8 @@ He planned sunken gardens in front of the houses, but the area is now a car park
 
 In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us that the first stone of the first house facing his Royal Forum was laid on 27 January 1743. Bad weather then stopped the work until 16 March, when the workmen began the corner house. He noticed afterwards that this was ‘just two hundred Years, perhaps to an Hour’ after Henry VIII sold the old Priory of Bath, whose land he was building on.
 
+By 1749 the Royal Forum was to be an open space 620 feet by 310 feet, ‘for Ever to lie Open and Void’. He admitted that the building on its north side, which is South Parade, ‘falls far short of the Original Design’, but he still called it ‘a Magnificent Pile of 210 Feet in extent’, with nine houses under one front and a balustrade along the top.
+
 The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775, and No. 14 with the novelist Fanny Burney in 1780. All the houses are Grade I listed.
 
 ## Mrs Delany on the South Parade
@@ -40,7 +42,7 @@ The novelist Fanny Burney came to Bath in April 1780 with her friends Mr. and Mr
 Mrs. Thrale wrote to Dr Samuel Johnson that May, when the weather had turned hot: ‘Our flagstones upon the South Parade burn one’s feet through one’s shoes; but the Bath belles, fearless of fire ordeal, trip about, secure in cork soles and a clear conscience.’
 
 ## Sources
-- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 248, 351
 - [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)
 - [Mrs Delany to Mrs Dewes, 2 November 1760](https://archive.org/details/autobiographycor03delauoft), in Lady Llanover (ed.), ‘The Autobiography and Correspondence of Mary Granville, Mrs. Delany’, first series, vol. 3 (1861), p. 608, on archive.org
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), p. 327, on archive.org

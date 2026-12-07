@@ -24,7 +24,9 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder says the ch
 
 Six days later, on 31 March 1732, he took his designs to Wells to show the Bishop of Bath and Wells, who approved them. On 19 May he agreed with the Rector of Walcot, the Revd James Sparrow, to take the services, and on 19 July Robert Gay conveyed the land to him.
 
-To pay for it he divided the chapel into twelve equal shares, kept one himself and sold the other eleven. The subscription opened on 4 September 1732 and was soon filled. He says the inside was of the Ionic order.
+To pay for it he divided the chapel into twelve equal shares, kept one himself and sold the other eleven. The subscription opened on 4 September 1732 and was soon filled. He says the inside was of the Ionic order and the outside Doric. Inside it was 67 feet long, 48 feet wide and 36 feet high, and the whole building, with its furniture, cost about £2,000.
+
+The chapel opened on Christmas Day 1734 with a concert by ten of the best musicians in the city. The anthem, by Mr Chilcot, was taken from Psalm 84: ‘O how pleasant is thy Dwelling; Thou Lord of Hosts!’ Some of the money collected at services went to the poor, and the rest paid for the education of twenty children of the parish.
 
 <figure class="tall">
   <img src="/assets/img/plan-north-west-wood-essay-1765.jpg" alt="Part of John Wood the Elder's plan of his new buildings at the north-west corner of Bath" loading="lazy">
@@ -42,4 +44,4 @@ To pay for it he divided the chapel into twelve equal shares, kept one himself a
 </figure>
 
 ## Sources
-- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 312–314
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 312–315

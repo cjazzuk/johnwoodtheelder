@@ -23,10 +23,16 @@ No. 1 North Parade Buildings was the home of John Palmer, who owned the Theatre 
 
 John Wood the Elder called it the Grand Parade. In his ‘Essay towards a Description of Bath’ he tells us that he became the contractor for the land of the old Abbey Orchard on 22 May 1739, and spent the rest of that year building a sewer to drain the ground. The first stone of the first house was laid on 10 March 1740, and by Michaelmas (29 September) that year houses stretching 500 feet were ready for their roofs.
 
+He also tells us what he had hoped to build. The walk was to be raised high above the open ground in front, so that its wall would look like the base of a palace. Behind it there was to be a centre block 210 feet long with columns and pilasters, and a wing at each end, all of the Corinthian order. The terrace wall was to have arched recesses, a balustrade and obelisks.
+
+The builders signed agreements to follow his design and had got as far as the cellars of the centre block when ‘a Scheme, contrived by one of the Tenants, broke out, to lay aside the Ornaments; to alter the Proportion of the Walk; and to erect the Terrass Wall with Rubble Stone’. This, he says, destroyed ‘a Design, which, on Paper, hath given Pleasure and Satisfaction to Multitudes, among all Ranks of People’.
+
+Even so, he thought ‘the Grand Parade still deserves its Name’. In 1749 it was the main place in Bath for people to walk and meet, and he admired the view of Solsbury Hill from it.
+
 North Parade Bridge was built nearly 100 years later, in 1836. Several of the houses are Grade I listed.
 
 ## Sources
-- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 248, 349–351
 - [Wikipedia: North Parade, Bath](https://en.wikipedia.org/wiki/North_Parade,_Bath)
 - [Historic England list entry 1395750: 1 North Parade](https://historicengland.org.uk/listing/the-list/list-entry/1395750)
 - [Historic England list entry 1395790: 7 to 12 North Parade](https://historicengland.org.uk/listing/the-list/list-entry/1395790)

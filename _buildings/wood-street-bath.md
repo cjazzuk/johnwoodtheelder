@@ -21,7 +21,14 @@ These are some of the very first houses John Wood the Elder built, and work on t
 
 The street was built on fields that belonged to Barton Farm, and at the time it was the western edge of the city. One of the early residents was Richard, Earl Tylney, of Wanstead House in Essex, who was one of John Wood the Elder's financial backers.
 
+## In John Wood the Elder's own words
+
+In his ‘Essay towards a Description of Bath’ (1749) John Wood the Elder describes Wood Street as the continuation of the street on the south side of Queen Square, both to the east and to the west. ‘The East Part of this Street is fifty Feet broad, the West Part is twenty Feet wide, and the Whole contains nineteen Houses’.
+
+He had wanted something much grander. The street was to be 100 feet wide, with public buildings at each end, so that it would make ‘a grand Place of Parade’ in front of the palace-like north side of the square. But the people who owned the land ‘had other Designs’, and he had to cut it to 50 feet.
+
 The fine shop fronts were added in 1871 by J. Elkington Gill. The terrace on the other side of the street, Northumberland Buildings, is not by John Wood. It was built about fifty years later.
 
 ## Sources
 - [Historic England list entry 1395789 (1A and 1–6 Wood Street)](https://historicengland.org.uk/listing/the-list/list-entry/1395789)
+- John Wood, [‘An Essay towards a Description of Bath’](https://archive.org/details/bim_eighteenth-century_an-essay-towards-a-descr_wood-john_1749_2), second edition (1749), vol. 2, Part III pp. 334, 344, 346, on archive.org

@@ -40,7 +40,13 @@ The city council treated his schemes as ‘Chimerical’, so he decided to take 
 
 He took more leases on six different dates between June 1730 and October 1734. From the first stone of the first house to the last stone of the last one took seven years ‘to a single Day’, and in that time they also built about sixty other houses in the streets around it and a chapel, [St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/).
 
-He measured the finished square at 316 feet from north to south and 306 feet from east to west.
+He measured the finished square at 316 feet from north to south and 306 feet from east to west. He had meant the ground to be level, but let it slope to the south and west to save about £4,000, ‘a Sum too large to be risqued in the Infancy of any Scheme’.
+
+He also explains why he put a garden in the middle. It had a low wall with a balustrade, a gate in the middle of each side, a border of flowers, hedges of elm and lime, flowering shrubs, and a round pond 45 feet across in the centre. This cost much more than paving the whole square, but he wanted it enclosed: ‘For the Intention of a Square in a City is for People to assemble together; and the Spot whereon they meet, to be separated from the Ground common to Men and Beasts’.
+
+The north, east and west sides were meant to look like ‘a Palace of five hundred Feet in Extent’ when seen from the middle of the south side. He got the north side and the east side built very much as he designed them, but had to change the west side, as described above. The building leases banned ‘All Kinds of private Nusances’ and paid for the streets to be cleaned and lit, so he could call the square ‘a perfect Sample of a well regulated Place’.
+
+The obelisk was begun on 10 November 1738. It was 70 feet high and ended in a sharp point, because ancient writers said that an obelisk stood for ‘a Ray of the Sun’. Beau Nash put it up in honour of the Prince and Princess of Wales.
 
 2028 will be 300 years since work started on Queen Square.
 
@@ -55,7 +61,7 @@ It is one of the few tributes to John Wood the Elder written in his lifetime.
 Smollett came back to Bath in his novel ‘The Expedition of Humphry Clinker’ (1771). His grumpy character Matthew Bramble walks round the new buildings and finds that the Square, ‘though irregular, is, on the whole, pretty well laid out, spacious, open, and airy; and, in my opinion, by far the most wholesome and agreeable situation in Bath, especially the upper side of it’. But he says the ways into it are ‘mean, dirty, dangerous, and indirect’, and that invalids were carried to the baths through the yard of an inn.
 
 ## Sources
-- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343–348
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), The Georgian Group Report & Journal (1986), pp. 77–79
 - [Historic England list entry 1394551 (Francis Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1394551)
 - [Wikipedia: Queen Square, Bath](https://en.wikipedia.org/wiki/Queen_Square,_Bath)

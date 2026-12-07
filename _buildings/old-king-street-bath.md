@@ -19,7 +19,10 @@ Old King Street, Bath was built circa 1729 as part of a development by John Wood
 
 Nos. 4, 5 and 6 are a listed terrace of three Bath stone houses, each two windows wide and five storeys high including the basement.
 
+In his ‘Essay towards a Description of Bath’ (1749) John Wood the Elder describes King Street as the continuation of the street on the north side of Queen Square, to the east and to the west. He says it was 60 feet wide and had eight houses, six of them of the size he called ‘third Rate’. We think today’s Old King Street is the eastern part of his King Street, but we are not certain.
+
 Does anyone have more information about Old King Street? [Please let us know](/contact/).
 
 ## Sources
 - [Historic England list entry 1396222 (4, 5 and 6 Old King Street)](https://historicengland.org.uk/listing/the-list/list-entry/1396222)
+- John Wood, [‘An Essay towards a Description of Bath’](https://archive.org/details/bim_eighteenth-century_an-essay-towards-a-descr_wood-john_1749_2), second edition (1749), vol. 2, Part III p. 335, on archive.org
