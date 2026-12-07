@@ -42,6 +42,12 @@ The writer Elizabeth Montagu often visited Bath, and her letters mention The Cir
 
 She later took houses in The Circus and the Royal Crescent, and she did not think much of the inside of them. In a letter to Mary Robinson she wrote: ‘I always take the largest that can be got in the Circus or Crescent, & on ye outside it appears a good stone Edifice, on ye inside a nest of boxes, in which I should be stifled if the Masonry was not so bad as to admit winds at many places.’
 
+## Horace Walpole was not impressed
+
+Not everyone admired the new Bath. The writer Horace Walpole came to drink the waters in October 1766, and on the day after he arrived he wrote to Henry Seymour Conway: ‘Their new buildings that are so admired, look like a collection of little hospitals’.
+
+He does not name the buildings, so we cannot be sure that he meant The Circus, which was then nearly finished.
+
 ## Further reading
 - Tim Mowl, [‘Prehistory and Palladian: John Wood’s King’s Circus, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2021/12/GGS_1988_Symposium_04_Mowl_0001.pdf), in ‘New Light on English Palladianism’, Georgian Group Symposium (1988), pp. 31–50
 
@@ -52,3 +58,4 @@ She later took houses in The Circus and the Royal Crescent, and she did not thin
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
 - [Emily J. Climenson, ‘Elizabeth Montagu, the Queen of the Bluestockings’ (1906), vol. 2](https://archive.org/details/elizabethmontagu2mont), p. 111, on archive.org
 - [Elizabeth Montagu to Mary Robinson](https://emco.swansea.ac.uk/emco/letter-view/1802/), Elizabeth Montagu Correspondence Online, Swansea University
+- [Horace Walpole to Henry Seymour Conway, 2 October 1766](https://archive.org/details/lettersofhoracew78walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 7, pp. 45–46, on archive.org
