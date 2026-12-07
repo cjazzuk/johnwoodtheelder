@@ -36,6 +36,12 @@ The centre was originally paved over a reservoir that supplied water to the hous
 
 Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14. [Read our news post about it](/news/conveyance-for-14-the-circus-bath/).
 
+## Elizabeth Montagu on The Circus
+
+The writer Elizabeth Montagu often visited Bath, and her letters mention The Circus. In the summer of 1757, three years after the first stone was laid, she wrote to her husband from Batheaston: ‘The circus, I am told, is but little nearer finish’d than when we were here.’
+
+She later took houses in The Circus and the Royal Crescent, and she did not think much of the inside of them. In a letter to Mary Robinson she wrote: ‘I always take the largest that can be got in the Circus or Crescent, & on ye outside it appears a good stone Edifice, on ye inside a nest of boxes, in which I should be stifled if the Masonry was not so bad as to admit winds at many places.’
+
 ## Further reading
 - Tim Mowl, [‘Prehistory and Palladian: John Wood’s King’s Circus, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2021/12/GGS_1988_Symposium_04_Mowl_0001.pdf), in ‘New Light on English Palladianism’, Georgian Group Symposium (1988), pp. 31–50
 
@@ -44,3 +50,5 @@ Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14.
 - [Wikipedia: The Circus, Bath](https://en.wikipedia.org/wiki/The_Circus,_Bath)
 - [Jean Manco, The Hub of the Circus (Bath and North East Somerset Council, 2004)](https://en.wikipedia.org/wiki/The_Circus,_Bath#Bibliography)
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
+- [Emily J. Climenson, ‘Elizabeth Montagu, the Queen of the Bluestockings’ (1906), vol. 2](https://archive.org/details/elizabethmontagu2mont), p. 111, on archive.org
+- [Elizabeth Montagu to Mary Robinson](https://emco.swansea.ac.uk/emco/letter-view/1802/), Elizabeth Montagu Correspondence Online, Swansea University

@@ -25,6 +25,14 @@ John Wood the Younger only designed the front. Each buyer bought a length of the
 
 The first resident of No. 1 was Thomas Brock, Town Clerk of Chester, after whom [Brock Street](/buildings/brock-street-bath/) is named. His sister Elizabeth was married to John Wood the Younger. No. 1 is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
 
+## Elizabeth Montagu at the Crescent
+
+The writer Elizabeth Montagu came to Bath in April 1779 to take the waters. There was no house to be had in the Crescent, so she took one in [The Circus](/buildings/the-circus-bath/), and moved to the Crescent in May. She told her friend Leonard Smelt: ‘I think the Crescent is the pleasantest situation, as well as the most beautiful in its form, of any thing I ever beheld.’
+
+She described it to her friend Elizabeth Carter: ‘Immediately before the Houses there is a large space paved with ye Bathstone beyond there is a beautiful green lawn fenced by an Iron rail where sheep are feeding & to this enclosure ye Inhabitants of the Crescent have a key so that it serves as a general garden for walking.’
+
+## Later history
+
 Nos. 2 and 17 were gutted by incendiary bombs in 1942. After the war the council considered turning the Royal Crescent into offices, but the plans came to nothing. The whole crescent was listed Grade I in 1950.
 
 For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.org.uk/).
@@ -33,3 +41,6 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Wikipedia: Royal Crescent](https://en.wikipedia.org/wiki/Royal_Crescent)
 - [No. 1 Royal Crescent museum](https://www.no1royalcrescent.org.uk/)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 149. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- [Elizabeth Montagu to Leonard Smelt, 10 May 1779](https://emco.swansea.ac.uk/emco/letter-view/2329/), Elizabeth Montagu Correspondence Online, Swansea University
+- [Elizabeth Montagu to Elizabeth Carter, May 1779](https://emco.swansea.ac.uk/emco/letter-view/3400/), Elizabeth Montagu Correspondence Online
+- [Elizabeth Montagu to Elizabeth Carter, 9 May 1779](https://emco.swansea.ac.uk/emco/letter-view/3398/), Elizabeth Montagu Correspondence Online
