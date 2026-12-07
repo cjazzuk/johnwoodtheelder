@@ -31,6 +31,12 @@ The writer Elizabeth Montagu came to Bath in April 1779 to take the waters. Ther
 
 She described it to her friend Elizabeth Carter: ‘Immediately before the Houses there is a large space paved with ye Bathstone beyond there is a beautiful green lawn fenced by an Iron rail where sheep are feeding & to this enclosure ye Inhabitants of the Crescent have a key so that it serves as a general garden for walking.’
 
+## Charles Hamilton at No. 14
+
+Charles Hamilton, who created the wonderful gardens at Painshill in Surrey, retired to Bath and had a house at No. 14. The Royal Crescent Society has published part of his contract of 21 June 1773 with the builder Sam Kirkham. He also made a garden on the slope behind the Crescent.
+
+Horace Walpole tells a story about him. He says that Hamilton, at 83, wanted some land for his new garden which his neighbour Christopher Anstey, author of ‘The New Bath Guide’, meant to garden himself. There was a quarrel, Anstey attacked him in print, and Walpole jokes that this killed the old man. We have not found another account of the quarrel.
+
 ## Later history
 
 Nos. 2 and 17 were gutted by incendiary bombs in 1942. After the war the council considered turning the Royal Crescent into offices, but the plans came to nothing. The whole crescent was listed Grade I in 1950.
@@ -44,3 +50,5 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Elizabeth Montagu to Leonard Smelt, 10 May 1779](https://emco.swansea.ac.uk/emco/letter-view/2329/), Elizabeth Montagu Correspondence Online, Swansea University
 - [Elizabeth Montagu to Elizabeth Carter, May 1779](https://emco.swansea.ac.uk/emco/letter-view/3400/), Elizabeth Montagu Correspondence Online
 - [Elizabeth Montagu to Elizabeth Carter, 9 May 1779](https://emco.swansea.ac.uk/emco/letter-view/3398/), Elizabeth Montagu Correspondence Online
+- Monica E. Baly, [‘The Royal Crescent in the Nineteenth Century’](http://www.royalcrescentbath.co.uk/HistoryRoyalCrescent%202.htm) and [‘Who was the Hon. Charles Hamilton?’](http://royalcrescentbath.co.uk/HistoryRCPeople.htm), Royal Crescent Society
+- [Horace Walpole to the Countess of Upper Ossory, 28 September 1786](https://archive.org/details/lettersofhoracew1314walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 13, p. 407, on archive.org
