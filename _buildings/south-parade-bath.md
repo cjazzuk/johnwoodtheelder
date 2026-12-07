@@ -23,7 +23,7 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us th
 
 By 1749 the Royal Forum was to be an open space 620 feet by 310 feet, ‘for Ever to lie Open and Void’. He admitted that the building on its north side, which is South Parade, ‘falls far short of the Original Design’, but he still called it ‘a Magnificent Pile of 210 Feet in extent’, with nine houses under one front and a balustrade along the top.
 
-The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775 (Historic England says 1777), and No. 14 with the novelist Fanny Burney in 1780. All the houses are Grade I listed.
+The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775, and No. 14 with the novelist Fanny Burney in 1780. Historic England says Scott stayed in 1777, but he was born in 1771 and his own memoir says he was in his fourth year when he lived in Bath. All the houses are Grade I listed.
 
 ## Mrs Delany on the South Parade
 
@@ -49,3 +49,4 @@ Mrs. Thrale wrote to Dr Samuel Johnson that May, when the weather had turned hot
 - [Mrs. Thrale to Dr Johnson, May 1780](https://archive.org/details/letterstofromlat02johniala), in ‘Letters to and from the late Samuel Johnson’ (1788), vol. 2, pp. 129–130, on archive.org
 - [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 52, on archive.org
 - [Historic England list entry 1394992: Pratt’s Hotel, South Parade](https://britishlistedbuildings.co.uk/101394992), via British Listed Buildings
+- J. G. Lockhart, ‘Memoirs of the Life of Sir Walter Scott’, vol. 1, [Internet Archive](https://archive.org/details/memoirsoflifeofs01lock_1)

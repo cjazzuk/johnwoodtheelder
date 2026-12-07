@@ -28,9 +28,12 @@ Mowl and Earnshaw call the idea that John Wood the Elder lived at Eagle House a 
 
 Historic England takes a different view. Its list entry says the house was remodelled in 1724 and 1729 by John Wood the Elder for himself. It is Grade II* listed.
 
+We have not found any document that shows John Wood the Elder living here. His own words put him in Bath. In his ‘Essay towards a Description of Bath’ he tells us that in the summer of 1730 a lodger asked to rent part of ‘a House I then Lived in, in [Queen Square](/buildings/queen-square-bath/)’. In his will of 1754 he still calls himself John Wood of Queen Square. This does not rule out that he worked on Eagle House.
+
 John Wood the Younger, however, certainly lived here. His son Richard was baptised at Batheaston on 6 September 1773, and he died at Eagle House in June 1781. His executors advertised the house for sale later that year.
 
 ## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 72. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143–144, 272
 - [Historic England list entry 1115252: Eagle House](https://britishlistedbuildings.co.uk/101115252), via British Listed Buildings
+- John Wood, ‘An Essay towards a Description of Bath’, second edition (1749), vol. 2, p. 448
