@@ -23,7 +23,7 @@ Mowbray Green points out that the Royal Crescent is not part of a circle but an 
 
 John Wood the Younger only designed the front. Each buyer bought a length of the façade and then employed their own builder to put a house behind it. That is why the back of the Royal Crescent is a mix of different roof heights and windows, known in Bath as ‘Queen Anne fronts and Mary-Anne backs’.
 
-The first resident of No. 1 was Thomas Brock, Town Clerk of Chester, after whom [Brock Street](/buildings/brock-street-bath/) is named. His sister Elizabeth was married to John Wood the Younger. No. 1 is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
+Thomas Brock, Town Clerk of Chester, was John Wood the Younger’s partner in the development, and [Brock Street](/buildings/brock-street-bath/) is named after him. His sister Elizabeth was married to John Wood the Younger. Henry Sandford rented No. 1 from 1776 to 1796. It is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
 
 ## Elizabeth Montagu at the Crescent
 
@@ -59,3 +59,4 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - Monica E. Baly, [‘The Royal Crescent in the Nineteenth Century’](http://www.royalcrescentbath.co.uk/HistoryRoyalCrescent%202.htm) and [‘Who was the Hon. Charles Hamilton?’](http://royalcrescentbath.co.uk/HistoryRCPeople.htm), Royal Crescent Society
 - [Horace Walpole to the Countess of Upper Ossory, 28 September 1786](https://archive.org/details/lettersofhoracew1314walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 13, p. 407, on archive.org
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), pp. 328–329, on archive.org
+- [No. 1 Royal Crescent museum: history of the house](https://no1royalcrescent.org.uk/about/history/)

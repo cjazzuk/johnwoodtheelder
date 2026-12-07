@@ -16,9 +16,9 @@ summary: "Gay Street links Queen Square to the Circus. It was designed by John W
 people: [robert-gay]
 ---
 
-Gay Street, Bath links [Queen Square](/buildings/queen-square-bath/) to [The Circus](/buildings/the-circus-bath/). It was designed by John Wood the Elder in 1735 and completed by his son John Wood the Younger. The land was leased to John Wood the Elder by Robert Gay, MP for Bath, and the street is named after him. The east side was built before the west side.
+Gay Street, Bath links [Queen Square](/buildings/queen-square-bath/) to [The Circus](/buildings/the-circus-bath/). It was designed by John Wood the Elder in 1735 and completed by his son John Wood the Younger. The land was leased to John Wood the Elder by Robert Gay, MP for Bath, and the street is named after him. The lower part, first called Barton Street, was built about twenty years before the rest.
 
-No. 41, on the corner with Queen Square, was built by John Wood the Elder for Richard Marchant, a wealthy Quaker, and was later the home of John Wood the Younger. Jane Austen lived at No. 25.
+No. 41, on the corner with Queen Square, was built by John Wood the Elder for Richard Marchant, a wealthy Quaker. A plaque says that it was later the home of John Wood the Younger, but Historic England says there is no evidence for this. Jane Austen lived at No. 25.
 
 The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, by then known as Mrs Piozzi, took the house in 1816. She called it ‘pretty No. 8 Gay Street’, but said it was ‘particularly inconvenient for the servants below stairs’. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
 
@@ -26,3 +26,5 @@ The photo above is of Number 8, which is also known as ‘The Carved House’. I
 - [Wikipedia: Gay Street, Bath](https://en.wikipedia.org/wiki/Gay_Street,_Bath)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 272
 - [Mrs Piozzi to Sir James Fellowes, 22 May and 3 August 1816](https://archive.org/details/autobiographylet00pioz), in A. Hayward (ed.), ‘Autobiography, Letters and Literary Remains of Mrs. Piozzi (Thrale)’ (1861), pp. 356–357, on archive.org
+- [Historic England list entry 1395825: 18 to 30 Gay Street](https://historicengland.org.uk/listing/the-list/list-entry/1395825)
+- [Historic England list entry 1395837: 41 Gay Street](https://historicengland.org.uk/listing/the-list/list-entry/1395837)
