@@ -33,8 +33,11 @@ We think ‘Mr. Allen’ was [Ralph Allen](/people/ralph-allen/), although she d
 
 The novelist Fanny Burney came to Bath in April 1780 with her friends Mr. and Mrs. Thrale. Mr. Thrale hired ‘a house at the left corner’ of the South Parade, and Burney was delighted: ‘we have meadows, hills, [Prior Park](/buildings/prior-park-bath/), “the soft-flowing Avon”—whatever Nature has to offer, I think, always in our view.’
 
+Mrs. Thrale wrote to Dr Samuel Johnson that May, when the weather had turned hot: ‘Our flagstones upon the South Parade burn one’s feet through one’s shoes; but the Bath belles, fearless of fire ordeal, trip about, secure in cork soles and a clear conscience.’
+
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)
 - [Mrs Delany to Mrs Dewes, 2 November 1760](https://archive.org/details/autobiographycor03delauoft), in Lady Llanover (ed.), ‘The Autobiography and Correspondence of Mary Granville, Mrs. Delany’, first series, vol. 3 (1861), p. 608, on archive.org
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), p. 327, on archive.org
+- [Mrs. Thrale to Dr Johnson, May 1780](https://archive.org/details/letterstofromlat02johniala), in ‘Letters to and from the late Samuel Johnson’ (1788), vol. 2, pp. 129–130, on archive.org

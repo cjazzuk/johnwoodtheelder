@@ -20,8 +20,9 @@ Gay Street, Bath links [Queen Square](/buildings/queen-square-bath/) to [The Cir
 
 No. 41, on the corner with Queen Square, was built by John Wood the Elder for Richard Marchant, a wealthy Quaker, and was later the home of John Wood the Younger. Jane Austen lived at No. 25.
 
-The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, better known as Mrs Piozzi, lived here in 1781. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
+The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, by then known as Mrs Piozzi, took the house in 1816. She called it ‘pretty No. 8 Gay Street’, but said it was ‘particularly inconvenient for the servants below stairs’. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
 
 ## Sources
 - [Wikipedia: Gay Street, Bath](https://en.wikipedia.org/wiki/Gay_Street,_Bath)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), p. 272
+- [Mrs Piozzi to Sir James Fellowes, 22 May and 3 August 1816](https://archive.org/details/autobiographylet00pioz), in A. Hayward (ed.), ‘Autobiography, Letters and Literary Remains of Mrs. Piozzi (Thrale)’ (1861), pp. 356–357, on archive.org
