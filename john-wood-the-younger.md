@@ -48,7 +48,7 @@ His style was plainer than his father's. Where The Circus has three orders of co
 
 ## Beyond Bath
 
-His other works include [Buckland House](/buildings/buckland-house-oxfordshire/) in Oxfordshire (1757), [All Saints Church, Woolley](/buildings/all-saints-church-woolley/) (1761), [Kelston Park](/buildings/kelston-park/) (1765–70), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1771), [Hardenhuish Church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779), and in Cornwall [Acton Castle](/buildings/acton-castle-cornwall/), [Tregenna Castle](/buildings/tregenna-castle-st-ives/) and [Knill's Monument](/buildings/knills-monument/).
+His other works include [Buckland House](/buildings/buckland-house-oxfordshire/) in Oxfordshire (1757), [All Saints Church, Woolley](/buildings/all-saints-church-woolley/) (1761), [Kelston Park](/buildings/kelston-park/) (1765–70), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1771), [Hardenhuish Church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779), and in Cornwall [Acton Castle](/buildings/acton-castle-cornwall/), [Tregenna Castle](/buildings/tregenna-castle-st-ives/), the [St Ives Almshouse](/buildings/st-ives-almshouse/) and [Knill's Monument](/buildings/knills-monument/).
 
 In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Labourer’, the first British pattern book for labourers' cottages. [Read more about it](/books/a-series-of-plans-for-cottages-or-habitations/).
 
