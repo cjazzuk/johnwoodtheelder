@@ -19,6 +19,8 @@ Mowbray Green thought it ‘a far superior effort to that of Woolley’, John Wo
 
 Each side of the church has a round-headed window flanked by Doric columns and a three-light Venetian window. Green measured the church at about 29 feet across at the west end and 56 feet long from the tower to the apse.
 
+Historic England describes the plan as rectangular. Its list entry says that a more centralised church was first planned, with a polygonal apse and a polygonal west entrance, but it was not carried out. The church is Grade II* listed.
+
 In 1856 the church was enlarged to increase the congregation size from 50 to 100. You can see in this [watercolour on the Church website](https://harnish.org.uk/wrangham_paint.htm) how it originally looked when it was first built.
 
 Hardenhuish was one of John Wood the Younger's last works. He died at Batheaston on 16 June 1781.
@@ -27,3 +29,4 @@ Church Website: [harnish.org.uk](https://www.harnish.org.uk)
 
 ## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 185–186. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- [Historic England list entry 1268098: Church of St Nicholas](https://britishlistedbuildings.co.uk/101268098), via British Listed Buildings

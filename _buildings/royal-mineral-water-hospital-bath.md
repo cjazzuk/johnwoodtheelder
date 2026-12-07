@@ -22,10 +22,11 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us th
 
 John Wood the Elder gave his plans and supervision for nothing, Ralph Allen supplied the stone free, and Beau Nash was always collecting money for it. The hospital opened for patients in May 1742.
 
-The front has four Ionic columns with a pediment. A carving of the Good Samaritan was planned for the pediment but never made. The same subject was finally carved in the new west wing, finished in 1860.
+The front has four Ionic columns with a pediment. A carving of the Good Samaritan was planned for the pediment but never made. The same subject was finally carved in the new west wing, finished in 1860. Historic England dates that building to 1859 to 1861.
 
 The attic storey was added later in 1793. Green says this was by John Palmer, and ‘much to the detriment of the design’.
 
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 242, 246–247
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 101–107. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- [Historic England list entry 1395448: Royal Mineral Water Hospital](https://britishlistedbuildings.co.uk/101395448), via British Listed Buildings

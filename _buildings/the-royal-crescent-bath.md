@@ -27,6 +27,8 @@ The front was another matter. Each builder’s lease bound them to build the fro
 
 Thomas Brock, Town Clerk of Chester, was John Wood the Younger’s partner in the development, and [Brock Street](/buildings/brock-street-bath/) is named after him. His sister Elizabeth was married to John Wood the Younger. Henry Sandford rented No. 1 from 1776 to 1796. It is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
 
+Historic England also records a small Palladian garden pavilion by John Wood the Younger, known as The Villa, behind No. 13.
+
 ## ‘We shall probably have a Star’
 
 When the Crescent was still only a plan, Tobias Smollett made fun of it in his novel ‘The Expedition of Humphry Clinker’ (1771). His character Matthew Bramble writes: ‘The same artist who planned the Circus, has likewise projected a Crescent; when that is finished, we shall probably have a Star; and those who are living thirty years hence, may, perhaps, see all the signs of the Zodiac exhibited in architecture at Bath.’ He did admit that these designs, ‘however fantastical’, showed ‘some ingenuity and knowledge in the architect’.
@@ -57,7 +59,7 @@ Horace Walpole tells a story about him. He says that Hamilton, at 83, wanted som
 
 ## Later history
 
-Nos. 2 and 17 were gutted by incendiary bombs in 1942. In 1945 Patrick Abercrombie’s ‘A Plan for Bath’ proposed turning the central sixteen houses into a civic centre for the city, with a new Council Chamber built behind them on the site of the mews. The main road through Bath would have become a dual carriageway along Julian Road, just behind the Crescent. Thousands of people came to see the plans at the Victoria Art Gallery, and one letter to the Bath Chronicle called the Crescent scheme ‘outrageous’. When the council adopted a smaller version of the plan in October 1945, the civic centre was one of the first parts to be dropped. The whole crescent was listed Grade I in 1950.
+Nos. 2 and 17 were gutted by incendiary bombs in 1942. Historic England says three houses were burnt out in April 1942 and rebuilt inside. In 1945 Patrick Abercrombie’s ‘A Plan for Bath’ proposed turning the central sixteen houses into a civic centre for the city, with a new Council Chamber built behind them on the site of the mews. The main road through Bath would have become a dual carriageway along Julian Road, just behind the Crescent. Thousands of people came to see the plans at the Victoria Art Gallery, and one letter to the Bath Chronicle called the Crescent scheme ‘outrageous’. When the council adopted a smaller version of the plan in October 1945, the civic centre was one of the first parts to be dropped. The whole crescent was listed Grade I in 1950.
 
 For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.org.uk/).
 
@@ -76,3 +78,4 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - Katharine Wall, [‘The Crescent as it Might Have Been’](https://historyofbath.org/images/BathHistory/Vol%2011%20-%2002.%20Wall%20-%20The%20Crescent%20as%20it%20Might%20Have%20Been.pdf), ‘Bath History’ vol. XI (2009), pp. 31–36
 - Stephen Powys Marks, [‘The Journals of Mrs Philip Lybbe Powys (1738–1817): A Half Century of Visits to Bath’](https://historyofbath.org/images/BathHistory/Vol%2009%20-%2002.%20Marks%20-%20The%20Journals%20of%20Mrs%20Philip%20Lybbe%20Powys%20%281738-1817%29%2C%20A%20Half%20Century%20of%20Visits%20to%20Bath.pdf), ‘Bath History’ vol. IX (2002), p. 37
 - [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 68, on archive.org
+- [Historic England list entry 1394736: Nos. 1 to 30 Royal Crescent](https://britishlistedbuildings.co.uk/101394736), via British Listed Buildings

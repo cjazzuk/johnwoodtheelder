@@ -38,7 +38,7 @@ Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14.
 
 ## Thomas Gainsborough at No. 17
 
-The painter Thomas Gainsborough came to Bath in 1759, but did not move to The Circus until about 1766. He lived at No. 17 and used it as his studio until he left for London in 1774.
+The painter Thomas Gainsborough came to Bath in 1759, but did not move to The Circus until about 1766. He lived at No. 17 and used it as his studio until he left for London in 1774. Historic England dates his time there from 1767.
 
 He did not always enjoy his success in Bath. In a letter to his friend William Jackson he wrote: ‘I’m sick of Portraits and wish very much to take my viol-da-gamba and walk off to some sweet village, where I can paint landskips’. The letter is dated 4 June but has no year, so we cannot be sure that he wrote it in The Circus.
 
@@ -84,3 +84,4 @@ He does not name the buildings, so we cannot be sure that he meant The Circus, w
 - William T. Whitley, ‘Thomas Gainsborough’ (1915), pp. 32–34 and 385. [Free to read on archive.org](https://archive.org/details/thomasgainsborou00whit)
 - [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, pp. 66–68 and 93, on archive.org
 - Stephen Powys Marks, [‘The Journals of Mrs Philip Lybbe Powys (1738–1817): A Half Century of Visits to Bath’](https://historyofbath.org/images/BathHistory/Vol%2009%20-%2002.%20Marks%20-%20The%20Journals%20of%20Mrs%20Philip%20Lybbe%20Powys%20%281738-1817%29%2C%20A%20Half%20Century%20of%20Visits%20to%20Bath.pdf), ‘Bath History’ vol. IX (2002), pp. 28–33
+- [Historic England list entry 1394142: 1 to 30 The Circus](https://britishlistedbuildings.co.uk/101394142), via British Listed Buildings

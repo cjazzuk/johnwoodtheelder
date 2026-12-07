@@ -18,6 +18,8 @@ people: [ralph-allen]
 
 De Montalt Place (now known as Church Road) was designed by John Wood the Elder in 1729. It is a terrace of 11 cottages that Ralph Allen built to house the men who worked in his stone quarries. They were the first houses on Combe Down. The centre cottage, with a pediment and a sun dial, was the home of Richard Jones, Ralph Allen's clerk of works. It is now known as Dial House.
 
+Historic England counts ten houses, now the odd numbers 83 to 101 Church Road. Its list entry notes the date 1729 in the central pediment, but says most of the detail looks later. It says the terrace was probably first built to one design by John Wood the Elder. It is Grade II listed.
+
 In 1780 Edmund Rack of the Bath and West of England Society wrote that ‘the entire village of Combe Down consists of 11 houses built by Ralph Allen in 1729, for his quarrymen’.
 
 ## Ralph Allen's quarries
@@ -45,3 +47,4 @@ For more about Combe Down and its history, see the [Combe Down Heritage Society]
 ## Sources
 - Combe Down Heritage Society (Prior to Now), ‘De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 to 1900’ (no longer online), quoting the 1788 conveyance, the 1841 and 1891 censuses and the Bath Chronicle
 - [Combe Down Heritage Society: History](https://combedownheritage.org.uk/combe-down/history)
+- [Historic England list entry 1395682: 83 to 101 Church Road](https://britishlistedbuildings.co.uk/101395682), via British Listed Buildings

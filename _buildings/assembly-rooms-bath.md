@@ -13,7 +13,7 @@ image_credit: "The ballroom of the Assembly Rooms. Photo: [Stephen McKay](https:
 summary: "The Assembly Rooms were designed by John Wood the Younger and built between 1769 and 1771."
 ---
 
-The Assembly Rooms were designed by John Wood the Younger and built between 1769 and 1771, just round the corner from [The Circus](/buildings/the-circus-bath/). They were the centre of fashionable Bath, with a ballroom, tea room, card room and octagon lit by great crystal chandeliers.
+The Assembly Rooms were designed by John Wood the Younger and built between 1769 and 1771, just round the corner from [The Circus](/buildings/the-circus-bath/). They were the centre of fashionable Bath, with a ballroom, tea room and octagon lit by great crystal chandeliers. They opened on 30 September 1771, and a card room was added in 1777.
 
 The building was gutted by fire in the bombing of Bath in 1942 and later restored. The National Trust has owned it since 1931, and for many years leased it to the council, who housed the Fashion Museum there.
 
@@ -22,3 +22,4 @@ The National Trust took the building back in 2023 and closed it in early 2025 to
 ## Sources
 - [National Trust: history of Bath Assembly Rooms](https://www.nationaltrust.org.uk/visit/bath-bristol/bath-assembly-rooms/history-of-bath-assembly-rooms)
 - [National Trust: Bath Assembly Rooms](https://www.nationaltrust.org.uk/visit/bath-bristol/bath-assembly-rooms/index)
+- [Historic England list entry 1394144: Assembly Rooms](https://britishlistedbuildings.co.uk/101394144), via British Listed Buildings

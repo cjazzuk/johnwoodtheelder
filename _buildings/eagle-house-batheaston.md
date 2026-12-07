@@ -26,8 +26,11 @@ Mowbray Green, writing in 1904, took a different view. He called Eagle House the
 
 Mowl and Earnshaw call the idea that John Wood the Elder lived at Eagle House a myth. The house was an older one, altered in 1724 while he was still in London, and given a new front in 1729 by an unknown local mason. All his life John Wood the Elder described himself as living in Walcot parish in Bath.
 
+Historic England takes a different view. Its list entry says the house was remodelled in 1724 and 1729 by John Wood the Elder for himself. It is Grade II* listed.
+
 John Wood the Younger, however, certainly lived here. His son Richard was baptised at Batheaston on 6 September 1773, and he died at Eagle House in June 1781. His executors advertised the house for sale later that year.
 
 ## Sources
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 72. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143–144, 272
+- [Historic England list entry 1115252: Eagle House](https://britishlistedbuildings.co.uk/101115252), via British Listed Buildings

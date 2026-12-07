@@ -28,8 +28,9 @@ The local workmen were not sure about him at first. One said that ‘Surveyors w
 
 Three more of John Wood the Elder's letters to William Brydges are in the Huntington Library in California. They are dated 12 February 1729, 7 May 1730 and 25 December 1731. The library's catalogue says they are about an estate William Brydges was buying in Bristol. We have not seen them yet. Does anyone have copies? [Please let us know](/contact/).
 
-Tyberton Court was demolished in 1952, but the church is much as John Wood the Elder left it. It was restored in 1879, when the round-headed windows were changed to lancets.
+Tyberton Court was demolished in 1952, but the church is much as John Wood the Elder left it. It was restored in 1879 (Historic England says 1880), when the round-headed windows were changed to lancets.
 
 ## Sources
 - Bruce A. Bailey, ‘William Brydges and the Rebuilding of Tyberton Church’, [Transactions of the Woolhope Naturalists’ Field Club, vol. XXXVII (1961–63), pp. 210–221](https://www.woolhopeclub.org.uk/system/files/documents/transaction/woolhope-club-transactions-volume-xxxvii-1961-1962-1963.pdf). Free to read on the Woolhope Club website. Based on John Wood the Elder’s letters to William Brydges in the Brydges papers at Hereford.
 - Letters from John Wood the Elder to William Brydges, 12 February 1728/9, 7 May 1730 and 25 December 1731, William Brydges papers, Huntington Library, San Marino, California, mssHM 75761–75763. [Catalogue on the Online Archive of California](https://oac.cdlib.org/findaid/ark:/13030/c8s18755)
+- [Historic England list entry 1348758: Church of St Mary](https://britishlistedbuildings.co.uk/101348758), via British Listed Buildings

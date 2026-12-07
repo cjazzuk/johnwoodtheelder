@@ -29,8 +29,12 @@ John Wood the Elder had two regrets about Lilliput. The first was that ‘such a
 
 He also chose the site for its view. From Lilliput, he wrote, you could see Bristol, ‘the second City of England’, with towns, villages and country houses beyond counting. He believed, wrongly, that the field it stands in, called Rogers, had been a place where the Druids burned their sacrifices.
 
+In 1802 Charles Harcourt Masters built the little castle into a much larger Gothic house, now Battlefields House. Cathryn Spence says the original building survives as its entrance hall.
+
 For more information about Lilliput Castle and Jeremiah (Jerry) Peirce check out the excellent article ‘[*For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle*](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf)’ by Cathryn Spence from [Bath History Volume XII (2011)](https://historyofbath.org/BathHistorys/BathHistorys?page=2)
 
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 234–237
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 112–113. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- [Historic England list entry 1290961: Battlefields House](https://britishlistedbuildings.co.uk/101290961), via British Listed Buildings
+- Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), chapter 8
