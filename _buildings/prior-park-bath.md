@@ -24,7 +24,9 @@ Green dates the work from about 1735 to about 1743. One of John Wood the Elder's
 
 Ralph Allen entertained many famous people at Prior Park, including Alexander Pope, Henry Fielding, Thomas Gainsborough and David Garrick. He died in 1764 and is buried at Claverton. The house was badly damaged by fire in 1836.
 
-The famous Palladian Bridge in the gardens is by Richard Jones, not John Wood. Today the house is Prior Park College and the gardens belong to the National Trust.
+In November 1741 Alexander Pope was staying with Ralph Allen, and wrote to his friend William Warburton asking him to join them: ‘Here is a library and a gallery ninety feet long to walk in, and a coach whenever you would take the air with me.’ He tells us the house was less than two miles from Bath. He does not name it, so we cannot be sure that he meant Prior Park.
+
+The famous Palladian Bridge in the gardens is by Richard Jones, not John Wood the Elder. Today the house is Prior Park College and the gardens belong to the National Trust.
 
 Also on this site: [Ralph Allen's Town House](/buildings/ralph-allen-town-house-bath/), [Ralph Allen Cottages](/buildings/ralph-allen-cottages/) and [De Montalt Place](/buildings/de-montalt-place-combe-down/), the cottages Ralph Allen built for his quarry workers.
 
@@ -33,3 +35,4 @@ Also on this site: [Ralph Allen's Town House](/buildings/ralph-allen-town-house-
 - [Wikipedia: Prior Park](https://en.wikipedia.org/wiki/Prior_Park)
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 83–100. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- [Alexander Pope to William Warburton, 12 November 1741](https://archive.org/details/worksofalexander09popeuoft), in Elwin and Courthope (eds), ‘The Works of Alexander Pope’, vol. 9, pp. 219–221, on archive.org
