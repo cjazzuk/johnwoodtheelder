@@ -26,6 +26,8 @@ Ralph Allen entertained many famous people at Prior Park, including Alexander Po
 
 In November 1741 Alexander Pope was staying with Ralph Allen, and wrote to his friend William Warburton asking him to join them: ‘Here is a library and a gallery ninety feet long to walk in, and a coach whenever you would take the air with me.’ He tells us the house was less than two miles from Bath. He does not name it, so we cannot be sure that he meant Prior Park.
 
+In February 1752 Lady Luxborough was staying in Orange Grove, and tried to tempt the poet William Shenstone to visit: ‘Would you see the fortunate and benevolent Mr. Allen, his fine house, and his stone-quarries?’ She does not name the house, but it is very likely that she meant Prior Park.
+
 The famous Palladian Bridge in the gardens is by Richard Jones, not John Wood the Elder. Today the house is Prior Park College and the gardens belong to the National Trust.
 
 Also on this site: [Ralph Allen's Town House](/buildings/ralph-allen-town-house-bath/), [Ralph Allen Cottages](/buildings/ralph-allen-cottages/) and [De Montalt Place](/buildings/de-montalt-place-combe-down/), the cottages Ralph Allen built for his quarry workers.
@@ -36,3 +38,4 @@ Also on this site: [Ralph Allen's Town House](/buildings/ralph-allen-town-house-
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 83–100. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - [Alexander Pope to William Warburton, 12 November 1741](https://archive.org/details/worksofalexander09popeuoft), in Elwin and Courthope (eds), ‘The Works of Alexander Pope’, vol. 9, pp. 219–221, on archive.org
+- [Lady Luxborough to William Shenstone, 29 February 1752](https://archive.org/details/bim_eighteenth-century_letters-written-by-the-l_luxborough-henrietta-kn_1775), in ‘Letters written by the late Right Honourable Lady Luxborough, to William Shenstone, Esq.’ (London, 1775), pp. 295–298, on archive.org
