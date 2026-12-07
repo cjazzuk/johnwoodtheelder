@@ -40,7 +40,7 @@ When John Wood the Elder died in May 1754, The Circus had only just been started
 
 His best-known work is [the Royal Crescent](/buildings/the-royal-crescent-bath/), reached from The Circus along [Brock Street](/buildings/brock-street-bath/) and built between 1767 and 1774: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
 
-Around it he laid out [Rivers Street](/buildings/rivers-street/), [Catharine Place](/buildings/catharine-place-bath/), [Russell Street](/buildings/russell-street-bath/), [Bennett Street](/buildings/bennett-street-bath/), [Alfred Street](/buildings/alfred-street-bath/) and [Miles's Buildings](/buildings/miless-buildings-bath/). His [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) became the centre of fashionable Bath. His only civic building in the city was [the Hot Bath](/buildings/the-hot-bath/), rebuilt in the 1770s.
+Around it he laid out [Rivers Street](/buildings/rivers-street/), [Catharine Place](/buildings/catharine-place-bath/), [Russell Street](/buildings/russell-street-bath/), [Alfred Street](/buildings/alfred-street-bath/) and [Miles's Buildings](/buildings/miless-buildings-bath/). His [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) became the centre of fashionable Bath. His only civic building in the city was [the Hot Bath](/buildings/the-hot-bath/), rebuilt in the 1770s.
 
 His style was plainer than his father's. Where The Circus has three orders of columns and a richly carved frieze, the Royal Crescent has a single order and very little decoration.
 
