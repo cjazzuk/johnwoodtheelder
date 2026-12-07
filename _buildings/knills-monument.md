@@ -25,7 +25,7 @@ The monument is often called the last work of John Wood the Younger. He died in 
 
 For more information, see the [World Monuments Fund's page on Knill's Monument](https://www.wmf.org/project/knill%E2%80%99s-monument).
 
-[Restoration of Knill’s Monument.](https://www.chadburnconservationarchitect.com/the-john-knill-monument)
+[Restoration of Knill’s Monument](https://web.archive.org/web/20220324053259/https://www.chadburnconservationarchitect.com/the-john-knill-monument) (archived copy).
 
 Does anyone know where John Wood the Younger's drawings for Knill’s Monument are now? [Please let us know](/contact/).
 

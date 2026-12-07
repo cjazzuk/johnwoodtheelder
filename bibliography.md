@@ -47,7 +47,7 @@ Also:
 
 **Bath History**
 - Cathryn Spence, [‘For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle’](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf), Bath History vol. XII (2011)
-- Buchanan, [‘Bath's Forgotten Gunpowder History: The Powder Mills at Woolley in the Eighteenth Century’](http://historyofbath.org/images/BathHistory/Vol%2010%20-%2005.%20Buchanan%20-%20Bath's%20Forgotten%20Gunpowder%20History%20-%20The%20Powder%20Mills%20at%20Woolley%20in%20the%20Eighteenth%20Century.pdf), Bath History vol. X
+- Buchanan, [‘Bath's Forgotten Gunpowder History: The Powder Mills at Woolley in the Eighteenth Century’](https://web.archive.org/web/20260208095348/https://historyofbath.org/images/BathHistory/Vol%2010%20-%2005.%20Buchanan%20-%20Bath%27s%20Forgotten%20Gunpowder%20History%20-%20The%20Powder%20Mills%20at%20Woolley%20in%20the%20Eighteenth%20Century.pdf), Bath History vol. X (archived copy)
 
 **The Georgian Group**
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), Georgian Group Report & Journal (1986), pp. 77–79
@@ -72,12 +72,12 @@ Also:
 ## Local history
 
 - [Combe Down Heritage Society: History](https://combedownheritage.org.uk/combe-down/history)
-- Combe Down Heritage Society (Prior to Now), [De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/)
+- Combe Down Heritage Society (Prior to Now), ‘De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 to 1900’ (no longer online)
 - [Cornish Buildings Group: Conference 2019](https://sites.google.com/site/cornishbuildingsgroup/events-2011/conference-2019)
 - [St John's Foundation: our history](https://stjohnsbath.org.uk/about/history/)
 - [Acton Castle: History of Acton Castle](https://www.actoncastle.com/history-of-acton-castle)
 - [Preternatural: Heytesbury House archive](https://preternatural.co.uk/heytesbury-house-archive/)
-- Kirsten Elliott, [‘The lost pleasures of Lyncombe’](https://thebathmagazine.co.uk/the-lost-pleasures-of-lyncombe/), The Bath Magazine
+- Kirsten Elliott, [‘The lost pleasures of Lyncombe’](https://web.archive.org/web/20211025072907/https://thebathmagazine.co.uk/the-lost-pleasures-of-lyncombe/), The Bath Magazine (archived copy)
 
 ## News and online
 
@@ -96,6 +96,6 @@ Also:
 - Penny Gay, ‘Architectural Attribution’, research paper (2020), Kresen Kernow, Redruth, ref. AD2692. On John Wood the Younger in west Cornwall.
 - Michael Coppins, [on John Wood's ‘Essay towards a Description of the City of Bath’](https://liverpooluniversitypress.co.uk/doi/abs/10.3828/library.2026.27.1.94), The Library, vol. 27 (2026)
 - Harvey Rabinowitz, [‘The Woods at Bath: Pioneers of Real Estate Development’](https://realestate.wharton.upenn.edu/working-papers/the-woods-at-bath-pioneers-of-real-estate-development/), Wharton Real Estate Center working paper
-- Bathscape, [‘John Wood's Moon Temple and other monuments of the Lansdown Plateau’](https://www.bathscape.co.uk/wp-content/uploads/2024/01/John-Woods-Moon-Temple-FINAL_2024.pdf) (2024)
+- Bathscape, [‘John Wood's Moon Temple and other monuments of the Lansdown Plateau’](https://web.archive.org/web/20240714135534/https://www.bathscape.co.uk/wp-content/uploads/2024/01/John-Woods-Moon-Temple-FINAL_2024.pdf) (2024, archived copy)
 
 Do you know of a source we have missed? [Please let us know](/contact/).

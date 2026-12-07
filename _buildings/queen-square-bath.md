@@ -30,7 +30,7 @@ The west side was not built as John Wood the Elder first planned, because he cou
 
 Green points out that the idea of making a row of houses look like one grand building was not new. Inigo Jones had done it at Covent Garden. He felt John Wood the Elder's real genius lay in planning a whole city: not just the buildings, but the way the squares and streets fit together.
 
-[St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/) and [Wood Street](/buildings/wood-street-bath/) were both part of the Queen Square development. A section of the square's original balustrade is kept at the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/?p=157), which is closed at present.
+[St Mary's Chapel](/buildings/st-marys-chapel-queen-square-bath/) and [Wood Street](/buildings/wood-street-bath/) were both part of the Queen Square development. A section of the square's original balustrade is kept at the [Museum of Bath Architecture](https://museumofbatharchitecture.org.uk/), which is closed at present.
 
 ## In John Wood the Elder's own words
 

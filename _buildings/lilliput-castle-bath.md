@@ -29,7 +29,7 @@ John Wood the Elder had two regrets about Lilliput. The first was that ‘such a
 
 He also chose the site for its view. From Lilliput, he wrote, you could see Bristol, ‘the second City of England’, with towns, villages and country houses beyond counting. He believed, wrongly, that the field it stands in, called Rogers, had been a place where the Druids burned their sacrifices.
 
-For more information about Lilliput Castle and Jeremiah (Jerry) Peirce check out the excellent article ‘[*For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle*](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf)’ by Cathryn Spence from [Bath History Volume XII - 2011](https://historyofbath.org/BathHistorys/BathHistorys?page=2)
+For more information about Lilliput Castle and Jeremiah (Jerry) Peirce check out the excellent article ‘[*For True Friends: Jerry Peirce's Patriot Whig Garden at Lilliput Castle*](https://historyofbath.org/images/BathHistory/Vol%2012%20-%2002.%20Spence%20-%20For%20True%20Friends%20-%20Jerry%20Peirce's%20Patriot%20Whig%20Garden%20at%20Lilliput%20Castle.pdf)’ by Cathryn Spence from [Bath History Volume XII (2011)](https://historyofbath.org/BathHistorys/BathHistorys?page=2)
 
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 234–237

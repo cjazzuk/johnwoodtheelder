@@ -40,8 +40,8 @@ No. 5 was the home of a Mr Steart, probably George Steart of De Montalt Mill, th
 
 By 1891 the residents included a pharmaceutical chemist, a cabinet maker and several widows and single ladies. The cottages built for quarrymen had become respectable middle-class homes.
 
-For much more about the people who lived here, see [De Montalt Place 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/) on the Prior to Now website, and the [Combe Down Heritage Society](https://combedownheritage.org.uk/combe-down/history).
+For more about Combe Down and its history, see the [Combe Down Heritage Society](https://combedownheritage.org.uk/combe-down/history).
 
 ## Sources
-- Combe Down Heritage Society (Prior to Now), [De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 – 1900](https://www.combedown.org/de-montalt-place-1729-1900/), quoting the 1788 conveyance, the 1841 and 1891 censuses and the Bath Chronicle
+- Combe Down Heritage Society (Prior to Now), ‘De Montalt Place, earliest, innovative homes for quarrymen on Combe Down, from 1729 to 1900’ (no longer online), quoting the 1788 conveyance, the 1841 and 1891 censuses and the Bath Chronicle
 - [Combe Down Heritage Society: History](https://combedownheritage.org.uk/combe-down/history)

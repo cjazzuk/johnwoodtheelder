@@ -19,7 +19,7 @@ On 23 January 1727 John Wood the Elder signed a contract with the Duke to rebuil
 
 Between October 1726 and November 1737 the Duke, or his secretary, wrote more than a hundred letters to John Wood the Elder. Only the Duke's side survives. He was a demanding and often angry client. He complained about the mortar, the thickness of the walls and the smell from the water closets.
 
-Yet he kept employing him. In October 1727 he asked the new Mayor of Bath to protect "Mr Wood who is employed by me as Architect of my Buildings at Bath". In 1728 he recommended him to his cousin William Brydges at [Tyberton](/buildings/church-of-st-mary-tyberton/) as "an able and honest man". In December 1734 he agreed to stand godfather to John Wood the Elder's new baby daughter.
+Yet he kept employing him. In October 1727 he asked the new Mayor of Bath to protect ‘Mr Wood who is employed by me as Architect of my Buildings at Bath’. In 1728 he recommended him to his cousin William Brydges at [Tyberton](/buildings/church-of-st-mary-tyberton/) as ‘an able and honest man’. In December 1734 he agreed to stand godfather to John Wood the Elder's new baby daughter.
 
 Read the whole story in our article [The Duke and the Architect](/articles/the-duke-and-the-architect/). There is a list of every letter, with links to the letterbook pages, on [The Chandos letters](/chandos-letters/).
 

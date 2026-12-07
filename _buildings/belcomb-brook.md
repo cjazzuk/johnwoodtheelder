@@ -25,7 +25,7 @@ Belcomb Brook, Bradford on Avon (known today as Belcombe Court) was designed by 
 >
 > **The two Ends of Belcomb-Brook-Villa the one fronting to the Eastward, the other to the Westward, are finished with Pediments, or Footments to the Roof of the Building…**
 
-John Wood the Elder tells us more about the owner. Francis Yerbury was a clothier, and his house was built onto his workshops, using the water of Belcomb Brook for the cloth trade. Wood says the ladies of the Sultan's court in Constantinople wore a fine cloth made by Yerbury, ‘and only him’, for their robes of state.
+John Wood the Elder tells us more about the owner. Francis Yerbury was a clothier, and his house was built onto his workshops, using the water of Belcomb Brook for the cloth trade. John Wood the Elder says the ladies of the Sultan's court in Constantinople wore a fine cloth made by Yerbury, ‘and only him’, for their robes of state.
 
 Some years later Yerbury had his mason build a little round temple in the garden, with eight Doric columns and a domed roof. John Wood the Elder compared it to the ancient temple at Delphi, though he thought the mason had got the proportions wrong. He also believed the site had once been sacred to the ancient British god Belenus.
 

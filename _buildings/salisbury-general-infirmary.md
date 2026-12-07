@@ -17,15 +17,15 @@ summary: "Salisbury General Infirmary on Fisherton Street was built between 1767
 
 Salisbury General Infirmary on Fisherton Street was built between 1767 and 1771 from designs by John Wood the Younger.
 
-The Infirmary was a charity hospital for the county of Wiltshire. Its first large gift was £500 left by the first Lord Feversham to "the first Infirmary that shall be erected in the County of Wiltshire". A meeting in the autumn of 1766 set up the charity, with the Earl of Pembroke as Visitor and the Earl of Radnor as President.
+The Infirmary was a charity hospital for the county of Wiltshire. Its first large gift was £500 left by the first Lord Feversham to ‘the first Infirmary that shall be erected in the County of Wiltshire’. A meeting in the autumn of 1766 set up the charity, with the Earl of Pembroke as Visitor and the Earl of Radnor as President.
 
-The governors bought land at Fisherton Anger, "near the city of New Sarum". They fitted up the cottages already standing on the land, and the first patients were admitted there on Saturday 2 May 1767.
+The governors bought land at Fisherton Anger, ‘near the city of New Sarum’. They fitted up the cottages already standing on the land, and the first patients were admitted there on Saturday 2 May 1767.
 
-In the summer of 1767 a committee met "to fix on a plan for building the Infirmary". John Wood the Younger was asked to design a hospital of four storeys with 120 beds. The foundation stone was laid within ten weeks. We don't know the exact date.
+In the summer of 1767 a committee met ‘to fix on a plan for building the Infirmary’. John Wood the Younger was asked to design a hospital of four storeys with 120 beds. The foundation stone was laid within ten weeks. We don't know the exact date.
 
-Building was slow. In 1768 the governors advertised for "800,000 or any smaller number of bricks". The report for 1769 blamed "the great scarcity of bricks" for the delay. The report for 1771 congratulated the subscribers "on the new Infirmary being completely finished for the reception of patients".
+Building was slow. In 1768 the governors advertised for ‘800,000 or any smaller number of bricks’. The report for 1769 blamed ‘the great scarcity of bricks’ for the delay. The report for 1771 congratulated the subscribers ‘on the new Infirmary being completely finished for the reception of patients’.
 
-The building is a square block of red brick, four storeys high and seven windows wide. A stone frieze across the front reads "General Infirmary supported by voluntary Contribution 1767". This is the year the charity first took in patients, not the year the building was finished. The doorway has stone Doric columns and an open pediment. Sir John Summerson described it as "a square mass with a central light well, a crenulate parapet".
+The building is a square block of red brick, four storeys high and seven windows wide. A stone frieze across the front reads ‘General Infirmary supported by voluntary Contribution 1767’. This is the year the charity first took in patients, not the year the building was finished. The doorway has stone Doric columns and an open pediment. Sir John Summerson described it as ‘a square mass with a central light well, a crenulate parapet’.
 
 The Infirmary was enlarged many times. Wings were added on either side in the 1840s and in 1869. Historic England dates them 1845 and 1869, while the hospital's own history gives 1847 and 1870. A clock tower was built on Fisherton Street in 1892.
 

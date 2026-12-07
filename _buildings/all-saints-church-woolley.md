@@ -15,7 +15,7 @@ summary: "All Saints Church, Woolley, four miles north west of Bath, was built i
 
 All Saints Church, Woolley, four miles north west of Bath, was built in 1761 by John Wood the Younger on the site of an earlier chapel. It was paid for by Mrs Elizabeth Parkin who was the owner of the nearby gunpowder factory in Woolley.
 
-[For more information about the Gunpowder Factory](http://historyofbath.org/images/BathHistory/Vol%2010%20-%2005.%20Buchanan%20-%20Bath's%20Forgotten%20Gunpowder%20History%20-%20The%20Powder%20Mills%20at%20Woolley%20in%20the%20Eighteenth%20Century.pdf)
+[For more information about the Gunpowder Factory](https://web.archive.org/web/20260208095348/https://historyofbath.org/images/BathHistory/Vol%2010%20-%2005.%20Buchanan%20-%20Bath%27s%20Forgotten%20Gunpowder%20History%20-%20The%20Powder%20Mills%20at%20Woolley%20in%20the%20Eighteenth%20Century.pdf) (archived copy)
 
 It is also the final resting place of Admiral Puget who surveyed Puget Sound in the Pacific North West America near Seattle that bears his name.
 

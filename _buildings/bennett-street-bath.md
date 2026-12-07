@@ -17,4 +17,4 @@ summary: "Bennett Street, Bath was designed by John Wood the Younger and built b
 
 Bennett Street, Bath was designed by John Wood the Younger and built between 1770 and 1776. It leads to The Circus.
 
-Does anyone have more information about John Wood the Youngers design for Bennett Street, Bath. [Please let us know](/contact/).
+Does anyone have more information about John Wood the Younger's design for Bennett Street, Bath? [Please let us know](/contact/).
