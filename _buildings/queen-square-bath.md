@@ -48,6 +48,8 @@ The north, east and west sides were meant to look like ‘a Palace of five hundr
 
 The obelisk was begun on 10 November 1738. It was 70 feet high and ended in a sharp point, because ancient writers said that an obelisk stood for ‘a Ray of the Sun’. Beau Nash put it up in honour of the Prince and Princess of Wales.
 
+In another book, his ‘Description of the Exchange of Bristol’ (1743), John Wood the Elder mentions that he had one of Mr Creed’s new fire pumps fitted to the well of ‘my own House, in Queen-Square in Bath’. If a fire broke out nearby, the water could be pumped straight out through a leather pipe.
+
 2028 will be 300 years since work started on Queen Square.
 
 ## ‘Mr. Wood, the architect’
@@ -62,6 +64,7 @@ Smollett came back to Bath in his novel ‘The Expedition of Humphry Clinker’ 
 
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343–348
+- John Wood, [‘A Description of the Exchange of Bristol’](https://archive.org/details/bim_eighteenth-century_a-description-of-the-exc_wood-john_1743) (Bath, 1743), p. 16, on archive.org
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), The Georgian Group Report & Journal (1986), pp. 77–79
 - [Historic England list entry 1394551 (Francis Hotel)](https://historicengland.org.uk/listing/the-list/list-entry/1394551)
 - [Wikipedia: Queen Square, Bath](https://en.wikipedia.org/wiki/Queen_Square,_Bath)
