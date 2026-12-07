@@ -2,7 +2,7 @@
 title: "The Royal Crescent, Bath"
 architect: younger
 architect_text: "John Wood the Younger"
-date_text: "1767-74"
+date_text: "1767-75"
 year: 1767
 kind: building
 lat: 51.387222
@@ -12,16 +12,18 @@ w3w: "paint.impose.pines"
 image: /assets/img/royal-crescent-eaa0cb84.jpg
 image_alt: "The Royal Crescent, Bath"
 image_credit: "The Royal Crescent, Bath (Photo: [Chris Bertram](https://www.flickr.com/photos/chrisbertram/1950772580/), via Flickr, [CC BY-NC-ND 2.0](https://creativecommons.org/licenses/by-nc-nd/2.0/))"
-summary: "The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1774. It is a sweeping crescent of 30 houses."
+summary: "The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1775. It is a sweeping crescent of 30 houses."
 ---
 
-The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1774. It is a sweeping crescent of 30 terraced houses. It was the first crescent of terraced houses to be built.
+The Royal Crescent, Bath was designed by John Wood the Younger and built between 1767 and 1775. It is a sweeping crescent of 30 terraced houses. It was the first crescent of terraced houses to be built.
 
-The land was bought from Sir Benet Garrard in December 1766. The crescent is 500 feet long, with 114 Ionic columns above a rusticated ground floor, and it looks out over the parkland in front: ‘rus in urbe’, the country in the city. It was originally just called ‘The Crescent’. It is said that ‘Royal’ was added at the end of the 18th century after Prince Frederick, Duke of York, stayed there.
+The land was bought from Sir Benet Garrard in December 1766. The crescent is 500 feet long, with 114 Ionic columns above a rusticated ground floor, and it looks out over the parkland in front: ‘rus in urbe’, the country in the city. It was originally just called ‘The Crescent’. It is said that ‘Royal’ was added at the end of the 18th century after Prince Frederick, Duke of York, stayed there. The diarist Mrs Philip Lybbe Powys was in Bath when the Duke and Duchess of York arrived on 26 November 1796. She says they came to ‘their House in the Crescent the Center one, which they have just purchased’, and the Prince of Wales visited them the next day.
 
 Mowbray Green points out that the Royal Crescent is not part of a circle but an ellipse on plan, about 538 feet along its long axis. The central house is marked out by two sets of paired columns.
 
 John Wood the Younger only designed the front. Each buyer bought a length of the façade and then employed their own builder to put a house behind it. That is why the back of the Royal Crescent is a mix of different roof heights and windows, known in Bath as ‘Queen Anne fronts and Mary-Anne backs’.
+
+The front was another matter. Each builder’s lease bound them to build the front exactly to John Wood the Younger’s design, and said that once it was finished it ‘shall not...at any time or times afterwards be ever altered or varied’.
 
 Thomas Brock, Town Clerk of Chester, was John Wood the Younger’s partner in the development, and [Brock Street](/buildings/brock-street-bath/) is named after him. His sister Elizabeth was married to John Wood the Younger. Henry Sandford rented No. 1 from 1776 to 1796. It is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
 
@@ -55,7 +57,7 @@ Horace Walpole tells a story about him. He says that Hamilton, at 83, wanted som
 
 ## Later history
 
-Nos. 2 and 17 were gutted by incendiary bombs in 1942. After the war the council considered turning the Royal Crescent into offices, but the plans came to nothing. The whole crescent was listed Grade I in 1950.
+Nos. 2 and 17 were gutted by incendiary bombs in 1942. In 1945 Patrick Abercrombie’s ‘A Plan for Bath’ proposed turning the central sixteen houses into a civic centre for the city, with a new Council Chamber built behind them on the site of the mews. The main road through Bath would have become a dual carriageway along Julian Road, just behind the Crescent. Thousands of people came to see the plans at the Victoria Art Gallery, and one letter to the Bath Chronicle called the Crescent scheme ‘outrageous’. When the council adopted a smaller version of the plan in October 1945, the civic centre was one of the first parts to be dropped. The whole crescent was listed Grade I in 1950.
 
 For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.org.uk/).
 
@@ -71,4 +73,6 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), pp. 328–329, on archive.org
 - [No. 1 Royal Crescent museum: history of the house](https://no1royalcrescent.org.uk/about/history/)
 - [Jane Austen to Cassandra Austen, 8 April 1805](https://archive.org/details/in.ernet.dli.2015.173839), in W. and R. A. Austen-Leigh, ‘Jane Austen: Her Life and Letters’ (1913), pp. 183, on archive.org
+- Katharine Wall, [‘The Crescent as it Might Have Been’](https://historyofbath.org/images/BathHistory/Vol%2011%20-%2002.%20Wall%20-%20The%20Crescent%20as%20it%20Might%20Have%20Been.pdf), ‘Bath History’ vol. XI (2009), pp. 31–36
+- Stephen Powys Marks, [‘The Journals of Mrs Philip Lybbe Powys (1738–1817): A Half Century of Visits to Bath’](https://historyofbath.org/images/BathHistory/Vol%2009%20-%2002.%20Marks%20-%20The%20Journals%20of%20Mrs%20Philip%20Lybbe%20Powys%20%281738-1817%29%2C%20A%20Half%20Century%20of%20Visits%20to%20Bath.pdf), ‘Bath History’ vol. IX (2002), p. 37
 - [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 68, on archive.org

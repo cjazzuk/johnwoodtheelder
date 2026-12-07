@@ -48,6 +48,12 @@ The writer Elizabeth Montagu often visited Bath, and her letters mention The Cir
 
 She later took houses in The Circus and the Royal Crescent, and she did not think much of the inside of them. In a letter to Mary Robinson she wrote: ‘I always take the largest that can be got in the Circus or Crescent, & on ye outside it appears a good stone Edifice, on ye inside a nest of boxes, in which I should be stifled if the Masonry was not so bad as to admit winds at many places.’
 
+## Nine houses in 1759
+
+Caroline Girle, who later became Mrs Philip Lybbe Powys, kept journals of her travels. She came to Bath in August 1759 and found it ‘infinitely improv’d by the building ye Circus, and ye noble street by which tis approach’d from ye Square’. But it was going slowly: ‘they seem to fear ye formers ever being finish’d its progress is so extremely slow 9 houses only are yet erect’d.’
+
+She still liked what she saw. The finished houses gave ‘an idea of ye elegance of ye Whole they being in a magnificent taste in ye Doric Ionic and Corinthian orders, and indeed tis so fine a design twou’d be great pity if it fail’d in ye execution’. The nine houses were in the south-west section, between Gay Street and Brock Street. Her father died in July 1761, just after buying a house in The Circus.
+
 ## ‘A pretty bauble’
 
 Tobias Smollett’s comic novel ‘The Expedition of Humphry Clinker’ came out in 1771. It is written as letters between the members of a Welsh family on a tour of Britain, and in one of them the grumpy Matthew Bramble walks round Bath’s new buildings. He was not kind about The Circus: ‘The Circus is a pretty bauble; contrived for shew, and looks like Vespasian’s amphitheatre turned outside in.’
@@ -77,3 +83,4 @@ He does not name the buildings, so we cannot be sure that he meant The Circus, w
 - [Horace Walpole to Henry Seymour Conway, 2 October 1766](https://archive.org/details/lettersofhoracew78walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 7, pp. 45–46, on archive.org
 - William T. Whitley, ‘Thomas Gainsborough’ (1915), pp. 32–34 and 385. [Free to read on archive.org](https://archive.org/details/thomasgainsborou00whit)
 - [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, pp. 66–68 and 93, on archive.org
+- Stephen Powys Marks, [‘The Journals of Mrs Philip Lybbe Powys (1738–1817): A Half Century of Visits to Bath’](https://historyofbath.org/images/BathHistory/Vol%2009%20-%2002.%20Marks%20-%20The%20Journals%20of%20Mrs%20Philip%20Lybbe%20Powys%20%281738-1817%29%2C%20A%20Half%20Century%20of%20Visits%20to%20Bath.pdf), ‘Bath History’ vol. IX (2002), pp. 28–33

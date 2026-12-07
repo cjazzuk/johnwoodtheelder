@@ -20,8 +20,16 @@ Mowbray Green thought it ‘one of the most artistic productions of its kind dur
 
 The plan has some surprises. It shows the west side of Queen Square as John Wood the Elder first designed it, not as it was built, because the plan was published before the work was finished. At the top of George Street it shows an assembly room called the ‘Fives Court’, 100 feet long, 40 feet wide and 40 feet high.
 
+## ‘Dr Jones’s map’
+
+John Wood the Elder also printed an older view of Bath in his ‘Essay towards a Description of Bath’. In the first edition (1742) he credited it to a description of 1634. In the second edition (1749) he called it the map published by Dr John Jones in 1572, which would have made it the earliest map of the city.
+
+It is not. Dr Jones’s book has no map, and the plan is the same as the one published by Johnson in 1634, which was itself taken from John Speed’s map. It even shows Bellot’s Hospital, which was not founded until 1609. The Victorian historian Emanuel Green accused John Wood the Elder of altering the plan on purpose to make it look older. Stephen Bird, writing in ‘Bath History’, allows that it might have been a mistake, but thinks Green’s case ‘a strong one’.
+
 [View the plan at full size](/assets/img/a-plan-of-the-city-of-bath-16660044.jpeg) (2,000 pixels wide, 1 MB).
 
 ## Sources
 - John Wood, [‘An Essay towards a Description of Bath’](https://archive.org/details/bim_eighteenth-century_an-essay-towards-a-descr_wood-john_1749_2), second edition (1749), vol. 2, advertisement at the end of the book, on archive.org
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), p. 77. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Stephen Bird, [‘The Earliest Maps of Bath’](https://historyofbath.org/images/BathHistory/Vol%2001%20-%2005.%20Bird%20-%20The%20Earliest%20Maps%20of%20Bath.pdf), ‘Bath History’ vol. I (1986), pp. 144–146
+- Elizabeth Bishop, [‘Bath’s Second Guildhall, c.1630 to 1776’](https://historyofbath.org/images/BathHistory/Vol%2010%20-%2004.%20Bishop%20-%20Bath%27s%20Second%20Guildhall%2C%20c.1630%20to%201776.pdf), ‘Bath History’ vol. X (2005)

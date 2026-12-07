@@ -19,7 +19,7 @@ Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of
 - **Lived:** [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758, then [Eagle House, Batheaston](/buildings/eagle-house-batheaston/) by 1773
 - **Died:** 16 June 1781 at Eagle House, aged 53
 - **Buried:** St Mary's Church, Swainswick, 24 June 1781
-- **Main works in Bath:** completed [The Circus](/buildings/the-circus-bath/) and [Gay Street](/buildings/gay-street-bath/); [Brock Street](/buildings/brock-street-bath/) (1763–70), the [Royal Crescent](/buildings/the-royal-crescent-bath/) (1767–74), the [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) and the [Hot Bath](/buildings/the-hot-bath/) (1775–78)
+- **Main works in Bath:** completed [The Circus](/buildings/the-circus-bath/) and [Gay Street](/buildings/gay-street-bath/); [Brock Street](/buildings/brock-street-bath/) (1763–70), the [Royal Crescent](/buildings/the-royal-crescent-bath/) (1767–75), the [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) and the [Hot Bath](/buildings/the-hot-bath/) (1775–78)
 - **Beyond Bath:** [Buckland House](/buildings/buckland-house-oxfordshire/), Oxfordshire (1757), [Salisbury General Infirmary](/buildings/salisbury-general-infirmary/) (1767–71) and [Hardenhuish church](/buildings/church-of-st-nicholas-hardenhuish-chippenham/) (1779)
 - **Book:** ‘A Series of Plans for Cottages or Habitations of the Labourer’ (1781)
 - **Father:** [John Wood the Elder](/john-wood-the-elder/)
@@ -28,7 +28,9 @@ Read about his father, [John Wood the Elder](/john-wood-the-elder/). See [all of
 
 John Wood the Younger was born in February 1728, soon after his father settled in Bath, and was baptised in Bath Abbey. He was trained by his father and worked with him on his projects.
 
-From 1750 to 1754 he lived mostly in Liverpool, supervising the building of his father's Exchange, now [Liverpool Town Hall](/buildings/liverpool-town-hall/). While he was there he joined a sociable club called the Ugly Face Club.
+In the early 1750s he spent long periods in Liverpool, supervising the building of his father's Exchange, now [Liverpool Town Hall](/buildings/liverpool-town-hall/). His father had agreed to leave him there ‘during the summer seasons’. Father and son were both made Freemen of Liverpool in July 1749: John Wood the Elder as ‘Architeckt’ and his son as ‘Gentleman’.
+
+Liverpool had a sociable club called the Ugly Face Club. In July 1751 it described a new member, John Wood ‘of Liverpool, Architect’, as having ‘A stone colour’d Complexion. A Dimple in his Attick Story. The Pilasters of his face fluted, Tortoise ey’d, a prominent Nose, Wild Grin, a face altogether resembling a badger’. This has usually been taken to be John Wood the Younger. David Wilson has argued that it was more likely his father, because the club's accounts suggest the new member was already married, and the son did not marry until 1752.
 
 In 1752 or early 1753 he married Elizabeth Brock, daughter of Richard and Mary Brock of Bostock Hall in Cheshire. Her brother Thomas Brock, Town Clerk of Chester, gave his name to [Brock Street](/buildings/brock-street-bath/) and was the first resident of No. 1 Royal Crescent.
 
@@ -38,7 +40,7 @@ When John Wood the Elder died in May 1754, The Circus had only just been started
 
 ## The Royal Crescent and upper Bath
 
-His best-known work is [the Royal Crescent](/buildings/the-royal-crescent-bath/), reached from The Circus along [Brock Street](/buildings/brock-street-bath/) and built between 1767 and 1774: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
+His best-known work is [the Royal Crescent](/buildings/the-royal-crescent-bath/), reached from The Circus along [Brock Street](/buildings/brock-street-bath/) and built between 1767 and 1775: the first crescent of terraced houses ever built, looking out over open parkland instead of in on itself.
 
 Around it he laid out [Rivers Street](/buildings/rivers-street/), [Catharine Place](/buildings/catharine-place-bath/), [Russell Street](/buildings/russell-street-bath/), [Alfred Street](/buildings/alfred-street-bath/) and [Miles's Buildings](/buildings/miless-buildings-bath/). His [Assembly Rooms](/buildings/assembly-rooms-bath/) (1769–71) became the centre of fashionable Bath. His only civic building in the city was [the Hot Bath](/buildings/the-hot-bath/), rebuilt in the 1770s.
 
@@ -70,4 +72,5 @@ See all the buildings in date order on our [timeline](/timeline/), or follow our
 - Stanley A. Harris, ‘Sarah Clayton’s Letter and John Wood of Bath’, Transactions of the Historic Society of Lancashire and Cheshire, vol. 100 (1948)
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143, 244, 272
+- David Wilson, [‘A rare portrait of the architect and town planner of Bath, John Wood the elder (1704–54)’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGJ_2015_04_Wilson.pdf), ‘The Georgian Group Journal’ vol. XXIII (2015), pp. 57–59
 - [Wikipedia: John Wood, the Younger](https://en.wikipedia.org/wiki/John_Wood,_the_Younger)
