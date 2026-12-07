@@ -29,7 +29,12 @@ In the autumn of 1760 Mary Delany and her husband, the Dean, stayed on the South
 
 We think ‘Mr. Allen’ was [Ralph Allen](/people/ralph-allen/), although she does not give his first name. She does not say which house it was. Does anyone have more information about Mrs. Brotherton or Mrs. Davis? [Please let us know](/contact/).
 
+## Fanny Burney’s view
+
+The novelist Fanny Burney came to Bath in April 1780 with her friends Mr. and Mrs. Thrale. Mr. Thrale hired ‘a house at the left corner’ of the South Parade, and Burney was delighted: ‘we have meadows, hills, [Prior Park](/buildings/prior-park-bath/), “the soft-flowing Avon”—whatever Nature has to offer, I think, always in our view.’
+
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)
 - [Mrs Delany to Mrs Dewes, 2 November 1760](https://archive.org/details/autobiographycor03delauoft), in Lady Llanover (ed.), ‘The Autobiography and Correspondence of Mary Granville, Mrs. Delany’, first series, vol. 3 (1861), p. 608, on archive.org
+- [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), p. 327, on archive.org

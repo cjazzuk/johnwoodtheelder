@@ -31,6 +31,12 @@ The writer Elizabeth Montagu came to Bath in April 1779 to take the waters. Ther
 
 She described it to her friend Elizabeth Carter: ‘Immediately before the Houses there is a large space paved with ye Bathstone beyond there is a beautiful green lawn fenced by an Iron rail where sheep are feeding & to this enclosure ye Inhabitants of the Crescent have a key so that it serves as a general garden for walking.’
 
+## Fanny Burney’s walk
+
+The novelist Fanny Burney walked all over Bath one morning in April 1780. She admired ‘the beautiful Circus’ and ‘the exquisite Crescent, which, to all the excellence of architecture that adorns the Circus, adds all the delights of nature that beautify the Parades’.
+
+Not everyone found the Crescent comfortable. A few days earlier she had met a young clergyman with a house there, who complained that the wind ‘blew in a manner really frightful!’
+
 ## Charles Hamilton at No. 14
 
 Charles Hamilton, who created the wonderful gardens at Painshill in Surrey, retired to Bath and had a house at No. 14. The Royal Crescent Society has published part of his contract of 21 June 1773 with the builder Sam Kirkham. He also made a garden on the slope behind the Crescent.
@@ -52,3 +58,4 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Elizabeth Montagu to Elizabeth Carter, 9 May 1779](https://emco.swansea.ac.uk/emco/letter-view/3398/), Elizabeth Montagu Correspondence Online
 - Monica E. Baly, [‘The Royal Crescent in the Nineteenth Century’](http://www.royalcrescentbath.co.uk/HistoryRoyalCrescent%202.htm) and [‘Who was the Hon. Charles Hamilton?’](http://royalcrescentbath.co.uk/HistoryRCPeople.htm), Royal Crescent Society
 - [Horace Walpole to the Countess of Upper Ossory, 28 September 1786](https://archive.org/details/lettersofhoracew1314walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 13, p. 407, on archive.org
+- [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), pp. 328–329, on archive.org
