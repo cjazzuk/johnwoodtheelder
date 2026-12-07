@@ -37,6 +37,10 @@ The novelist Fanny Burney walked all over Bath one morning in April 1780. She ad
 
 Not everyone found the Crescent comfortable. A few days earlier she had met a young clergyman with a house there, who complained that the wind ‘blew in a manner really frightful!’
 
+## Jane Austen in the Crescent
+
+Jane Austen walked in the Crescent while she was living in [Gay Street](/buildings/gay-street-bath/). On 8 April 1805 she wrote to her sister Cassandra: ‘We did not walk long in the Crescent yesterday. It was hot and not crowded enough; so we went into the field’.
+
 ## Charles Hamilton at No. 14
 
 Charles Hamilton, who created the wonderful gardens at Painshill in Surrey, retired to Bath and had a house at No. 14. The Royal Crescent Society has published part of his contract of 21 June 1773 with the builder Sam Kirkham. He also made a garden on the slope behind the Crescent.
@@ -60,3 +64,4 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Horace Walpole to the Countess of Upper Ossory, 28 September 1786](https://archive.org/details/lettersofhoracew1314walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 13, p. 407, on archive.org
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), pp. 328–329, on archive.org
 - [No. 1 Royal Crescent museum: history of the house](https://no1royalcrescent.org.uk/about/history/)
+- [Jane Austen to Cassandra Austen, 8 April 1805](https://archive.org/details/in.ernet.dli.2015.173839), in W. and R. A. Austen-Leigh, ‘Jane Austen: Her Life and Letters’ (1913), pp. 183, on archive.org
