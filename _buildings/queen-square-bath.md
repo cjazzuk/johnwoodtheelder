@@ -44,6 +44,16 @@ He measured the finished square at 316 feet from north to south and 306 feet fro
 
 2028 will be 300 years since work started on Queen Square.
 
+## ‘Mr. Wood, the architect’
+
+The novelist and doctor Tobias Smollett wrote about John Wood the Elder by name in 1752, two years before he died. In ‘An Essay on the External Use of Water’ he attacked the Corporation of Bath for neglecting the baths, and said that how little could be expected of them ‘might have been guessed by their conduct to Mr. Wood, the architect, to whose extraordinary genius they are indebted for a great part of the trade and beauty of the place: yet they have industriously opposed his best designs, which, had they been executed, would have rendered Bath, in point of elegant architecture, the admiration of the whole World.’
+
+It is one of the few tributes to John Wood the Elder written in his lifetime.
+
+## Matthew Bramble’s view
+
+Smollett came back to Bath in his novel ‘The Expedition of Humphry Clinker’ (1771). His grumpy character Matthew Bramble walks round the new buildings and finds that the Square, ‘though irregular, is, on the whole, pretty well laid out, spacious, open, and airy; and, in my opinion, by far the most wholesome and agreeable situation in Bath, especially the upper side of it’. But he says the ways into it are ‘mean, dirty, dangerous, and indirect’, and that invalids were carried to the baths through the yard of an inn.
+
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III pp. 240–246, 343
 - Donal Channer, [‘The New Staircase at No. 15 Queen Square, Bath’](https://georgiangroup.org.uk/wp-content/uploads/2020/10/GGRJ_1986_04_Channer_0001.pdf), The Georgian Group Report & Journal (1986), pp. 77–79
@@ -53,3 +63,5 @@ He measured the finished square at 316 feet from north to south and 306 feet fro
 - [Wikipedia: Buildings and architecture of Bath](https://en.wikipedia.org/wiki/Buildings_and_architecture_of_Bath)
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 37, 57–60. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 77, 143, 278
+- [T. Smollett, ‘An Essay on the External Use of Water’](https://archive.org/details/bim_eighteenth-century_an-essay-on-the-external_smollett-tobias-george_1752) (London, 1752), p. 39, on archive.org
+- [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 65, on archive.org

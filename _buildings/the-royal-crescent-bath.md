@@ -25,6 +25,12 @@ John Wood the Younger only designed the front. Each buyer bought a length of the
 
 Thomas Brock, Town Clerk of Chester, was John Wood the Younger’s partner in the development, and [Brock Street](/buildings/brock-street-bath/) is named after him. His sister Elizabeth was married to John Wood the Younger. Henry Sandford rented No. 1 from 1776 to 1796. It is now a museum showing how a Georgian town house was lived in, and Nos. 15 and 16 are the Royal Crescent Hotel.
 
+## ‘We shall probably have a Star’
+
+When the Crescent was still only a plan, Tobias Smollett made fun of it in his novel ‘The Expedition of Humphry Clinker’ (1771). His character Matthew Bramble writes: ‘The same artist who planned the Circus, has likewise projected a Crescent; when that is finished, we shall probably have a Star; and those who are living thirty years hence, may, perhaps, see all the signs of the Zodiac exhibited in architecture at Bath.’ He did admit that these designs, ‘however fantastical’, showed ‘some ingenuity and knowledge in the architect’.
+
+Bramble was wrong about one thing. John Wood the Elder planned [The Circus](/buildings/the-circus-bath/), but the Crescent was designed by his son, John Wood the Younger.
+
 ## Elizabeth Montagu at the Crescent
 
 The writer Elizabeth Montagu came to Bath in April 1779 to take the waters. There was no house to be had in the Crescent, so she took one in [The Circus](/buildings/the-circus-bath/), and moved to the Crescent in May. She told her friend Leonard Smelt: ‘I think the Crescent is the pleasantest situation, as well as the most beautiful in its form, of any thing I ever beheld.’
@@ -65,3 +71,4 @@ For more information visit [No. 1 Royal Crescent](https://www.no1royalcrescent.o
 - [Fanny Burney’s diary, April 1780](https://archive.org/details/diaryandletterso028909mbp), in Austin Dobson (ed.), ‘Diary and Letters of Madame D’Arblay’, vol. 1 (1904), pp. 328–329, on archive.org
 - [No. 1 Royal Crescent museum: history of the house](https://no1royalcrescent.org.uk/about/history/)
 - [Jane Austen to Cassandra Austen, 8 April 1805](https://archive.org/details/in.ernet.dli.2015.173839), in W. and R. A. Austen-Leigh, ‘Jane Austen: Her Life and Letters’ (1913), pp. 183, on archive.org
+- [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 68, on archive.org

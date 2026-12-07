@@ -36,6 +36,10 @@ The house ‘proved so very successful’, says John Wood the Elder, that the fi
 
 In November 1734 Lord Chesterfield sent the Countess of Suffolk a comic diary of the week in Bath. On 27 October ‘the usual tea-table met at Lyndsey’s’. His friend Mr. Herbert ‘laughed his way through the girls, out of the long room into the little one’, where he played cards till he swore. On 30 October ‘Nash gave a ball at Lyndsey’s’. This was Beau Nash, the Master of Ceremonies.
 
+## A tea party at Wiltshire’s
+
+Tobias Smollett set a scene at Wiltshire’s in his novel ‘The Expedition of Humphry Clinker’ (1771). A young man who has just come into a fortune gives ‘a general tea-drinking’ at ‘Wiltshire’s room’, with sweetmeats on every table that no one may touch until a bell is rung. When it rings, the company rush at the tables and the room is ‘instantly in commotion’. Matthew Bramble and his friend, the actor James Quin, watch it all from the music gallery.
+
 ## Later history
 
 The house was enlarged several times, the last time in 1748. By then it had an ante-chamber, a ball room 87 feet long and 30 feet wide, a card room and a concert room.
@@ -52,3 +56,4 @@ Does anyone have a picture or drawing of Lindsey’s Assembly House? [Please let
 - [Lord Chesterfield to the Countess of Suffolk, 2 November 1734](https://archive.org/details/lettersofphilipd02chesiala), in John Bradshaw (ed.), ‘The Letters of Philip Dormer Stanhope, Earl of Chesterfield’ (1892), vol. 2, pp. 742–745, on archive.org
 - [Historic England list entry 1395816: 16, 17 and 18 York Street](https://historicengland.org.uk/listing/the-list/list-entry/1395816)
 - [Historic England list entry 1395333: 7 and 8 Terrace Walk](https://historicengland.org.uk/listing/the-list/list-entry/1395333)
+- [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, p. 104, on archive.org

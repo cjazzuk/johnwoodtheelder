@@ -48,6 +48,16 @@ The writer Elizabeth Montagu often visited Bath, and her letters mention The Cir
 
 She later took houses in The Circus and the Royal Crescent, and she did not think much of the inside of them. In a letter to Mary Robinson she wrote: ‘I always take the largest that can be got in the Circus or Crescent, & on ye outside it appears a good stone Edifice, on ye inside a nest of boxes, in which I should be stifled if the Masonry was not so bad as to admit winds at many places.’
 
+## ‘A pretty bauble’
+
+Tobias Smollett’s comic novel ‘The Expedition of Humphry Clinker’ came out in 1771. It is written as letters between the members of a Welsh family on a tour of Britain, and in one of them the grumpy Matthew Bramble walks round Bath’s new buildings. He was not kind about The Circus: ‘The Circus is a pretty bauble; contrived for shew, and looks like Vespasian’s amphitheatre turned outside in.’
+
+He grumbles about the many small front doors, the low height of the columns, and ‘the affected ornaments of the architrave, which are both childish and misplaced’. He thinks the curved houses must have awkward wedge-shaped rooms, and he would rather have had covered arcades all round, as in Covent Garden, to keep the chairmen and their chairs out of the rain. Getting there was no better: ‘The only entrance to it, through Gay-street, is so difficult, steep, and slippery, that in wet weather, it must be exceedingly dangerous’.
+
+In a later letter he complains about the water supply, which was ‘collected in an open bason in the Circus, liable to be defiled with dead dogs, cats, rats, and every species of nastiness’.
+
+These are the opinions of a character in a novel, not necessarily Smollett’s own. Smollett had written about Bath before, and in 1752 he had praised John Wood the Elder by name. [Read about it on our Queen Square page](/buildings/queen-square-bath/).
+
 ## Horace Walpole was not impressed
 
 Not everyone admired the new Bath. The writer Horace Walpole came to drink the waters in October 1766, and on the day after he arrived he wrote to Henry Seymour Conway: ‘Their new buildings that are so admired, look like a collection of little hospitals’.
@@ -66,3 +76,4 @@ He does not name the buildings, so we cannot be sure that he meant The Circus, w
 - [Elizabeth Montagu to Mary Robinson](https://emco.swansea.ac.uk/emco/letter-view/1802/), Elizabeth Montagu Correspondence Online, Swansea University
 - [Horace Walpole to Henry Seymour Conway, 2 October 1766](https://archive.org/details/lettersofhoracew78walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 7, pp. 45–46, on archive.org
 - William T. Whitley, ‘Thomas Gainsborough’ (1915), pp. 32–34 and 385. [Free to read on archive.org](https://archive.org/details/thomasgainsborou00whit)
+- [Tobias Smollett, ‘The Expedition of Humphry Clinker’](https://archive.org/details/bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_1_1), first edition (London, 1771), vol. 1, pp. 66–68 and 93, on archive.org
