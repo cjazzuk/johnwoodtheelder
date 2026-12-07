@@ -30,11 +30,17 @@ Like the Colosseum in Rome, each floor uses a different order of columns: Doric 
 
 John Wood the Elder had the idea of a circus long before it was built. In his ‘Essay towards a Description of Bath’ he tells us that in April 1730, at the opening of [Dame Lindsey's new Assembly House](/buildings/lindseys-assembly-house-bath/), he showed ‘a Plan … for a grand Circus in the Abbey Orchard’, south-east of the old city. That scheme fell through, and in 1738 he turned the idea into a Royal Forum instead, of which only the [North](/buildings/north-parade-bath/) and [South Parades](/buildings/south-parade-bath/) were built. The Circus as we know it was begun 24 years later, on a different site.
 
-The leases were granted section by section between 1755 and 1767. The painter Thomas Gainsborough lived at No. 17 from 1758 to 1774 and used it as his studio. Several houses were destroyed by a bomb in April 1942 and have since been rebuilt in the original style.
+The leases were granted section by section between 1755 and 1767. Several houses were destroyed by a bomb in April 1942 and have since been rebuilt in the original style.
 
 The centre was originally paved over a reservoir that supplied water to the houses. The residents turned it into a garden in 1800, and the great plane trees are thought to date from about 1820.
 
 Ancestor Homes has a very interesting article on the 1764 conveyance for No. 14. [Read our news post about it](/news/conveyance-for-14-the-circus-bath/).
+
+## Thomas Gainsborough at No. 17
+
+The painter Thomas Gainsborough came to Bath in 1759, but did not move to The Circus until about 1766. He lived at No. 17 and used it as his studio until he left for London in 1774.
+
+He did not always enjoy his success in Bath. In a letter to his friend William Jackson he wrote: ‘I’m sick of Portraits and wish very much to take my viol-da-gamba and walk off to some sweet village, where I can paint landskips’. The letter is dated 4 June but has no year, so we cannot be sure that he wrote it in The Circus.
 
 ## Elizabeth Montagu on The Circus
 
@@ -59,3 +65,4 @@ He does not name the buildings, so we cannot be sure that he meant The Circus, w
 - [Emily J. Climenson, ‘Elizabeth Montagu, the Queen of the Bluestockings’ (1906), vol. 2](https://archive.org/details/elizabethmontagu2mont), p. 111, on archive.org
 - [Elizabeth Montagu to Mary Robinson](https://emco.swansea.ac.uk/emco/letter-view/1802/), Elizabeth Montagu Correspondence Online, Swansea University
 - [Horace Walpole to Henry Seymour Conway, 2 October 1766](https://archive.org/details/lettersofhoracew78walp), in Mrs Paget Toynbee (ed.), ‘The Letters of Horace Walpole’, vol. 7, pp. 45–46, on archive.org
+- William T. Whitley, ‘Thomas Gainsborough’ (1915), pp. 32–34 and 385. [Free to read on archive.org](https://archive.org/details/thomasgainsborou00whit)
