@@ -23,6 +23,13 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us th
 
 The terrace has a pediment in the centre and a balustrade along the top. No. 6 is associated with Sir Walter Scott in 1775, and No. 14 with the novelist Fanny Burney in 1780. All the houses are Grade I listed.
 
+## Mrs Delany on the South Parade
+
+In the autumn of 1760 Mary Delany and her husband, the Dean, stayed on the South Parade. On 2 November she wrote to her sister: ‘We are now on the South Parade at Mrs. Davis’s; the house was built and furnished by one Mrs. Brotherton, and when she had done it, thought it too public, and Mr. Allen bought it, furniture and all, and settled Mrs. Davis (a clergyman’s widow), in it.’
+
+We think ‘Mr. Allen’ was [Ralph Allen](/people/ralph-allen/), although she does not give his first name. She does not say which house it was. Does anyone have more information about Mrs. Brotherton or Mrs. Davis? [Please let us know](/contact/).
+
 ## Sources
 - John Wood, ‘An Essay towards a Description of Bath’, second edition (London, 1765), Part III p. 248
 - [Wikipedia: South Parade, Bath](https://en.wikipedia.org/wiki/South_Parade,_Bath)
+- [Mrs Delany to Mrs Dewes, 2 November 1760](https://archive.org/details/autobiographycor03delauoft), in Lady Llanover (ed.), ‘The Autobiography and Correspondence of Mary Granville, Mrs. Delany’, first series, vol. 3 (1861), p. 608, on archive.org
