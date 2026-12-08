@@ -77,7 +77,7 @@ John Wood the Elder died at about three o'clock in the morning on 23 May 1754 �
 
 ## What did he look like?
 
-Until 2023 the only picture said to show John Wood the Elder was a naïve group painting held by the Bath Preservation Trust. Then David Crellin and Penny Gay of the History of Bath Research Group found two miniature portraits of John Wood the Elder and his son in Florence, owned by the Blasi Foglietti family, his descendants. They were unveiled at Swainswick in October 2023, and are the first accredited images of father and son. [Read the story](/news/portraits-of-the-woods-discovered/).
+Until 2023 the only picture said to show John Wood the Elder was a naïve group painting held by the Bath Preservation Trust. Then David Crellin and Penny Gay of the History of Bath Research Group found two miniature portraits of John Wood the Elder and his son in Italy, owned by the Blasi Foglietti family, his descendants. They were unveiled at Swainswick in October 2023, and are the first accredited images of father and son. [Read the story](/news/portraits-of-the-woods-discovered/).
 
 ## His legacy
 
