@@ -74,7 +74,7 @@ He died deeply in debt, partly because of his father's building speculations. Je
 
 ## What did he look like?
 
-For more than two hundred years there was no known picture of John Wood the Younger. In 2023 the History of Bath Research Group found miniature portraits of him and his father in Florence, owned by the family's descendants. They are the first accredited images of either man. [Read the story](/news/portraits-of-the-woods-discovered/).
+For more than two hundred years there was no known picture of John Wood the Younger. In 2023 the History of Bath Research Group found miniature portraits of him and his father in Italy, owned by the family's descendants. They are the first accredited images of either man. [Read the story](/news/portraits-of-the-woods-discovered/).
 
 See all the buildings in date order on our [timeline](/timeline/), or follow our [walk](/walk/) through the Bath they built. For longer pieces, read our [articles](/articles/), and for every source we use, see the [bibliography](/bibliography/).
 
