@@ -52,13 +52,25 @@ His other works include [Buckland House](/buildings/buckland-house-oxfordshire/)
 
 In 1781 he published ‘A Series of Plans for Cottages or Habitations of the Labourer’, the first British pattern book for labourers' cottages. [Read more about it](/books/a-series-of-plans-for-cottages-or-habitations/).
 
+## In his own letters
+
+Bath Record Office has 27 letters which John Wood the Younger wrote between 1766 and 1780 to John Jefferys, Town Clerk of Bath, who looked after his legal affairs. Most are short and about property and money.
+
+Money was often a worry, and he sometimes needed cash urgently to pay his workmen's wages. In March 1766 he asked to borrow £500 more, as his mother was ‘so near her End’.
+
+In February 1770 he wrote that he had been busy ‘detecting a Gang of Footpads’. He had committed three of them, who he was sure would be hanged, and had two more in custody. Does anyone know what happened to them? [Please let us know](/contact/).
+
+By September 1780 his health seems to have been failing. His wife Elizabeth asked Jefferys to call at Batheaston early in the day, as her husband generally lay down in the afternoon.
+
+For more about the letters, read Colin Johnston's article listed in the sources below. It is well worth a read.
+
 ## Family and death
 
 He and Elizabeth had two sons and at least eight daughters. Several of the girls died young and are buried at Swainswick, among them Anna, aged five, in 1768. His daughter Mary married James Tomkinson of Dorfold in Cheshire in November 1781, and another daughter married Thomas Clutton of Kinnersley in Herefordshire in 1786. His daughter Jane, the last of the family to be buried at Swainswick, died unmarried in 1840 aged 84.
 
 He lived at [The Grange, Bitton](/buildings/the-grange-bitton/) from 1758, and by 1773 at [Eagle House, Batheaston](/buildings/eagle-house-batheaston/), where his son Richard was baptised that September. He died at Eagle House on 16 June 1781. He was buried with his father at Swainswick on 24 June 1781. Many books give the year as 1782, but the Swainswick burial register shows it was 1781.
 
-He died deeply in debt, partly because of his father's building speculations. The story of his family afterwards is a sad one. In 1807 his widow Elizabeth, then 80 and living at Richmond in Surrey, asked the Bath Corporation for help, ‘having now little or nothing to exist upon’. They granted her £20 a year. She died in 1809.
+He died deeply in debt, partly because of his father's building speculations. Jefferys was one of those he owed most. In August 1781 Eagle House was advertised to let, and in November his farm animals were sold. The story of his family afterwards is a sad one. In 1807 his widow Elizabeth, then 80 and living at Richmond in Surrey, asked the Bath Corporation for help, ‘having now little or nothing to exist upon’. They granted her £20 a year. She died in 1809.
 
 ## What did he look like?
 
@@ -69,6 +81,7 @@ See all the buildings in date order on our [timeline](/timeline/), or follow our
 ### Sources
 - David Crellin and John Oswin, [Understanding the Burials of the Wood Family and Others at Swainswick Church](https://historyofbath.org/images/documents/Understanding%20the%20Burials%20of%20the%20Wood%20Family%20and%20Others%20at%20Swainswick%20Church.pdf), History of Bath Research Group
 - Mowbray A. Green, ‘The Eighteenth Century Architecture of Bath’ (1904), pp. 152, 181–186. [Free to read on archive.org](https://archive.org/details/eighteenthcentur00gree)
+- Colin Johnston, [‘John Jefferys’ Letters’](https://historyofbath.org/images/documents/3388db39-4c7c-4015-8223-9ffee80e103c.pdf), ‘The Survey of Bath and District’ No. 24 (2009)
 - Stanley A. Harris, ‘Sarah Clayton’s Letter and John Wood of Bath’, Transactions of the Historic Society of Lancashire and Cheshire, vol. 100 (1948)
 - [BBC News: First portraits of Bath’s Georgian architects found in Italy](https://www.bbc.co.uk/news/articles/cpvl2wwygl6o) and [Bath Newseum: Face to face with the Woods](https://bathnewseum.com/2023/10/19/face-to-face-with-the-woods/) (October 2023)
 - Timothy Mowl and Brian Earnshaw, ‘John Wood: Architect of Obsession’ (revised edition, 2022), pp. 143, 244, 272
