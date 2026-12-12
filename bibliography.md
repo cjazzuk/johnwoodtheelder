@@ -2,7 +2,7 @@
 title: Bibliography
 permalink: /bibliography/
 kicker: Sources
-intro: The Woods' own books, the best books about them, and every article, archive and website used on this site.
+intro: The Woods’ own books, the best books about them, and every article, archive and website used on this site.
 description: A bibliography of the sources used on johnwoodtheelder.co.uk for John Wood the Elder and John Wood the Younger.
 ---
 

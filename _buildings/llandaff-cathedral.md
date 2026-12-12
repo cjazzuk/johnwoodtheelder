@@ -9,7 +9,7 @@ lat: 51.49603
 lng: -3.21828
 image: /assets/img/llandaff-cathedral-bill-boaden.jpg
 image_alt: "Llandaff Cathedral"
-image_credit: "Llandaff Cathedral today. John Wood the Elder's temple inside it was removed in the 19th century. Photo: [Bill Boaden](https://www.geograph.org.uk/photo/3435824), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
+image_credit: "Llandaff Cathedral today. John Wood the Elder’s temple inside it was removed in the 19th century. Photo: [Bill Boaden](https://www.geograph.org.uk/photo/3435824), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "Between 1734 and 1752 John Wood the Elder built a new church, the ‘Italian Temple’, inside the partly ruined Llandaff Cathedral."
 ---
 
@@ -17,7 +17,7 @@ Between 1734 and 1752 John Wood the Elder built a new church inside the partly r
 
 In 1730 John Wood the Elder was asked to survey the cathedral, which had been badly damaged by a storm in the 1720s. He estimated that over £6,000 would be needed to repair it. Not enough money could be raised, and in 1733 two masons, Edward and Thomas Woodward, suggested repairing only the choir and part of the nave, at a fraction of the cost. That is effectively what was done under John Wood the Elder's direction, with work starting in 1734. The date 1752 was carved on the keystone of the new west wall.
 
-Inside, the choir stalls were in the form of an Ionic colonnade. John Wood the Elder also planned a west front with a portico and a cupola, but there was never enough money and they were not built.
+Inside, the choir stalls were in the form of an Ionic colonnade. John Wood the Elder also planned a west front with a portico and a cupola, but there was never enough money and they were not built. Read more about [the Ionic order](/learn/orders/ionic/).
 
 John Wood the Elder based the design on his theories about the Temple of Solomon, ideas which also run through his writing and his plans for Bath.
 

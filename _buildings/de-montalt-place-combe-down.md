@@ -10,8 +10,8 @@ lng: -2.346111
 grid_ref: "ST 76000 62306"
 w3w: "proven.shovels.twin"
 image: /assets/img/de-montalt-place-church-road-combe-down-thorpes-map-1e7cd74f.jpg
-image_alt: "De Montalt Place on Thorpe's map of 1742"
-image_credit: "De Montalt Place (now Church Road), Combe Down, on Thomas Thorpe's map of Bath, 1742"
+image_alt: "De Montalt Place on Thorpe’s map of 1742"
+image_credit: "De Montalt Place (now Church Road), Combe Down, on Thomas Thorpe’s map of Bath, 1742"
 summary: "De Montalt Place on Combe Down was designed by John Wood the Elder in 1729. It is a terrace of 11 cottages Ralph Allen built for his quarrymen."
 people: [ralph-allen]
 ---

@@ -25,7 +25,7 @@ In the summer of 1767 a committee met ‘to fix on a plan for building the Infir
 
 Building was slow. In 1768 the governors advertised for ‘800,000 or any smaller number of bricks’. The report for 1769 blamed ‘the great scarcity of bricks’ for the delay. The report for 1771 congratulated the subscribers ‘on the new Infirmary being completely finished for the reception of patients’.
 
-The building is a square block of red brick, four storeys high and seven windows wide. A stone frieze across the front reads ‘General Infirmary supported by voluntary Contribution 1767’. This is the year the charity first took in patients, not the year the building was finished. The doorway has stone Doric columns and an open pediment. Sir John Summerson described it as ‘a square mass with a central light well, a crenulate parapet’.
+The building is a square block of red brick, four storeys high and seven windows wide. A stone frieze across the front reads ‘General Infirmary supported by voluntary Contribution 1767’. This is the year the charity first took in patients, not the year the building was finished. The doorway has stone Doric columns and an open pediment. Sir John Summerson described it as ‘a square mass with a central light well, a crenulate parapet’. Read more about [the Doric order](/learn/orders/doric/).
 
 The Infirmary was enlarged many times. Wings were added on either side in the 1840s and in 1869. Historic England dates them 1845 and 1869, while the hospital's own history gives 1847 and 1870. A clock tower was built on Fisherton Street in 1892.
 

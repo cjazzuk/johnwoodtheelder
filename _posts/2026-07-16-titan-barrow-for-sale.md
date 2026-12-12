@@ -2,7 +2,7 @@
 title: "Titan Barrow for sale"
 date: 2026-07-16
 image: /assets/img/titan-barrow-drawing-3d99e161.png
-image_alt: "John Wood the Elder's elevation of Titanbarrow Logia"
+image_alt: "John Wood the Elder’s elevation of Titanbarrow Logia"
 image_credit: "Titanbarrow Logia as designed by John Wood the Elder, from his ‘A Description of Bath’"
 summary: "Titan Barrow at Bathford, designed by John Wood the Elder in 1748, is for sale."
 ---

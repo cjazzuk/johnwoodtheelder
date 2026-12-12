@@ -19,7 +19,7 @@ The columns are in pairs and are set into the wall rather than standing free. Hi
 
 Start at the bottom. The columns on the ground floor are Doric, the plainest and sturdiest of the three. Look for their simple cushion capitals.
 
-Now look at the band of stone above them. This is the Doric frieze, and it is the most remarkable thing about The Circus. In the square panels between the grooved blocks are carved emblems, 525 in all. Among them are serpents, ships and nautical symbols, and symbols of the arts and sciences and of Freemasonry. It is well worth walking slowly round to look at them.
+Now look at the band of stone above them. This is the Doric frieze, and it is the best thing to look for on The Circus. In the square panels between the grooved blocks are carved emblems, 525 in all. Among them are serpents, ships and nautical symbols, and symbols of the arts and sciences and of Freemasonry. It is well worth walking slowly round to look at them.
 
 ## First floor: Ionic
 

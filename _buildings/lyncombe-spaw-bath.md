@@ -10,7 +10,7 @@ lng: -2.355836
 grid_ref: "ST 75325 63461"
 image: /assets/img/lyncombe-spaw-46c5339e.png
 image_alt: "Lyncombe Spaw, Bath"
-image_credit: "Detail from ‘A Description of Bath’ John Wood"
+image_credit: "Detail from John Wood the Elder’s ‘A Description of Bath’"
 summary: "Lyncombe Spaw was a mineral spring south of Bath. In 1737 John Wood the Elder designed a building to protect it, but it was probably never built."
 ---
 
@@ -24,7 +24,7 @@ Mowbray Green says the spring was later bought by Dr Hillary, who put up a large
 
 John Wood the Elder blamed Dr Hillary. If the doctor ‘had not taken upon him more of the Architect than the Physician’ and had simply copied the spa buildings at Geronstère, John Wood the Elder thought the spring would have stayed a fruitful one.
 
-We have made a picture of how John Wood the Elder’s building might have looked if it had been built, using the plan and elevation in his ‘Essay’. It has twelve Doric columns around a round room, with one door, four windows and six niches, a conical roof and a chimney.
+We have made a picture of how John Wood the Elder’s building might have looked if it had been built, using the plan and elevation in his ‘Essay’. It has twelve Doric columns around a round room, with one door, four windows and six niches, a conical roof and a chimney. Read more about [the Doric order](/learn/orders/doric/).
 
 <figure>
   <img src="/assets/img/lyncombe-spaw-reconstruction.jpg" alt="A modern reconstruction of John Wood the Elder’s round Lyncombe Spaw building in Bath stone, with two gentlemen in eighteenth century dress beside it" loading="lazy">

@@ -10,8 +10,8 @@ lng: -2.905278
 grid_ref: "SO 38024 39894"
 w3w: "lessening.mobile.crackles"
 image: /assets/img/tyberton-reredos-fabian-musto.jpg
-image_alt: "The carved oak reredos at St Mary's, Tyberton"
-image_credit: "The reredos at St Mary's, Tyberton. Photo: [Fabian Musto](https://www.geograph.org.uk/photo/6513559), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
+image_alt: "The carved oak reredos at St Mary’s, Tyberton"
+image_credit: "The reredos at St Mary’s, Tyberton. Photo: [Fabian Musto](https://www.geograph.org.uk/photo/6513559), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 summary: "In 1728 John Wood the Elder designed the carved oak altarpiece at Tyberton for William Brydges, cousin of the Duke of Chandos."
 people: [duke-of-chandos]
 ---

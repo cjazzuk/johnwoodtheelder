@@ -10,7 +10,7 @@ lng: -1.736351
 grid_ref: "SU 18591 23762"
 image: /assets/img/trafalgar-house-simon-burchell.jpg
 image_alt: "Trafalgar House, Wiltshire, with one of the pavilions to the right"
-image_credit: "Trafalgar House, with one of John Wood the Younger's wings and pavilions on the right. Photo: [Simon Burchell](https://commons.wikimedia.org/wiki/File:Trafalgar_House,_Charlton_All_Saints_01.jpg), via Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), cropped"
+image_credit: "Trafalgar House, with one of John Wood the Younger’s wings and pavilions on the right. Photo: [Simon Burchell](https://commons.wikimedia.org/wiki/File:Trafalgar_House,_Charlton_All_Saints_01.jpg), via Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), cropped"
 summary: "Trafalgar House near Salisbury, once called Standlynch House, was enlarged in 1766 by John Wood the Younger, who added its wings and pavilions for Henry Dawkins."
 ---
 

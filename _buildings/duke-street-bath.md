@@ -23,7 +23,7 @@ John Wood the Elder designed the Bath stone front and different builders complet
 
 In his ‘Essay towards a Description of Bath’ (1749) John Wood the Elder says that Duke Street, like Pierrepont Street, led from the Grand Parade to the Royal Forum. It was 50 feet wide and had eleven houses.
 
-He had planned something grander. The houses on the west side of Duke Street were to match those on the east side of [Pierrepont Street](/buildings/pierrepont-street-bath/), and to turn the corner at the south end, making ‘one grand Quadrangle of two hundred and ten Feet in Extent, on every Side, with similar Fronts of the Corinthian Order’. Large ‘Venetian, or rather Triumphal Windows’ were to mark the centre of the west side of each street. They were never built.
+He had planned something grander. The houses on the west side of Duke Street were to match those on the east side of [Pierrepont Street](/buildings/pierrepont-street-bath/), and to turn the corner at the south end, making ‘one grand Quadrangle of two hundred and ten Feet in Extent, on every Side, with similar Fronts of the Corinthian Order’. Large ‘Venetian, or rather Triumphal Windows’ were to mark the centre of the west side of each street. They were never built. Read more about [the Corinthian order](/learn/orders/corinthian/).
 
 He also grumbled about how the work was done. If the windows had been built, and if the foundations had been laid ‘at proper Seasons with the Precaution and Expence usual in Publick Works’, each line of houses would have been ‘no mean Sample even for that of a Prince's Palace’.
 

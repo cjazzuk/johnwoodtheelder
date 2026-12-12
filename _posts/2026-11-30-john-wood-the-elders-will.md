@@ -2,7 +2,7 @@
 title: "John Wood the Elder’s will"
 date: 2026-11-30
 image: /assets/img/john-wood-the-elder-grave-903ac9f8.jpeg
-image_alt: "John Wood the Elder's grave at Swainswick"
+image_alt: "John Wood the Elder’s grave at Swainswick"
 image_credit: "Photo courtesy of [bathnewseum.com](https://bathnewseum.com/2022/03/02/wood-graves-restored/)"
 summary: "John Wood the Elder signed his will on 10 December 1753, five months before he died. It asks for a plain coffin and a funeral costing no more than £20."
 ---

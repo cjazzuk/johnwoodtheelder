@@ -2,7 +2,7 @@
 title: "Portraits of the Woods discovered"
 date: 2023-10-19
 image: /assets/img/st-mary-upper-swainswick-9f44064f.jpg
-image_alt: "St Mary's Church, Upper Swainswick"
+image_alt: "St Mary’s Church, Upper Swainswick"
 image_credit: "St Mary’s Church, Upper Swainswick, where the portraits were unveiled"
 summary: "The first known portraits of John Wood the Elder and John Wood the Younger have been found in Italy and unveiled at Swainswick, where they are buried."
 ---

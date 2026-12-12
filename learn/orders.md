@@ -28,7 +28,7 @@ The easiest place to tell the orders apart is the capital, at the top of the col
 
 <figure>
   <div markdown="0" style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem"><a href="/learn/orders/doric/" style="text-align:center"><img src="/assets/img/learn/doric.svg" alt="Drawing of a Doric column" width="470" height="520"><br>Doric</a><a href="/learn/orders/ionic/" style="text-align:center"><img src="/assets/img/learn/ionic.svg" alt="Drawing of a Ionic column" width="470" height="520"><br>Ionic</a><a href="/learn/orders/corinthian/" style="text-align:center"><img src="/assets/img/learn/corinthian.svg" alt="Drawing of a Corinthian column" width="470" height="520"><br>Corinthian</a></div>
-  <figcaption markdown="span">Doric, Ionic and Corinthian. Click on one for more. (Drawings: johnwoodtheelder.co.uk)</figcaption>
+  <figcaption markdown="span">Doric, Ionic and Corinthian. Choose one to read more. (Drawings: johnwoodtheelder.co.uk)</figcaption>
 </figure>
 
 | Order | Look for | Example on this site |

@@ -1,5 +1,5 @@
 ---
-title: "John Wood's home in Queen Square"
+title: "John Wood the Elder’s home in Queen Square"
 date: 2026-11-30
 image: /assets/img/queen-square-f-curtis-1effa0e4.jpeg
 image_alt: "F Curtis engraving of Queen Square, Bath"

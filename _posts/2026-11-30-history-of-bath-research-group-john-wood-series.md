@@ -2,9 +2,9 @@
 title: "History of Bath Research Group: John Wood articles"
 date: 2026-11-30
 image: /assets/img/st-mary-upper-swainswick-9f44064f.jpg
-image_alt: "St Mary's Church, Upper Swainswick"
+image_alt: "St Mary’s Church, Upper Swainswick"
 image_credit: "St Mary’s Church, Upper Swainswick, where John Wood the Elder is buried"
-summary: "The History of Bath Research Group's series of articles on John Wood the Elder now runs to twelve, covering his father, his brother and the family burials at Swainswick."
+summary: "The History of Bath Research Group’s series of articles on John Wood the Elder now runs to twelve, covering his father, his brother and the family burials at Swainswick."
 ---
 
 The History of Bath Research Group has added to its excellent series of articles on John Wood the Elder. There are now twelve and they are all free to read. The new ones include:

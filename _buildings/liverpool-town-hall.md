@@ -17,7 +17,7 @@ summary: "Liverpool Town Hall was built between 1749 and 1754 to a design by Joh
 
 Liverpool Town Hall was built between 1749 and 1754 to a design by John Wood the Elder, replacing an earlier town hall nearby.
 
-The foundation stone was laid on 14 September 1749 and it opened in 1754, the year John Wood the Elder died. The ground floor was the merchants' exchange, around a courtyard with Doric columns, with the council room and offices upstairs and a square dome and cupola on top. The merchants found the courtyard dark and cramped, and preferred to do their business in the street outside.
+The foundation stone was laid on 14 September 1749 and it opened in 1754, the year John Wood the Elder died. The ground floor was the merchants' exchange, around a courtyard with Doric columns, with the council room and offices upstairs and a square dome and cupola on top. The merchants found the courtyard dark and cramped, and preferred to do their business in the street outside. Read more about [the Doric order](/learn/orders/doric/).
 
 John Wood the Elder was recommended to Liverpool in a letter of 5 June 1749 from Sarah Clayton, a Liverpool merchant's daughter, who praised his Exchange at Bristol and his Queen Square and Parade in Bath. She even suggested he might advise on cleaning the docks. The town council admitted ‘John Wood Esquire Architeck’ as a freeman on 5 July 1749, approved his plan on 11 July, and agreed to pay him five per cent of the money spent on the building.
 

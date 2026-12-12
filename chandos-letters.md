@@ -2,7 +2,7 @@
 title: The Chandos letters
 permalink: /chandos-letters/
 kicker: Sources
-intro: Every letter the Duke of Chandos sent to John Wood the Elder, from 1726 to 1737, with a link to each page of the Duke's letterbooks.
+intro: Every letter the Duke of Chandos sent to John Wood the Elder, from 1726 to 1737, with a link to each page of the Duke’s letterbooks.
 description: A list of the 108 letters from the Duke of Chandos to John Wood the Elder, 1726 to 1737, with links to the letterbook pages at the Huntington Library.
 ---
 

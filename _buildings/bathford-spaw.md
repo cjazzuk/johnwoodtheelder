@@ -8,8 +8,8 @@ kind: building
 lat: 51.4051638
 lng: -2.2978984
 image: /assets/img/bathford-spaw-8c0cec52.png
-image_alt: "John Wood the Elder's plan and elevation of a square pavilion for Bathford Spaw, 1746"
-image_credit: "Bathford Spaw plan from John Wood ‘A Description of Bath’"
+image_alt: "John Wood the Elder’s plan and elevation of a square pavilion for Bathford Spaw, 1746"
+image_credit: "Bathford Spaw plan from John Wood the Elder’s ‘A Description of Bath’"
 summary: "Bathford Spaw was a mineral spring at Bathford. In 1746 work began on a pavilion over it to a design by John Wood the Elder, probably for Dr William Oliver. Nothing of it survives."
 ---
 
@@ -27,7 +27,7 @@ John Wood the Elder tells us the spring rose on the south east bank of a large b
 
 ## The pavilion
 
-John Wood the Elder’s engraving is called “The Plan and Elevation of a Square Pavilion for Bathford Spaw begun to be Executed A.D. 1746”. It appears in both the 1749 and 1765 editions of his ‘Essay’. The pavilion is about twelve feet square and stands on five steps. A wall across the middle gives it two porches back to back, each with two Doric columns, so it has a front on both sides. Mowbray Green called it “a double-fronted Doric portico”. It has a pyramid roof with a ball and a weathervane on top.
+John Wood the Elder’s engraving is called “The Plan and Elevation of a Square Pavilion for Bathford Spaw begun to be Executed A.D. 1746”. It appears in both the 1749 and 1765 editions of his ‘Essay’. The pavilion is about twelve feet square and stands on five steps. A wall across the middle gives it two porches back to back, each with two Doric columns, so it has a front on both sides. Mowbray Green called it “a double-fronted Doric portico”. It has a pyramid roof with a ball and a weathervane on top. Read more about [the Doric order](/learn/orders/doric/).
 
 We have made a picture of how it might have looked, using the plan and elevation in the ‘Essay’.
 

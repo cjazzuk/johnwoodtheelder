@@ -3,10 +3,10 @@ title: "The Duke and the Architect: John Wood the Elder and the Duke of Chandos,
 date: 2026-12-03
 author: ""
 about: [elder]
-summary: "The Duke of Chandos gave John Wood the Elder his first big job in Bath. More than a hundred of the Duke's letters to him survive, and they tell a story of ambition, quarrels, an arrest and, in the end, a reconciliation."
+summary: "The Duke of Chandos gave John Wood the Elder his first big job in Bath. More than a hundred of the Duke’s letters to him survive, and they tell a story of ambition, quarrels, an arrest and, in the end, a reconciliation."
 image: /assets/img/st-johns-hospital-courtyard.jpg
-image_alt: "The courtyard of St John's Hospital, Bath"
-image_credit: "The courtyard of St John's Hospital, where John Wood the Elder built for the Duke of Chandos. Photo: [Maigheach-gheal](https://www.geograph.org.uk/photo/988164), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
+image_alt: "The courtyard of St John’s Hospital, Bath"
+image_credit: "The courtyard of St John’s Hospital, where John Wood the Elder built for the Duke of Chandos. Photo: [Maigheach-gheal](https://www.geograph.org.uk/photo/988164), via Geograph ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))"
 people: [ralph-allen, duke-of-chandos, robert-gay]
 ---
 

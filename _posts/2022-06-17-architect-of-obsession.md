@@ -3,11 +3,11 @@ title: "Architect of Obsession: the new edition"
 date: 2022-06-17
 image: /assets/img/architect-of-obsession-776ba54b.jpeg
 image_alt: "Architect of Obsession"
-image_credit: "Architect of Obsession : John Wood and the Creation of Bath"
-summary: "‘Architect of Obsession : John Wood and the Creation Bath’ by Timothy Mowl & Brian Earnshaw with Cathryn Spence has been fully revised and updated with colour photographs and new illustrations."
+image_credit: "Architect of Obsession: John Wood and the Creation of Bath"
+summary: "‘Architect of Obsession: John Wood and the Creation of Bath’ by Timothy Mowl & Brian Earnshaw with Cathryn Spence has been fully revised and updated with colour photographs and new illustrations."
 ---
 
-May 2022 will see the newly illustrated and revised edition of ‘Architect of Obsession : John Wood and the Creation Bath’ by Timothy Mowl & Brian Earnshaw with Cathryn Spence. For anyone interested in more details on the life and history of John Wood this is a must have.
+May 2022 will see the newly illustrated and revised edition of ‘Architect of Obsession: John Wood and the Creation of Bath’ by Timothy Mowl & Brian Earnshaw with Cathryn Spence. For anyone interested in more details on the life and history of John Wood the Elder this is a must have.
 
 My copy of the original is well worn and I cannot wait for the new edition. Its 304 pages have been beautifully updated with new photos and colour illustrations.
 

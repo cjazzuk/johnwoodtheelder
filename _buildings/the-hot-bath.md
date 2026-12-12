@@ -21,7 +21,7 @@ It was called the Hot Bath because its spring was thought to be hotter than the 
 
 John Wood the Younger also improved the spring itself. He built a stone cylinder 8 feet across and 15 feet deep around it, sealed so well that, as Green wrote in 1904, ‘to this day no hot water escapes nor cold water mixes with it’. The flow of water, which had fallen to 84 tons a day by 1773, rose again to 140 tons a day.
 
-John Wood the Younger designed a square building with its corners cut off and a Doric portico at the front. Inside, an open octagonal bath was surrounded by dressing rooms. He published his own description of the layout, although what was built was not exactly the same.
+John Wood the Younger designed a square building with its corners cut off and a Doric portico at the front. Inside, an open octagonal bath was surrounded by dressing rooms. He published his own description of the layout, although what was built was not exactly the same. Read more about [the Doric order](/learn/orders/doric/).
 
 The Hot Bath was restored in 1925 to 1927 by Alfred Taylor, and much altered inside. It was restored again when thermal bathing returned to Bath and is now part of Thermae Bath Spa. It is Grade II* listed.
 

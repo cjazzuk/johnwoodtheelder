@@ -10,7 +10,7 @@ lng: -2.300833
 grid_ref: "ST 79161 66962"
 w3w: "give.civil.globe"
 image: /assets/img/titan-barrow-drawing-3d99e161.png
-image_alt: "John Wood the Elder's elevation of Titanbarrow Logia"
+image_alt: "John Wood the Elder’s elevation of Titanbarrow Logia"
 image_credit: "Titanbarrow Logia as designed by John Wood the Elder, from his ‘A Description of Bath’"
 summary: "Titanbarrow Logia, Bathford was built in 1748 for Southwell Pigott by John Wood the Elder."
 ---
@@ -22,6 +22,8 @@ John Wood the Elder named the house himself. It stands below the north-west corn
 In his book ‘A Description of Bath’ John Wood the Elder describes the building:
 
 > **The principal Front of this Example of Beauty faces the North West, and is composed of the Corinthian Order, crowned with a Balustrade :The central Part of the Front makes a Tetrastyle of almost whole Columns ; and while the Spaces between the Capitals are filled with Festoons, the Windows are dressed so as to become rich Tabernacles ; and all the Mouldings and Sofits in the whole Front, proper to be carved, are to be sully enriched, that nothing may be wanting to decorate the Order, which, as it represents Nature in all her Bloom, requires the greatest Profusion of Ornament to embellish it that can be put together with Propriety and Elegance.**
+
+Read more about [the Corinthian order](/learn/orders/corinthian/).
 
 Mowbray Green was able to see John Wood the Elder's original plans and the building contract. The house was 46 feet wide and 38 feet deep. The contract is dated 10 September 1748 and the work was to be finished by 24 June the following year. It was shared between three men:
 

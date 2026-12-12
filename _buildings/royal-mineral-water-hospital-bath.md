@@ -22,7 +22,7 @@ In his ‘Essay towards a Description of Bath’ John Wood the Elder tells us th
 
 John Wood the Elder gave his plans and supervision for nothing, Ralph Allen supplied the stone free, and Beau Nash was always collecting money for it. The hospital opened for patients in May 1742.
 
-The front has four Ionic columns with a pediment. A carving of the Good Samaritan was planned for the pediment but never made. The same subject was finally carved in the new west wing, finished in 1860. Historic England dates that building to 1859 to 1861.
+The front has four Ionic columns with a pediment. A carving of the Good Samaritan was planned for the pediment but never made. The same subject was finally carved in the new west wing, finished in 1860. Historic England dates that building to 1859 to 1861. Read more about [the Ionic order](/learn/orders/ionic/).
 
 The attic storey was added later in 1793. Green says this was by John Palmer, and ‘much to the detriment of the design’.
 

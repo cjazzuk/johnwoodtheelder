@@ -26,7 +26,7 @@ He built two houses there himself. One, begun in 1728 on the west side at the so
 
 No. 41, on the corner with Queen Square, was built by John Wood the Elder for Richard Marchant, a wealthy Quaker. A plaque says that it was later the home of John Wood the Younger, but Historic England says there is no evidence for this. After her father died in 1805, Jane Austen took furnished lodgings at No. 25 with her mother and sister.
 
-The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, by then known as Mrs Piozzi, took the house in 1816. She called it ‘pretty No. 8 Gay Street’, but said it was ‘particularly inconvenient for the servants below stairs’. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/).
+The photo above is of Number 8, which is also known as ‘The Carved House’. It is a delightful Georgian house with Corinthian pilasters which was completed in 1753. Hester Thrale, by then known as Mrs Piozzi, took the house in 1816. She called it ‘pretty No. 8 Gay Street’, but said it was ‘particularly inconvenient for the servants below stairs’. For more details about the house check out [Mrs Piozzi](http://www.house-historian.co.uk/tag/mrs-piozzi/). Read more about [the Corinthian order](/learn/orders/corinthian/).
 
 ## Sources
 - John Wood, [‘An Essay towards a Description of Bath’](https://archive.org/details/bim_eighteenth-century_an-essay-towards-a-descr_wood-john_1749_2), second edition (1749), vol. 2, Part III pp. 240–243 and 334–335, on archive.org

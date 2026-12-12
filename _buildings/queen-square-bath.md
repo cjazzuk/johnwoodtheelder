@@ -16,7 +16,7 @@ people: [robert-gay]
 
 Queen Square, Bath was designed by John Wood the Elder and built between 1728 and 1736. It was his first big development in Bath, on land he leased from 1728. It was named in honour of Queen Caroline, the wife of George II.
 
-John Wood the Elder designed the north side to look like one grand palace rather than a row of separate houses. He used the same idea later at [The Circus](/buildings/the-circus-bath/), and his son used it at the [Royal Crescent](/buildings/the-royal-crescent-bath/). Nikolaus Pevsner described Queen Square as ‘one of the finest Palladian compositions in England before 1730’.
+John Wood the Elder designed the north side to look like one grand palace rather than a row of separate houses. He used the same idea later at [The Circus](/buildings/the-circus-bath/), and his son used it at the [Royal Crescent](/buildings/the-royal-crescent-bath/). Nikolaus Pevsner described Queen Square as ‘one of the finest Palladian compositions in England before 1730’. The north side is of the Corinthian order. Read more about [the Corinthian order](/learn/orders/corinthian/).
 
 The obelisk in the centre of the square was put up by Beau Nash in 1738.
 

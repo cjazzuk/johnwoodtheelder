@@ -9,7 +9,7 @@ lat: 51.385585
 lng: -2.3787696
 image: /assets/img/lime-kiln-spaw-d53a46d0.png
 image_alt: "Lime Kiln Spaw"
-image_credit: "John Wood the Elder's design for the Lime Kiln Spaw portico, engraved by P. Fourdrinier for his ‘Essay towards a Description of Bath’. The building no longer stands."
+image_credit: "John Wood the Elder’s design for the Lime Kiln Spaw portico, engraved by P. Fourdrinier for his ‘Essay towards a Description of Bath’. The building no longer stands."
 summary: "John Wood the Elder designed a small Doric portico for the Lime Kiln Spaw, a mineral spring found about 1729 west of Bath. It no longer stands."
 ---
 
@@ -21,7 +21,7 @@ In his ‘A Description of Bath’ John Wood the Elder describes the finding of 
 >
 > **The Proprietor of the Fountain, Mr. John Hobbs, a Merchant of Bristol, conceiving great Advantages from the Water, made a Cistern about the Head of the Spring, together with proper Conveniencies for drinking the Water and bathing in it; erecting, at the same time, a dwelling House near it : But all this was scarce done before an Attempt was made to draw down the Spring into lower Land belonging to the late Sir Philip Parker Long ; and the Experiment so far succeeded, that part of the Water of this Spaw rose up in a flip of Meadow Land belonging to that Gentleman, who thereupon caused a small Porticoe to be erected, wherein People that came to drink of the Fountain might shelter them selves: And thus the Lime-Kiln-Spaw was divided in its Infancy into the upper and lower Wells; and a Spring that began to stand in Competition with Saint Vincent's Well near Bristol was reduced to little or nothing.**
 
-Mowbray Green describes John Wood the Elder's portico as about 18 feet square, with a Doric portico of two columns and a pyramid-shaped roof. He also points out that John Wood the Elder, as Sir Philip Parker Long's architect, ‘says nothing of the questionable tactics’ of his client in drawing off his neighbour's water.
+Mowbray Green describes John Wood the Elder's portico as about 18 feet square, with a Doric portico of two columns and a pyramid-shaped roof. He also points out that John Wood the Elder, as Sir Philip Parker Long's architect, ‘says nothing of the questionable tactics’ of his client in drawing off his neighbour's water. Read more about [the Doric order](/learn/orders/doric/).
 
 Mowbray Green says this was the earliest of John Wood the Elder's three designs for buildings at Bath's mineral springs. The others were at [Lyncombe](/buildings/lyncombe-spaw-bath/) and [Bathford](/buildings/bathford-spaw/), and none of them survive. John Wood the Elder never gives a date for the portico. Mowl and Earnshaw work out from the order of events in his ‘Essay’ that he designed it after the spring was found in about 1729 and before Lyncomb Spaw was discovered in 1737. They say the portico was actually built, for Sir Philip Parker Long, to compete with the rival spa house owned by John Hobbs.
 

@@ -3,7 +3,7 @@ title: "John Wood the Younger: his will, his family and his cottages"
 date: 2026-12-05
 about: [younger]
 author: ""
-summary: "John Wood the Younger finished The Circus and built the Royal Crescent, yet much less is written about him than about his father. His will, his family's records and his own book on cottages tell us more about the man."
+summary: "John Wood the Younger finished The Circus and built the Royal Crescent, yet much less is written about him than about his father. His will, his family’s records and his own book on cottages tell us more about the man."
 image: /assets/img/royal-crescent-eaa0cb84.jpg
 image_alt: "The Royal Crescent, Bath"
 image_credit: "The Royal Crescent, Bath. Photo: [Chris Bertram](https://www.flickr.com/photos/chrisbertram/1950772580/), via Flickr ([CC BY-NC-ND 2.0](https://creativecommons.org/licenses/by-nc-nd/2.0/))"

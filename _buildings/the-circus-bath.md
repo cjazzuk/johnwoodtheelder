@@ -26,7 +26,7 @@ The Circus is a ring of large town houses in three equal curved sections around 
 
 John Wood the Elder believed Bath had been an important centre for the ancient Druids. He surveyed Stonehenge, and The Circus is about 318 feet across, close to the diameter of Stonehenge's outer bank.
 
-Like the Colosseum in Rome, each floor uses a different order of columns: Doric on the ground floor, Ionic on the first floor and Corinthian on the top floor. The Doric frieze has 525 carved emblems, including serpents, nautical symbols, symbols of the arts and sciences, and Masonic symbols. Stone acorns line the top of the parapet.
+Like the Colosseum in Rome, each floor uses a different order of columns: Doric on the ground floor, Ionic on the first floor and Corinthian on the top floor. The Doric frieze has 525 carved emblems, including serpents, nautical symbols, symbols of the arts and sciences, and Masonic symbols. Stone acorns line the top of the parapet. Read more about [the columns of The Circus](/learn/the-circus-columns/).
 
 John Wood the Elder had the idea of a circus long before it was built. In his ‘Essay towards a Description of Bath’ he tells us that in April 1730, at the opening of [Dame Lindsey's new Assembly House](/buildings/lindseys-assembly-house-bath/), he showed ‘a Plan … for a grand Circus in the Abbey Orchard’, south-east of the old city. That scheme fell through, and in 1738 he turned the idea into a Royal Forum instead, of which only the [North](/buildings/north-parade-bath/) and [South Parades](/buildings/south-parade-bath/) were built. The Circus as we know it was begun 24 years later, on a different site.
 

@@ -1,5 +1,5 @@
 ---
-title: "Ground Radar John Wood’s Ledger Stone"
+title: "Ground radar survey of John Wood the Elder’s ledger stone"
 date: 2022-11-14
 image: /assets/img/john-wood-the-elder-grave-16462339.jpeg
 image_alt: "John Wood the Elder ledger stone"

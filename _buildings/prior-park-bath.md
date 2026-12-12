@@ -8,8 +8,8 @@ kind: building
 lat: 51.36780
 lng: -2.34770
 image: /assets/img/prior-park-1750-engraving.jpg
-image_alt: "Prior Park and Ralph Allen's stone railway in 1750"
-image_credit: "Prior Park and Ralph Allen's stone railway as they were in 1750, from an 18th century engraving ([public domain, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prior_Park_and_railway_in_1750.jpg))"
+image_alt: "Prior Park and Ralph Allen’s stone railway in 1750"
+image_credit: "Prior Park and Ralph Allen’s stone railway as they were in 1750, from an 18th century engraving ([public domain, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prior_Park_and_railway_in_1750.jpg))"
 summary: "Prior Park was designed by John Wood the Elder for Ralph Allen, his most important patron, and completed by Richard Jones."
 people: [ralph-allen]
 ---
@@ -20,7 +20,7 @@ John Wood the Elder designed a grand Palladian mansion with wings on the hillsid
 
 Mowbray Green explains why the house was built. Ralph Allen had hoped to supply stone for Greenwich Hospital in London, but there was strong opposition there and doubts about whether Bath stone would last. Ralph Allen decided to show off his stone in a house of his own ‘to much greater advantage and in much greater variety of uses than it had ever appeared in any other structure’. John Wood the Elder even planned a tour for visitors, leading them from the plain Doric stables through Ionic and Corinthian rooms to the Chapel.
 
-Green dates the work from about 1735 to about 1743. One of John Wood the Elder's plans is labelled as the basement storey ‘as it was built A.D. 1737’. The house is 147 feet long, with a great Corinthian portico on the side facing the city.
+Green dates the work from about 1735 to about 1743. One of John Wood the Elder's plans is labelled as the basement storey ‘as it was built A.D. 1737’. The house is 147 feet long, with a great Corinthian portico on the side facing the city. Read more about [the orders of columns](/learn/orders/).
 
 Ralph Allen entertained many famous people at Prior Park, including Alexander Pope, Henry Fielding, Thomas Gainsborough and David Garrick. He died in 1764 and is buried at Claverton. The house was badly damaged by fire in 1836.
 
